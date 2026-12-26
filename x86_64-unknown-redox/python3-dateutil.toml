@@ -1,0 +1,10 @@
+"name" = "python3-dateutil"
+"version" = "4.0.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f97510a533b682967b77411e71eabb4e2793dbb3126e4095e1983c39d7058c28"
+"source_identifier" = "local_source"
+"commit_identifier" = "6751fc4d876a364fe52e514758c8b0ee00da17e0"
+"time_identifier" = "2026-12-26T00:52:06Z"
+"storage_size" = 1109843
+"network_size" = 457988
+"depends" = ["python312", "terminfo"]

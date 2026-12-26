@@ -1,0 +1,11 @@
+"name" = "ninja"
+"version" = "1.13.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "91b5fe6489483de43e5c6fdf67ceee7e76ec485d7fa98bb79913e85acb68b124"
+"source_identifier" = "3441b633c2fe2c494e958780ba0f4227b1327634"
+"commit_identifier" = "2c8335f558fe15db9a526f4865fb9a8f9c608924"
+"patch_identifier" = "6ac4eb7fa168f32bdc16de9cd1998049b0a754e54df0a748749c2972bb830a11"
+"time_identifier" = "2026-12-26T01:24:34Z"
+"storage_size" = 420780
+"network_size" = 146584
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "python3-numpy"
+"version" = "2.5.5"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1fda81f79db0f6705c075746302cb6bd1518f9e7bc768a7764e3423b0010f4ef"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "6751fc4d876a364fe52e514758c8b0ee00da17e0"
+"time_identifier" = "2026-12-26T00:52:06Z"
+"storage_size" = 21112713
+"network_size" = 5072993
+"depends" = ["python312", "openblas", "terminfo"]

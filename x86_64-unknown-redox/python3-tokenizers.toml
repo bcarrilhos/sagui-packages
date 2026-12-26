@@ -1,0 +1,10 @@
+"name" = "python3-tokenizers"
+"version" = "1.0.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "c4178f42cad0edd83f6858b34891bef99049d76cd67fb6e517f3db9ca9fd0d92"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "6751fc4d876a364fe52e514758c8b0ee00da17e0"
+"time_identifier" = "2026-12-26T00:50:03Z"
+"storage_size" = 4947020
+"network_size" = 4947020
+"depends" = ["python312", "terminfo"]

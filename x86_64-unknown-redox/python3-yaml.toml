@@ -1,0 +1,10 @@
+"name" = "python3-yaml"
+"version" = "6.0.5"
+"target" = "x86_64-unknown-redox"
+"blake3" = "c7584460ccd2c0fc88428edd743ad417c47fd43fe295e1c4c2cf94e65648a8b3"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "2c8335f558fe15db9a526f4865fb9a8f9c608924"
+"time_identifier" = "2026-12-26T01:25:13Z"
+"storage_size" = 232745
+"network_size" = 49845
+"depends" = ["python312", "terminfo"]

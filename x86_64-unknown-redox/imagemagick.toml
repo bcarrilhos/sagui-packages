@@ -1,0 +1,10 @@
+"name" = "imagemagick"
+"version" = "7.1.2-39"
+"target" = "x86_64-unknown-redox"
+"blake3" = "3f8a21c5a5f8d8496be6b48c36eddff66b916ab7566d318b257cee85842fcdd8"
+"source_identifier" = "78c281cbc555634425fc09879061b6529f5201c7"
+"commit_identifier" = "2c8335f558fe15db9a526f4865fb9a8f9c608924"
+"time_identifier" = "2026-12-26T01:25:40Z"
+"storage_size" = 18373911
+"network_size" = 4332926
+"depends" = ["bzip2", "freetype2", "libjpeg", "libpng", "libtiff", "libwebp", "libxml2", "xz", "zlib"]

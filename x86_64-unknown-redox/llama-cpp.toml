@@ -1,0 +1,11 @@
+"name" = "llama-cpp"
+"version" = "1.2.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "ff739d34917be588a906a41ac98cc9d9ad62dad81d0c470b5b2599e4df6a09b4"
+"source_identifier" = "7b923e60af99239b876f33c192b736623ab573cf"
+"commit_identifier" = "7639e32057c6d3ac81db3d3843e5d65927b95a69"
+"patch_identifier" = "bf314e1c1e9908390547d50a205c39bf93b64dbd31c9c0fb586d5d08b0095412"
+"time_identifier" = "2026-12-26T02:14:20Z"
+"storage_size" = 45994541
+"network_size" = 12728706
+"depends" = ["openssl3"]

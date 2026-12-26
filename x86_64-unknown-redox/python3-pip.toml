@@ -1,0 +1,10 @@
+"name" = "python3-pip"
+"version" = "26.3.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "fbc2c3b1c6565a6565fe87dfcc6a99b13ec0722c4f8b7a47f10e97acaef7c6ca"
+"source_identifier" = "local_source"
+"commit_identifier" = "2c8335f558fe15db9a526f4865fb9a8f9c608924"
+"time_identifier" = "2026-12-26T01:24:27Z"
+"storage_size" = 6346773
+"network_size" = 1841018
+"depends" = ["python312", "terminfo"]

@@ -1,0 +1,11 @@
+"name" = "opencv"
+"version" = "5.1.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4d1dd3aa262730c696c4d6080b182cd20837db90da4d0116c5f833609804c6ee"
+"source_identifier" = "e4f78fbcf1a773fbed69e14500e8b734963eb585"
+"commit_identifier" = "08cb090606fb691d5b03b8ef0d1ddc1441b05156"
+"patch_identifier" = "886b7b41dd7ac8e7bfc91b4ccf1d7fdd63be5634bb8a2e03280a3cf356e2f2d5"
+"time_identifier" = "2026-12-26T01:41:46Z"
+"storage_size" = 58817463
+"network_size" = 14627499
+"depends" = ["python312", "python3-numpy", "libjpeg", "libpng", "libtiff", "libwebp", "terminfo", "zlib"]

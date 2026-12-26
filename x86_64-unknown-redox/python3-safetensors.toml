@@ -1,0 +1,10 @@
+"name" = "python3-safetensors"
+"version" = "0.8.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "9d175136c4b1a11f6b3c7995d16c0b139bcc07f62aaba3a6862d2485d6b192f4"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "2c8335f558fe15db9a526f4865fb9a8f9c608924"
+"time_identifier" = "2026-12-26T01:25:27Z"
+"storage_size" = 1056275
+"network_size" = 311602
+"depends" = ["python312", "terminfo"]

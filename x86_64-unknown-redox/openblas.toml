@@ -1,0 +1,11 @@
+"name" = "openblas"
+"version" = "0.3.32"
+"target" = "x86_64-unknown-redox"
+"blake3" = "a25dbea982c9750955d9f9ef7aec9fa2a368ae99db1aa9280ae31db5413ca71d"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "08cb090606fb691d5b03b8ef0d1ddc1441b05156"
+"patch_identifier" = "0582b749fb07422fd56430676645fc46795f15ec3d6a71236200f51acf1db21a"
+"time_identifier" = "2026-12-26T01:41:46Z"
+"storage_size" = 21819452
+"network_size" = 4237207
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "python3-pillow"
+"version" = "13.0.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "9ea6a0cb2304858f8da6227c2ad861907e65027af263be043d0175e61bf4fe2a"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "2c8335f558fe15db9a526f4865fb9a8f9c608924"
+"time_identifier" = "2026-12-26T01:25:19Z"
+"storage_size" = 2012116
+"network_size" = 545717
+"depends" = ["python312", "freetype2", "libjpeg", "libtiff", "libwebp", "terminfo", "zlib"]
