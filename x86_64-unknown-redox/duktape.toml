@@ -1,0 +1,10 @@
+"name" = "duktape"
+"version" = "2.7.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4df3ea3e6e7e1e3dfbf2cde197aef15c959e7cd1dccd4deaa6066f66d89d4d49"
+"source_identifier" = "b0a17da888847bc9c73624ae3ba7f858ec327a9bbce9d287aee6a2489e518448"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 3658828
+"network_size" = 935386
+"depends" = []

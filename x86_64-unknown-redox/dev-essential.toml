@@ -1,0 +1,5 @@
+"name" = "dev-essential"
+"target" = "x86_64-unknown-redox"
+"commit_identifier" = "3c9b9cd92e35d5f8ff71b3ae5ab0c4b97cd6687b"
+"time_identifier" = "2026-12-25T04:51:09Z"
+"depends" = ["autotools", "cmake", "gcc13", "gcc13.cxx", "groff", "gawk", "file", "lua54", "m4", "meson", "nasm", "perl5", "python312", "patch", "pkg-config", "ripgrep", "rust", "uutils-grep", "uutils-sed"]

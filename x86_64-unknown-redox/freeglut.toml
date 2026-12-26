@@ -1,0 +1,11 @@
+"name" = "freeglut"
+"version" = "3.8.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "c9cf80674b97410ef914317760522e91ef9a2f2969a81ff89b43eb6e80c09def"
+"source_identifier" = "f0f61839c91b633c958afb2bf015f8067cd9fe650fce92cc68ed1a93aad74352"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "8948be16cbfacf1fd54fbde8379403717b111ff9324d9b1446c7a972a8360d18"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 758287
+"network_size" = 230317
+"depends" = ["libwayland", "libxkbcommon", "mesa"]

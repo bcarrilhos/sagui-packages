@@ -1,0 +1,10 @@
+"name" = "freefont"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6d3d538fb85eb5de0f726d6a2b895dd983f3b637d626a3d33ff2b032fa017fc8"
+"source_identifier" = "e950397741d84981106cf648fbc143c7827b61d637c86c916232d47aabdfe253"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 6973544
+"network_size" = 3329612
+"depends" = []

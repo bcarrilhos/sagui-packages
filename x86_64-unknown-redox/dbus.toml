@@ -1,0 +1,11 @@
+"name" = "dbus"
+"version" = "1.16.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "42f168a79bf48714972b04d56298cefe50b8c01d5db024c2facc2810cac61dbe"
+"source_identifier" = "b1d1f22858a8f04665e5dca29d194f892620f00fd3e3f4e89dd208e78868436e"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "6a834208f983f4e176e90de551cbdf051bc2443149705659fabbd9d991a07dcc"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 23324858
+"network_size" = 3144836
+"depends" = ["expat", "libx11"]

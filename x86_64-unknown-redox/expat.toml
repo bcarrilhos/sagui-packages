@@ -1,0 +1,10 @@
+"name" = "expat"
+"version" = "2.5.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "bb634a3f6bbf98ae101b9b8aaf8cc9c7259c9d89761343d83d9b763b733688e2"
+"source_identifier" = "ea89dd9a5a2e48d5e44fed38554b36a8f2e365a5091a99d08e30bfb1c15dda5e"
+"commit_identifier" = "bc459e8a302ef7c50d9da17d88e9b8cd39946882"
+"time_identifier" = "2026-12-05T05:02:54Z"
+"storage_size" = 316539
+"network_size" = 103164
+"depends" = []

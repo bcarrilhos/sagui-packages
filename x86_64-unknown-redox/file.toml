@@ -1,0 +1,10 @@
+"name" = "file"
+"version" = "5.48"
+"target" = "x86_64-unknown-redox"
+"blake3" = "9dc9be15c28258c754128661201715299f09d034b85ac0562457584ffbc5bb97"
+"source_identifier" = "9b75907db0d23cc8e123acd137c88da627ab98e001ed05960a2fd871a5abe4f2"
+"commit_identifier" = "3f2e3fcb8d3ebd2a32ff6830556868b8071a0c95"
+"time_identifier" = "2026-11-18T07:40:50Z"
+"storage_size" = 11066224
+"network_size" = 436171
+"depends" = []

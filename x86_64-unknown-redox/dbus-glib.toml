@@ -1,0 +1,11 @@
+"name" = "dbus-glib"
+"version" = "0.114"
+"target" = "x86_64-unknown-redox"
+"blake3" = "a590db426c0e5488ce7652d9a77475d52bbbee28a0e56cfd4e2a7edb56a545e8"
+"source_identifier" = "a632fb16525a201dd159b9538c6009ec717403d580a3741cbf96fd6f9af2828b"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 396366
+"network_size" = 118916
+"depends" = ["dbus", "expat", "gettext", "glib"]

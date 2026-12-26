@@ -1,0 +1,11 @@
+"name" = "gawk"
+"version" = "5.4.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "ac26d9b4bd1f450bb0498189b2dedec29515305a2c04ce0d0b310d244edc38f5"
+"source_identifier" = "866f769b1e97ea008f89cd211a2ec3e4d22a991df94b8a1dd126104bc4aba1bf"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "014295b04d8ee21cad5c75edf81a3dc37ebee8b1662871387af6a2269c9bc255"
+"time_identifier" = "2026-12-21T05:04:34Z"
+"storage_size" = 5149843
+"network_size" = 1112852
+"depends" = []

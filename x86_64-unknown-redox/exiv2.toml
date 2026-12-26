@@ -1,0 +1,11 @@
+"name" = "exiv2"
+"version" = "0.28.8"
+"target" = "x86_64-unknown-redox"
+"blake3" = "7c51ef77946847134c8a4a92162469dbc6c6a7b85fd9177e2330fd44642fd853"
+"source_identifier" = "2cd987a731236037b6b78cbff897d08685a8ef49"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "30f40b1c341ad3731d795442e32a222586b0864ecb64833853e482e5ea3f926a"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 5066439
+"network_size" = 1189085
+"depends" = ["inih", "libiconv", "zlib"]

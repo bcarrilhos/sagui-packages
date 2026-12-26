@@ -1,0 +1,10 @@
+"name" = "firefox"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "eeaadbdebd8d834ffcf08cc0044a71314524d38bb13950ef143a9b3f1d6a4b81"
+"source_identifier" = "beb6126fad007f25741d8f0af7bab5b9af9546b4"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"time_identifier" = "2026-12-23T05:12:16Z"
+"storage_size" = 367507737
+"network_size" = 81422992
+"depends" = ["atk", "cairo", "fontconfig", "freetype2", "gdk-pixbuf", "gettext", "glib", "gtk3", "harfbuzz", "libffi", "libicu", "liborbital", "nspr", "pango", "pixman", "xkeyboard-config", "zlib"]

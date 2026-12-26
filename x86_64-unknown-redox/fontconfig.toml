@@ -1,0 +1,11 @@
+"name" = "fontconfig"
+"version" = "2.16.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "3e81c3b130ffd6663e9055b810b14b5bbb86c318361e58569a612eea6f443a19"
+"source_identifier" = "5c95d48f5b9150f4a06d8acac12c25edaac956007df95a3bf527df02a5908f0e"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "ee72b897b4d9c9a2d3e667576d4bb65859642d9bdf86e5ff402ce5c6c3cf6b06"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 691742
+"network_size" = 242216
+"depends" = ["expat", "freetype2"]

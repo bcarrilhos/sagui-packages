@@ -1,0 +1,10 @@
+"name" = "freetype2"
+"version" = "2.13.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "83ed77a52faa2e63c8499de551abcf763e4b66f42151decf93a7cc4e8034c5e6"
+"source_identifier" = "07a01894ccdb584943ce817b57341a8595ce9a92bfaa77c602ec4757dfabd5e2"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 1812823
+"network_size" = 601281
+"depends" = ["libpng", "zlib"]

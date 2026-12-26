@@ -1,0 +1,11 @@
+"name" = "cogl"
+"version" = "1.22"
+"target" = "x86_64-unknown-redox"
+"blake3" = "a652cd62dfe190e4b55964ea33cda7aea71c5ad5b707506d66cece3a819424d6"
+"source_identifier" = "223495ca6149877b76ca31b43d1e8a47f2983f4c6c2dfc3ec50239599daa14cd"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "70765e4d81853b2800b57941bbb8522cb2ed56ef7335f8e3890d17ec1a9bb8cd"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 2811007
+"network_size" = 847882
+"depends" = ["cairo", "gettext", "glib", "harfbuzz", "libwayland", "libx11", "libxcomposite", "libxdamage", "libxext", "libxfixes", "libxrandr", "mesa", "pango"]

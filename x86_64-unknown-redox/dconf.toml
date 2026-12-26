@@ -1,0 +1,11 @@
+"name" = "dconf"
+"version" = "0.49"
+"target" = "x86_64-unknown-redox"
+"blake3" = "cda574068aa87d77c101d6013f852c8384f711675c5088eeff4d3b0c9f6f36dd"
+"source_identifier" = "41ee23bdab3208f7a08efa134a481c852874dc5846433a665c5a5149511a7659"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "0e0bb782fde70571ae37d22c08f686ebbcbe2b7112bd3d0d09771b2d3b7faf0e"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 387533
+"network_size" = 119586
+"depends" = ["glib"]

@@ -1,0 +1,10 @@
+"name" = "composer"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "dc67f718880e4fe495f0bca7f839492a09a8f729598b4a1dc6c29a245728c579"
+"source_identifier" = "local_source"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"time_identifier" = "2026-12-23T05:12:16Z"
+"storage_size" = 3847328
+"network_size" = 635637
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "cmake"
+"version" = "4.3.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "a6dfac417cb36f202b7dafc44d40e2ffea41ab2b23fc56f73014b79c3d16e96e"
+"source_identifier" = "cbd0121189df1502f61e8f12f044b4a901b1ea16c74c016b85714e4661b8537f"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"time_identifier" = "2026-12-23T05:12:16Z"
+"storage_size" = 61645648
+"network_size" = 17089472
+"depends" = ["curl", "expat", "libarchive", "libuv", "zlib"]

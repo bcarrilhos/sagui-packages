@@ -1,0 +1,10 @@
+"name" = "freepats"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "8aefd9656d1e33d81ba66eb7ca3300a1a392e93a676f62434317dd5ba4032739"
+"source_identifier" = "e9426beffe6906e45dc73e7a1ab728934cf9c0ea"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 33407236
+"network_size" = 25443409
+"depends" = []

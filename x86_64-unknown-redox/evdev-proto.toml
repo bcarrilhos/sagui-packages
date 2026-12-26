@@ -1,0 +1,10 @@
+"name" = "evdev-proto"
+"version" = "7.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "39a7b99930db91a82fa8a9be7ebbd1ed81170b97053145cd9e1a5ed526e0ab01"
+"source_identifier" = "9674119af32737eec57cd9c95aa4fe6a07b2080bc9324c1ce3f89005dbf8c509"
+"commit_identifier" = "e9f9b7c35861667fb13cf1d9554d34ca619dc6cf"
+"time_identifier" = "2026-12-08T05:05:59Z"
+"storage_size" = 32716
+"network_size" = 9642
+"depends" = []

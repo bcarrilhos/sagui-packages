@@ -1,0 +1,10 @@
+"name" = "dejavu"
+"version" = "2.37"
+"target" = "x86_64-unknown-redox"
+"blake3" = "bcddfb91cbdf22a38120580311cabd2a7d702f4fac73fe403ce7a29a9063b450"
+"source_identifier" = "b702bac8a0f8e0802758549da3b4d8041c3c83c3894e1e8a960eab53af18cce8"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 9637504
+"network_size" = 4082659
+"depends" = []

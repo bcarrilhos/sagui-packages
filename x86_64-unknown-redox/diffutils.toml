@@ -1,0 +1,10 @@
+"name" = "diffutils"
+"version" = "3.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "b3715991ef01d012fc25813cd807fea3b7bd8c5a8005b6c7a25f3848f712da88"
+"source_identifier" = "086a95093c15edcdb826e75ff4de6c2213de6fbd2eb13538d07bdc3286dfb4a4"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 580245
+"network_size" = 211439
+"depends" = []
