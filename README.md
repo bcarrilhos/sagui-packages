@@ -13,8 +13,9 @@ baixar nada à mão: o `apt` encontra o pacote, as dependências e confere a ass
 
 ## Assinatura
 
-Todo pacote é assinado com a chave pública de [`id_ed25519.pub.toml`](id_ed25519.pub.toml), que já vem
-gravada no sistema.
+O arquivo [`indice.toml`](x86_64-unknown-redox/indice.toml) tem o hash de tudo o que está aqui e é assinado
+com a chave pública de [`id_ed25519.pub.toml`](id_ed25519.pub.toml), que já vem gravada no sistema. O `apt`
+recusa o que não estiver nele, um índice antigo e um vencido.
 
 ## Origem e licenças
 
