@@ -1,0 +1,11 @@
+"name" = "clutter"
+"version" = "1.26"
+"target" = "x86_64-unknown-redox"
+"blake3" = "5b2888e368f64e9c5be1e032d65700626aae5116b0309eef2651f2bbda1809f7"
+"source_identifier" = "d4f369fd488111ad3a954e831b2e5525731c9c2cbc3d6a17f94ee42e60705227"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "e7f97c12ed92d5130e55bcd5ee949b088e2450d4825c8cc9589edd885c06b351"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 5924768
+"network_size" = 1559419
+"depends" = ["atk", "cairo", "cogl", "gettext", "glib", "json-glib", "libwayland", "libx11", "libxcomposite", "libxdamage", "libxkbcommon", "pango", "shared-mime-info"]

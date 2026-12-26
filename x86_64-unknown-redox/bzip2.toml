@@ -1,0 +1,10 @@
+"name" = "bzip2"
+"version" = "1.0.8"
+"target" = "x86_64-unknown-redox"
+"blake3" = "d92f45d97c7771cec1a960497a61c5600a96b888fe50d2a70c67e502dea0c6a5"
+"source_identifier" = "97af3f520629c65fe41292f77e6ca798fe594d7987bfb2aebe7c6fcdc7ab5ed2"
+"commit_identifier" = "9081612cab3f4ced2dc736535e7857b64b955741"
+"time_identifier" = "2026-11-16T05:04:24Z"
+"storage_size" = 462958
+"network_size" = 188642
+"depends" = []

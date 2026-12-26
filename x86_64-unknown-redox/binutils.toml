@@ -1,0 +1,10 @@
+"name" = "binutils"
+"version" = "0.1.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "85f30d49f6e3e125fd5f626d5a8efd95aab66aa5a3eee2d1604c092aea8622be"
+"source_identifier" = "d26234f8841c23c6c284f2892dfab5fde1c731ef"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 450028
+"network_size" = 180296
+"depends" = []

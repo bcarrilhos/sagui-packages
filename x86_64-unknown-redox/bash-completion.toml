@@ -1,0 +1,10 @@
+"name" = "bash-completion"
+"version" = "2.17.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "5c3cc08d51960a2197b4b31c2dd50003900c5136221b0cab476125b32c443419"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 1399828
+"network_size" = 707907
+"depends" = ["uutils-sed"]

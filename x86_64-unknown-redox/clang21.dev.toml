@@ -1,0 +1,10 @@
+"name" = "clang21.dev"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "440c7b0e71431d8db411389614f7f51bb92c6eadd395209e2422958d6a6e014f"
+"source_identifier" = "9c9daa44c511740a37eff408c46c2553885625ca"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 235753185
+"network_size" = 28741997
+"depends" = ["clang21"]

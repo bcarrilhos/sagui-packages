@@ -1,0 +1,10 @@
+"name" = "bash"
+"version" = "5.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "df62e40e1ab9ef4a3f051c36979958c732e87384a33a849811c72cf151e24dca"
+"source_identifier" = "5bf3ac6c18f3dc3fe3e049a1e10ea5ae5c5b39dac2356cd796730f49b273fd0f"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 9824829
+"network_size" = 2488070
+"depends" = ["ncursesw", "readline"]

@@ -1,0 +1,11 @@
+"name" = "atk"
+"version" = "2.38"
+"target" = "x86_64-unknown-redox"
+"blake3" = "939cd3d0275c42216fe381c2b319090530953434153933aca5e762241a5491ac"
+"source_identifier" = "cbc1b7ba03009ee5cc0e646d8a86117e0d65bf8d105f2e8714fbde0299a8012e"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "d15e5a629cbdf6fbf5b16b636d561b5ed07d3d0d0669999c07faa69389410328"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 1464388
+"network_size" = 457565
+"depends" = ["gettext", "glib"]

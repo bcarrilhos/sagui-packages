@@ -1,0 +1,10 @@
+"name" = "autoconf"
+"version" = "2.71"
+"target" = "x86_64-unknown-redox"
+"blake3" = "38a0a46c72f5ff3413335d7bbb7370fc46da04dc109583c4de4cfe0f7f310005"
+"source_identifier" = "da1cc8af8551c343de9f42af0ae53fd7dff3623487157623892b6cd7e3bb5692"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 3502447
+"network_size" = 899795
+"depends" = ["perl5"]

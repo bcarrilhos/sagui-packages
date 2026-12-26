@@ -1,0 +1,10 @@
+"name" = "boost.dev"
+"version" = "1.90.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "64db38e40236c21fee3f86cb0676f02abdcf6365fc94d4f4a7b25dfe07ded437"
+"source_identifier" = "1c1b0fe7596e3f72dba529b2d0bc6d330cc00610f8d3b3e3b6f20bad43fc388d"
+"commit_identifier" = "332fb5e78561e6805ddd87bc8758093f02f564ba"
+"time_identifier" = "2026-10-13T05:00:31Z"
+"storage_size" = 184383832
+"network_size" = 30756783
+"depends" = ["boost"]

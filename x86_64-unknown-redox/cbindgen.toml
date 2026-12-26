@@ -1,0 +1,10 @@
+"name" = "cbindgen"
+"version" = "0.29.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "41d7831e1853099eb7ff5917bc6cb75d9d462bba1b9036e869c778e1d4b988f9"
+"source_identifier" = "2b757a22bab77981e5d414d554db7a5d6109e727"
+"commit_identifier" = "81bc5bf19a6d2a8fb5c36ee972b2fec2b8a7af38"
+"time_identifier" = "2026-08-23T05:19:22Z"
+"storage_size" = 5077620
+"network_size" = 1381439
+"depends" = []

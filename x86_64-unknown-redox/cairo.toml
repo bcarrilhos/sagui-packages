@@ -1,0 +1,11 @@
+"name" = "cairo"
+"version" = "1.18.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "e8547e04be3f366d3d39db618290b3677885a337df17cef4197da934c31b82af"
+"source_identifier" = "b9fa14e02f85ec4e72396c62236c98502d04dbbdf8daf01ab9557a1c7aa7106e"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "2e114591534218e8426ebaae02a0bc5567c100e70cb45bacb2a7706c09773ade"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 1975987
+"network_size" = 702075
+"depends" = ["fontconfig", "freetype2", "glib", "libpng", "libx11", "libxcb", "pixman", "zlib"]

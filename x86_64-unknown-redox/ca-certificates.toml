@@ -1,0 +1,10 @@
+"name" = "ca-certificates"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1ef951b44b84f444d8370a49a9cd98f898dc07d686ea81d9009c29a309cfd1bf"
+"source_identifier" = "6c166474d83f918c407843c11d0ca86b69acc220"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 1725994
+"network_size" = 867908
+"depends" = []

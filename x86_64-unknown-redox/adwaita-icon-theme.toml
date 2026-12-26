@@ -1,0 +1,10 @@
+"name" = "adwaita-icon-theme"
+"version" = "49.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "10d7eaac8ad94da4afa97ef62c26e10aa05a24834c0abc95d7053eb19e80ee3e"
+"source_identifier" = "757eedf680c4ae564d887dd9eccfeab2d4101e0bdfdb10288a072ba4530fb0e5"
+"commit_identifier" = "1ad7f7e2acef1c4e3241107e2ea28fd87dff7608"
+"time_identifier" = "2026-09-29T05:03:53Z"
+"storage_size" = 13453650
+"network_size" = 1051566
+"depends" = []
