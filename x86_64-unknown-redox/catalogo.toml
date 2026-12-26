@@ -246,6 +246,9 @@
 "openblas" = { "versao" = "0.3.32", "descricao" = "Álgebra linear rápida (BLAS e LAPACK)", "secao" = "bibliotecas", "baixar" = 4237207, "ocupa" = 21819452, "blake3" = "a25dbea982c9750955d9f9ef7aec9fa2a368ae99db1aa9280ae31db5413ca71d", "conteudo" = "64e979ab04fe058d340e006ff5e11a2a775b3c37e8b81f02e372cec44ca513b4", "depende" = [] }
 "opencv" = { "versao" = "5.1.0", "descricao" = "Visão computacional: imagens, vídeo e redes neurais, em C++ e Python", "secao" = "imagem", "baixar" = 14627499, "ocupa" = 58817463, "blake3" = "4d1dd3aa262730c696c4d6080b182cd20837db90da4d0116c5f833609804c6ee", "conteudo" = "14a5ee6060503e1ab7b79ae173dbb007cae0ef93ea4c03835280c63cc6b2b035", "depende" = ["python312", "python3-numpy", "libjpeg", "libpng", "libtiff", "libwebp", "terminfo", "zlib"] }
 "openexr" = { "versao" = "3.4.7", "descricao" = "", "secao" = "bibliotecas", "baixar" = 1369190, "ocupa" = 5153549, "blake3" = "fe6beccebe260134448aebf23e523884a35a7702464adc97169fc506ea4814c2", "conteudo" = "c04b1a3ba9a3d9c49b9616152d04ca909a9c37caa835ebb9e596729af420d018", "depende" = ["libdeflate", "libimath", "libstdcxx"] }
+"openjdk21" = { "versao" = "21.0.13.1", "descricao" = "Linguagem Java, com o compilador e as ferramentas (OpenJDK 21)", "secao" = "desenvolvimento", "baixar" = 41392427, "ocupa" = 182518075, "blake3" = "e70c15780402ea956e1d755194991b411b2494d6f99edd1bc20a99fcb1a3a3dd", "conteudo" = "afe60e99a93536df488fcf51f4bfef11ffd4e7243579e41e5a39fe34003c671a", "depende" = ["fontconfig", "freefont", "freetype2"] }
+"openjdk21.fontes" = { "versao" = "21.0.13.1", "descricao" = "Linguagem Java, com o compilador e as ferramentas (OpenJDK 21)", "secao" = "desenvolvimento", "baixar" = 49136318, "ocupa" = 53669754, "blake3" = "676a0121100a9f506c4fadd2edec502daa178c96a4ccebd22a6665bdb628cee8", "conteudo" = "ef8f856ccce58286c7ce554a9001fc97f5cd3bfe1a5cd57704ad2a5a360ddcd5", "depende" = ["openjdk21"] }
+"openjdk21.jmods" = { "versao" = "21.0.13.1", "descricao" = "Linguagem Java, com o compilador e as ferramentas (OpenJDK 21)", "secao" = "desenvolvimento", "baixar" = 77994711, "ocupa" = 84430750, "blake3" = "0ca1bb0c1a80b2f73ffe24b9c913e2d350b3912780762466dfb0461bddaa70c2", "conteudo" = "bd6bffd42db4188d3813d364a0fae20e30872cff520dd1cdd71233e35c20670b", "depende" = ["openjdk21"] }
 "openjpeg" = { "versao" = "2.5.4", "descricao" = "", "secao" = "bibliotecas", "baixar" = 524475, "ocupa" = 1444081, "blake3" = "a47ae900d53ec3294b355db12d15bdf088a7d80d3bd875d862b4c9e5d50434f9", "conteudo" = "5c52239c7a03fc089b939c52dfcd55df6308a9433093c0268b7d810177ed2bb8", "depende" = [] }
 "openssh" = { "versao" = "10.6", "descricao" = "Acesso remoto seguro (ssh, scp e sftp)", "secao" = "rede", "baixar" = 2842942, "ocupa" = 12154175, "blake3" = "63a98c31ad8c93f60fb584bf31e7fe3fdd2694d595ebf2af07a4e4c66e4aea08", "conteudo" = "eec80aa4c7fccfbbde0234f17400f503904133574e2be45739d308f0dc45e790", "depende" = ["libedit", "libldns", "openssl3", "zlib"] }
 "openssl1" = { "versao" = "", "descricao" = "Library for SSL/TLS (API version 1.x)", "secao" = "bibliotecas", "baixar" = 2868350, "ocupa" = 10716623, "blake3" = "0fcdd4e122be4e24571192659e1d015f1ba7435e541b8c8ec5d8eee3fb2d61a5", "conteudo" = "77c5ca5d2c26c5b0d08815314d410ddf4e460c6abcd0e68becdd54450dbb1931", "depende" = [] }
@@ -402,6 +405,15 @@
 "lua" = ["lua54"]
 "lua5.4" = ["lua54"]
 "tclsh" = ["tcl"]
+"java" = ["openjdk21"]
+"javac" = ["openjdk21"]
+"jdk" = ["openjdk21"]
+"openjdk" = ["openjdk21"]
+"default-jdk" = ["openjdk21"]
+"default-jre" = ["openjdk21"]
+"openjdk-21-jdk" = ["openjdk21"]
+"openjdk-21-jre" = ["openjdk21"]
+"openjdk-21-source" = ["openjdk21.fontes"]
 "build-essential" = ["dev-essential"]
 "gcc" = ["gcc13"]
 "g++" = ["gcc13", "gcc13.cxx"]
@@ -457,9 +469,9 @@
 "numpy" = ["python3-numpy"]
 "pandas" = ["python3-pandas"]
 "pydantic" = ["python3-pydantic"]
-"pydantic-core" = ["python3-pydantic-core"]
 "safetensors" = ["python3-safetensors"]
-"typing-extensions" = ["python3-typing-extensions"]
+"pydantic-core" = ["python3-pydantic-core"]
 "setuptools" = ["python3-setuptools"]
 "yaml" = ["python3-yaml"]
+"typing-extensions" = ["python3-typing-extensions"]
 "tokenizers" = ["python3-tokenizers"]
