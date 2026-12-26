@@ -1,0 +1,11 @@
+"name" = "senthym"
+"version" = "1.1.8"
+"target" = "x86_64-unknown-redox"
+"blake3" = "edda9b70720dca81f72b06932f07f778cb78a342fceac3576d4538db7e0e09d6"
+"source_identifier" = "f417b6096069e64936aee014f3f067e911fb8952"
+"commit_identifier" = "c5626cc72a48d7a5099d55ebc433a7cdcc29a484"
+"patch_identifier" = "8cb59e50d1060bee60529bfea4475aeb27d90008f46cc00b37341551d8750f20"
+"time_identifier" = "2026-12-26T07:52:04Z"
+"storage_size" = 12563006
+"network_size" = 4624806
+"depends" = ["ffmpeg6", "nodejs-21", "python312"]
