@@ -1,0 +1,10 @@
+"name" = "poppler-data"
+"version" = "0.4.12"
+"target" = "x86_64-unknown-redox"
+"blake3" = "606a094d1f601124344165a3c8b936366126b63cc8ad67045c6ba4e656b0cfbc"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "445c556af6407027d69ce7e0dec9f44d858b7c9a"
+"time_identifier" = "2026-10-10T05:00:49Z"
+"storage_size" = 13007761
+"network_size" = 2664822
+"depends" = []

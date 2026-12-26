@@ -1,0 +1,11 @@
+"name" = "python312"
+"version" = "3.12.16"
+"target" = "x86_64-unknown-redox"
+"blake3" = "a116e5904aac4cf3c7aec0d27f5722938369779b7eac96faa55050936da82615"
+"source_identifier" = "64f6bad790874696e4b6cbcf02d5e1d6ec668044857fca97e82d9f894abc1817"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "801204b1143719a68a65f9ef936db5f562599d4ededc212c9cf09af3b7545744"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 63167685
+"network_size" = 19438685
+"depends" = ["bzip2", "libffi", "ncursesw", "openssl3", "readline", "sqlite3", "terminfo", "xz", "zlib"]

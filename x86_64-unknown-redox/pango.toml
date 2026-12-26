@@ -1,0 +1,11 @@
+"name" = "pango"
+"version" = "1.56"
+"target" = "x86_64-unknown-redox"
+"blake3" = "beec765a9d87209dc6917d1fa2168a8febcfe57c19e028fd733d05fa915e166f"
+"source_identifier" = "78542feaaf007c1d648b94c4e9b6655ed7515d27ce434766aea99bef886c21ac"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "936041f8f3cbe71b4b7d6cfddad93526cd4fc827c500a357e89343fdafca7d9f"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 1099947
+"network_size" = 343815
+"depends" = ["cairo", "fontconfig", "freetype2", "fribidi", "glib", "harfbuzz"]

@@ -1,0 +1,10 @@
+"name" = "openjpeg"
+"version" = "2.5.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "a47ae900d53ec3294b355db12d15bdf088a7d80d3bd875d862b4c9e5d50434f9"
+"source_identifier" = "6c4a29b00211eb0430fa0e5e890f1ce5c80f409f"
+"commit_identifier" = "332fb5e78561e6805ddd87bc8758093f02f564ba"
+"time_identifier" = "2026-10-13T05:00:31Z"
+"storage_size" = 1444081
+"network_size" = 524475
+"depends" = []

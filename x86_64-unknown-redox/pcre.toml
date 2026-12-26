@@ -1,0 +1,10 @@
+"name" = "pcre"
+"version" = "8.42"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4f412b9cf6b1aec702f3914a2169af0e8b3a3598e9de93b5f47117dd2a5dcb88"
+"source_identifier" = "12d515ba12a816994def6b1e7196b5783fd2cfe495733a9167fa4d71dbe10248"
+"commit_identifier" = "1f33c62b8612b62366f21b954b1eacca18ba98dc"
+"time_identifier" = "2026-11-15T04:59:59Z"
+"storage_size" = 2797790
+"network_size" = 883413
+"depends" = []

@@ -1,0 +1,11 @@
+"name" = "pkg-config"
+"version" = "0.29.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "9a22fb7d665ab5cf293f37e449edcf335d751a490d13e508c84d4d2db1094e34"
+"source_identifier" = "713372b09a1fafeec130dc9bf812a3880f2a90496af5d2194e508d91ccf667d0"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "d15e5a629cbdf6fbf5b16b636d561b5ed07d3d0d0669999c07faa69389410328"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 165990
+"network_size" = 38170
+"depends" = ["gettext", "glib"]

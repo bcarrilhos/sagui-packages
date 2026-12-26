@@ -1,0 +1,10 @@
+"name" = "pixman"
+"version" = "0.46.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "542d49208046de031fe4dcebf27714c54650b68452e391eb47bb1b34ae2a81ae"
+"source_identifier" = "379369245a0bbd13784bf550c87622964a6aba87edf598ffa137dc10201746e0"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 1217670
+"network_size" = 406344
+"depends" = []

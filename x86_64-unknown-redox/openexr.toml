@@ -1,0 +1,10 @@
+"name" = "openexr"
+"version" = "3.4.7"
+"target" = "x86_64-unknown-redox"
+"blake3" = "fe6beccebe260134448aebf23e523884a35a7702464adc97169fc506ea4814c2"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "013138df11416f9e31e75faf90ccd955447ec5c1"
+"time_identifier" = "2026-11-26T13:03:59Z"
+"storage_size" = 5153549
+"network_size" = 1369190
+"depends" = ["libdeflate", "libimath", "libstdcxx"]

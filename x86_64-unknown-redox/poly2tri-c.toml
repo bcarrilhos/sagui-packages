@@ -1,0 +1,11 @@
+"name" = "poly2tri-c"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6d4d6e9f641ee9383c65397e51e813a6678b089bda81bbffe45c96114db51882"
+"source_identifier" = "5ac75d6f09e4de35ef33289c69bc1d46c2a04970"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "48bceb2c87ebc148abb390051597caa961dd888e28567b028cdbba2d2fe6c644"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 280205
+"network_size" = 101297
+"depends" = ["gettext", "glib"]

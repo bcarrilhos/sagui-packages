@@ -1,0 +1,10 @@
+"name" = "patch"
+"version" = "2.7.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "dc6062c087580b48877b0ad391b09ef408d2f9df4fa5a5120e94e268f33ee7a6"
+"source_identifier" = "d46d14c12aa4ea51e356bf92091c368fd871e1d770b94bc29027886737aecd5f"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 247110
+"network_size" = 103832
+"depends" = []

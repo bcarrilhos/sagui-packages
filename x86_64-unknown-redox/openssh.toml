@@ -1,0 +1,12 @@
+"name" = "openssh"
+"version" = "10.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "63a98c31ad8c93f60fb584bf31e7fe3fdd2694d595ebf2af07a4e4c66e4aea08"
+"source_identifier" = "5ac4ab37a02f6185f9cfb6373d29a8aac2dad021b16bfc810482780b2c105004"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "4019ef2b1292462c560725777f73836e9a944ce3b443aff3aa2af86073ae2db0"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 12154175
+"network_size" = 2842942
+"depends" = ["libedit", "libldns", "openssl3", "zlib"]
+"triggers" = [{ "files" = ["etc/ssh/ssh_host_rsa_key", "etc/ssh/ssh_host_rsa_key.pub", "etc/ssh/ssh_host_ecdsa_key", "etc/ssh/ssh_host_ecdsa_key.pub", "etc/ssh/ssh_host_ed25519_key", "etc/ssh/ssh_host_ed25519_key.pub"], "action" = ["usr/bin/ssh-keygen", "-A"], "once" = true }]

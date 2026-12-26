@@ -1,0 +1,10 @@
+"name" = "onefetch"
+"version" = "3.5.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "78003d9fd0f1716af9cb28ff7ef31c76d593e5d216089d5175ef814a92920cae"
+"source_identifier" = "c16b3a7154bccae9784e5288f7a8bdf9b0bd63a1"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"time_identifier" = "2026-12-23T05:12:16Z"
+"storage_size" = 13752436
+"network_size" = 4999462
+"depends" = []

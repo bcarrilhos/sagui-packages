@@ -1,0 +1,10 @@
+"name" = "rldd"
+"version" = "0.4.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "e11495052c93223c73d2cf757df16c2b5f915a3a2fdf0edf1546ccf683e986a6"
+"source_identifier" = "e147c156fb8e4be87fbd36ae84be88baf90f03cc"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 240496
+"network_size" = 94940
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "pcre2"
+"version" = "10.45"
+"target" = "x86_64-unknown-redox"
+"blake3" = "c59537673bf063ccd64b398afd99c1b6f4fd0371b011d2a30426c55a1b6c8a8c"
+"source_identifier" = "aea544846f9a03c1ec62c9f8d1c9a4187cc3cce557e53e6876eb6a58c7cdd9fe"
+"commit_identifier" = "1f33c62b8612b62366f21b954b1eacca18ba98dc"
+"time_identifier" = "2026-11-15T04:59:59Z"
+"storage_size" = 3664017
+"network_size" = 1140572
+"depends" = []

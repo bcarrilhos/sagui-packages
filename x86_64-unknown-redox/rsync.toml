@@ -1,0 +1,10 @@
+"name" = "rsync"
+"version" = "3.5.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6eaa1527623344aa6cfe75cfeb9daa0ec620021c748afa326f3bbe12d44b8733"
+"source_identifier" = "bafd113fecb286d462dbb0455078421a72fc73f3360a6c9f05c369f1c8707e1b"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 1028507
+"network_size" = 385465
+"depends" = ["lz4", "openssl3", "xxhash", "zstd"]

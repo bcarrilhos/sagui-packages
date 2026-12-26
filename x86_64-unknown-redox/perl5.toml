@@ -1,0 +1,11 @@
+"name" = "perl5"
+"version" = "5.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "cebe8415bc50d69918fd4afc7180b2551a5d474b1b91b7850be488ed918897fc"
+"source_identifier" = "8bfcbb999e0795a64ca90e1ba7308f49c30ab2619ffa25fa425527c4bfca5e0f"
+"commit_identifier" = "c5629c14aaa9fb15661a8dbd2d6c7135f412649a"
+"patch_identifier" = "4206d1b712b43e4fb03fe3a27b2795f4003658b8acb30aa206e86c13cae11b8c"
+"time_identifier" = "2026-12-23T21:57:19Z"
+"storage_size" = 73617867
+"network_size" = 13828621
+"depends" = []

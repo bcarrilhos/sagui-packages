@@ -1,0 +1,10 @@
+"name" = "readline"
+"version" = "8.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4c9c0fc4606a33bb8866a4844aa66f55e64230f11b42dbcf712c44d5f6f7b3e8"
+"source_identifier" = "7109f094062bda387a0c16b4875375b96e36437bebbbd8d8f91bb27ba01d687f"
+"commit_identifier" = "f71658dfca2b978bee55a4c19d95ab926a948c21"
+"time_identifier" = "2026-11-17T05:04:24Z"
+"storage_size" = 1898418
+"network_size" = 456303
+"depends" = ["ncursesw"]
