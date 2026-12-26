@@ -8,8 +8,8 @@ apt search imagem
 sudo apt install python3 git
 ```
 
-Os arquivos ficam na [versão `x86_64-unknown-redox`](../../releases/tag/x86_64-unknown-redox). Não é
-preciso baixar nada à mão: o `apt` encontra o pacote, as dependências e confere a assinatura.
+Os arquivos ficam em [`x86_64-unknown-redox/`](x86_64-unknown-redox). Não é preciso
+baixar nada à mão: o `apt` encontra o pacote, as dependências e confere a assinatura.
 
 ## Assinatura
 
