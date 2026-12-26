@@ -1,0 +1,10 @@
+"name" = "programas-linux"
+"version" = "0.1.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "295387a1fb834b4703ac338b36d6f226ac68dff616a467d42bec9597a6b529f0"
+"source_identifier" = "local_source"
+"commit_identifier" = "9d4d141057da6ace36b8cb22a74d289f458257f0"
+"time_identifier" = "2026-12-26T18:49:07Z"
+"storage_size" = 864580
+"network_size" = 296086
+"depends" = ["sagui-linux", "curl", "ca-certificates"]

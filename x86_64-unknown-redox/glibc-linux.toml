@@ -1,0 +1,10 @@
+"name" = "glibc-linux"
+"version" = "2.39"
+"target" = "x86_64-unknown-redox"
+"blake3" = "9b182afa40a2f2042b6f44162a23a303db1b17b54f9f5fb5f508eaf48f5f55d6"
+"source_identifier" = "local_source"
+"commit_identifier" = "9d4d141057da6ace36b8cb22a74d289f458257f0"
+"time_identifier" = "2026-12-26T18:48:36Z"
+"storage_size" = 7359555
+"network_size" = 2268053
+"depends" = []

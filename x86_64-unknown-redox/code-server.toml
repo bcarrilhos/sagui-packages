@@ -1,0 +1,10 @@
+"name" = "code-server"
+"version" = "4.151.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "d71f4d4af730d5b03e182b67479590aeb2e2196c9844629890857e84df36aa89"
+"source_identifier" = "bbb68b62d881c8edacdb5cdf313e7cc50ddb7d6f3916d1ec9e577c028ab77711"
+"commit_identifier" = "e92eed229bb7f1f80dd993dc865742e2611d3e69"
+"time_identifier" = "2026-12-26T19:33:12Z"
+"storage_size" = 205385626
+"network_size" = 63585241
+"depends" = ["node-linux", "webkitgtk3", "ripgrep", "bash", "sed"]

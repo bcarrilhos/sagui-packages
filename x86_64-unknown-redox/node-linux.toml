@@ -1,0 +1,10 @@
+"name" = "node-linux"
+"version" = "24.22.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "9c7d8e88f89ddf083c54bae24f49ef87b5ea7e026924d4d059b32a27d66c5545"
+"source_identifier" = "c7c67aafc4d8d4156c8de14a26dfca63ce5d8965293d8b6a355305c8aa38f9f7"
+"commit_identifier" = "9d4d141057da6ace36b8cb22a74d289f458257f0"
+"time_identifier" = "2026-12-26T18:51:19Z"
+"storage_size" = 127051057
+"network_size" = 30202923
+"depends" = ["sagui-linux", "glibc-linux"]

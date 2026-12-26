@@ -1,0 +1,10 @@
+"name" = "programas-linux.tamery"
+"version" = "0.1.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "24ccc93ef395dcdb8755aa6b386ac004023dd1df6bd32f3fae151ab331782638"
+"source_identifier" = "local_source"
+"commit_identifier" = "9d4d141057da6ace36b8cb22a74d289f458257f0"
+"time_identifier" = "2026-12-26T18:49:07Z"
+"storage_size" = 1126
+"network_size" = 1075
+"depends" = ["programas-linux"]

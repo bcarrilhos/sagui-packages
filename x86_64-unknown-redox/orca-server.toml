@@ -1,0 +1,10 @@
+"name" = "orca-server"
+"version" = "1.4.323"
+"target" = "x86_64-unknown-redox"
+"blake3" = "953372722714cc4f5dd55cebf8a858ef13e892fe13678f6c0a02de719032a967"
+"source_identifier" = "761cc85d8f15d4397697fe6a3f18498240c9b0d1df7ae1597deda7bd05526c16"
+"commit_identifier" = "9d4d141057da6ace36b8cb22a74d289f458257f0"
+"time_identifier" = "2026-12-26T19:04:38Z"
+"storage_size" = 177658029
+"network_size" = 49229748
+"depends" = ["node-linux", "orca-client", "git", "bash"]
