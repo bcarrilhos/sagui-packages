@@ -1,0 +1,11 @@
+"name" = "gcc13.cxx"
+"version" = "13.2.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "95c9a964ec294ba0b676665aaabab0f317253a6a7d2d40f77d513508b3b0e3f6"
+"source_identifier" = "f7a389f59c648bdfff59729fa8128c02f73d1d25"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "5e2d7284a7ae4b7233c965d1909ef575114c8305d113e0cefb29126ee940f77b"
+"time_identifier" = "2026-12-21T09:51:35Z"
+"storage_size" = 71478094
+"network_size" = 15564048
+"depends" = ["gcc13"]

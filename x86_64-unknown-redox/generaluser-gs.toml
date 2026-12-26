@@ -1,0 +1,10 @@
+"name" = "generaluser-gs"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "33cc4164ef89b5bf47fa169db71a22acd1bc28255d5de61151535e08c3624985"
+"source_identifier" = "231d3a3854ba1d73ec3dd0b1e377a627a8d3a115"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 31287804
+"network_size" = 26543342
+"depends" = []

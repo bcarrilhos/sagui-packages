@@ -1,0 +1,10 @@
+"name" = "glslang"
+"version" = "16.7.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "2ce9cebb838b4c4f49e5d5dc8c94cfb78d48d13f652d6889aae3800a5145e374"
+"source_identifier" = "d1af4663be4afac702c852479b233a93272165b9"
+"commit_identifier" = "e9f9b7c35861667fb13cf1d9554d34ca619dc6cf"
+"time_identifier" = "2026-12-08T05:05:59Z"
+"storage_size" = 4787242
+"network_size" = 1355578
+"depends" = []

@@ -1,0 +1,11 @@
+"name" = "gnu-binutils"
+"version" = "2.43.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "31dcdedc99c32912b14609d2a71d647b2008c3361d58214e77fc08969d962c22"
+"source_identifier" = "f074c81313b70eabc58ce9a9411cd771c5fa2433792d0ad8abcc45f603f58ed6"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "c794511e0327afb0d1604cbb2d4e2a000040c27a274114e0c8102c6e53af3a3d"
+"time_identifier" = "2026-12-21T05:04:34Z"
+"storage_size" = 15848088
+"network_size" = 2876781
+"depends" = ["zlib"]

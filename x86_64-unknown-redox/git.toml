@@ -1,0 +1,10 @@
+"name" = "git"
+"version" = "2.56.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "0485ce2a18aee7310741acad9ac29bfd54ca0b5455f8ed11e625514de0e17e16"
+"source_identifier" = "596b02fea3d67e2ca45208aabebc92d2c14e7f2827f82cba59a630d55eea0854"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-21T15:12:59Z"
+"storage_size" = 32939849
+"network_size" = 12303661
+"depends" = ["ca-certificates", "curl", "expat", "openssl3", "zlib"]

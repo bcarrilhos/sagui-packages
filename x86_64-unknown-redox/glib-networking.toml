@@ -1,0 +1,11 @@
+"name" = "glib-networking"
+"version" = "2.80"
+"target" = "x86_64-unknown-redox"
+"blake3" = "d1fe2d7e78ec0c20b53f15a9d009618f97eebf4f6e275aaa284989407a292dc1"
+"source_identifier" = "114a3ea41ea33d8cd01a61381b49fbf60278212ddd88c65f70c26137217be3fd"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "740133b15257e9a2807c6fa3211f6bcd5379528b38aa754ee9e0abdc6562a7f7"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 691374
+"network_size" = 239375
+"depends" = ["gettext", "glib", "gnutls3"]

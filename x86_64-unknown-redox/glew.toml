@@ -1,0 +1,10 @@
+"name" = "glew"
+"version" = "2.3.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "24aff249d25b7929c3c4c58c03e6da1fe4b520c40265d34731da7dd9325f6231"
+"source_identifier" = "d0675224cd9bd6fb4f4cdaa9599e8241b689b8c1cfb26981c012343c43c0c525"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 2636560
+"network_size" = 386506
+"depends" = ["mesa"]

@@ -1,0 +1,10 @@
+"name" = "gnu-grep"
+"version" = "3.12"
+"target" = "x86_64-unknown-redox"
+"blake3" = "337a37709e9bd6539aafae320974be7c9312d8318934d16a40edd72d85aef066"
+"source_identifier" = "e15c2e03ff6e9e7e8fb7c726539e10b6ff17ecfc3d6961f7419e948d31043f4f"
+"commit_identifier" = "dac4e7e44db1fcbc99f017a6faa773ac9df57b97"
+"time_identifier" = "2026-12-15T23:23:00Z"
+"storage_size" = 439560
+"network_size" = 156252
+"depends" = []

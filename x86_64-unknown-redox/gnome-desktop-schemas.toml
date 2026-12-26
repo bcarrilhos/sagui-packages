@@ -1,0 +1,10 @@
+"name" = "gnome-desktop-schemas"
+"version" = "50.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "b6048281648694b99b40c014da68e7aef00fca87bfd084f107b911f9c7d34e86"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "3908bb6de5e0df85b748189f3b43cb75f72cb9d9"
+"time_identifier" = "2026-07-12T03:45:28Z"
+"storage_size" = 6387775
+"network_size" = 1573496
+"depends" = []

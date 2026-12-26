@@ -1,0 +1,12 @@
+"name" = "glib"
+"version" = "2.87"
+"target" = "x86_64-unknown-redox"
+"blake3" = "cb0e615b9137c582b0aef347f7d40a9ff29c8455dfd09786e37958465c6892ed"
+"source_identifier" = "26b77ae24bc02f85d1c6742fe601167b056085f117cda70da7b805cefa6195e9"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "93b1c0a349bc4b65b50aacda1f5ca841c57546c37493459bfe2db77414bf9d43"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 18879186
+"network_size" = 4857881
+"depends" = ["gettext", "libffi", "libiconv", "libinotify-stub", "pcre2", "zlib"]
+"triggers" = [{ "paths" = ["usr/share/glib-2.0/schemas/*.gschema.xml", "usr/share/glib-2.0/schemas/*.gschema.override", "usr/share/glib-2.0/schemas/*.enums.xml"], "dirs" = ["var/lib/glib-2.0/schemas"], "action" = ["usr/bin/sh", "-ec", "mkdir -p /var/lib/glib-2.0/schemas\u000aglib-compile-schemas --targetdir=/var/lib/glib-2.0/schemas /usr/share/glib-2.0/schemas\u000a"], "upward" = true }, { "paths" = ["usr/lib/gio/modules/*.so"], "dirs" = ["var/lib/gio/modules"], "action" = ["usr/bin/sh", "-ec", "rm -rf /var/lib/gio/modules\u000amkdir -p /var/lib/gio/modules\u000afor f in /usr/lib/gio/modules/*.so; do\u000a    ln -s \"$f\" /var/lib/gio/modules/\u000adone\u000agio-querymodules /var/lib/gio/modules\u000arm -f /var/lib/gio/modules/*.so\u000a"], "upward" = true }]

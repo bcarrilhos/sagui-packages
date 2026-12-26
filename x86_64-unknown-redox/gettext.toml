@@ -1,0 +1,10 @@
+"name" = "gettext"
+"version" = "1.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6ca96f2e4efcf9c80ae1048e780cc6a08d8aca23109ea5e00dae241c6815764c"
+"source_identifier" = "32f6a70452d4f035215ece179cbe95b4e22d5e6096bc2fe444b895f8c2ab64dd"
+"commit_identifier" = "dac4e7e44db1fcbc99f017a6faa773ac9df57b97"
+"time_identifier" = "2026-12-16T19:40:39Z"
+"storage_size" = 32578282
+"network_size" = 7742212
+"depends" = ["libiconv"]
