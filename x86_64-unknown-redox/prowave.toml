@@ -1,11 +1,11 @@
 "name" = "prowave"
 "version" = "0.3.3"
 "target" = "x86_64-unknown-redox"
-"blake3" = "b73b5f76715b06ba6c56e38c56f47e5729ae4f02b6f1c355354d7ab33c3384b0"
+"blake3" = "c1eeb8f0322794e7a46a5189ebb701fb4402ce48465070ac88c89d85b84a6802"
 "source_identifier" = "fb515fafc3253f29830e087b6ecd775e6c731a1b"
-"commit_identifier" = "c5626cc72a48d7a5099d55ebc433a7cdcc29a484"
-"patch_identifier" = "5a67ebee8ca102aa5aa9493452a6f2daf55a31c2c24bdd3b1636cdff29426431"
-"time_identifier" = "2026-12-26T07:45:41Z"
-"storage_size" = 24227694
-"network_size" = 7899999
+"commit_identifier" = "34a647e909f9962ebf557add21ec436e2637e06e"
+"patch_identifier" = "5745b1f37289788b17057619f377f8362511f9bfef6bc23f18269bf5d238e0dc"
+"time_identifier" = "2026-12-26T08:45:46Z"
+"storage_size" = 24228749
+"network_size" = 7900424
 "depends" = []

@@ -1,0 +1,9 @@
+"name" = "firmware-intel-wifi"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6cc4babf6e709c95b20ace8dd5356d72c1067093777bb895e9500438ec125b23"
+"source_identifier" = "local_source"
+"time_identifier" = "2026-12-26T11:51:12Z"
+"storage_size" = 26713475
+"network_size" = 26713475
+"depends" = []

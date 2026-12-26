@@ -1,0 +1,10 @@
+"name" = "base.driver-ac97d"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "ae1feaf427c13efdeabc1a74be80d1cd32415af71ba6d6d4ff568ac6f04e988e"
+"source_identifier" = "63f882cb4d6d63fb696467ce57d06e7abc051ff3"
+"patch_identifier" = "47ff04a4a8efa6b21a53d0a7337530ba58f496f01cc373a8aedbd21f160ee288"
+"time_identifier" = "2026-12-26T11:51:12Z"
+"storage_size" = 817348
+"network_size" = 817348
+"depends" = ["base"]

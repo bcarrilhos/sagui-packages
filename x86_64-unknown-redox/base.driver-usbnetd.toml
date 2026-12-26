@@ -1,0 +1,10 @@
+"name" = "base.driver-usbnetd"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "87188956a68ba967844757a9edbd8a972cf6a3127f1318b334ee6b430e749d82"
+"source_identifier" = "63f882cb4d6d63fb696467ce57d06e7abc051ff3"
+"patch_identifier" = "47ff04a4a8efa6b21a53d0a7337530ba58f496f01cc373a8aedbd21f160ee288"
+"time_identifier" = "2026-12-26T11:51:12Z"
+"storage_size" = 1123004
+"network_size" = 1123004
+"depends" = ["base"]

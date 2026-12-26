@@ -1,0 +1,10 @@
+"name" = "base.driver-sb16d"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "5b10bb82613633ea22a1530f7f7c8751f789d439a16f8749f737eaf7b7696877"
+"source_identifier" = "63f882cb4d6d63fb696467ce57d06e7abc051ff3"
+"patch_identifier" = "47ff04a4a8efa6b21a53d0a7337530ba58f496f01cc373a8aedbd21f160ee288"
+"time_identifier" = "2026-12-26T11:51:12Z"
+"storage_size" = 755353
+"network_size" = 755353
+"depends" = ["base"]

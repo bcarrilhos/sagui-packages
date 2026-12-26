@@ -1,0 +1,9 @@
+"name" = "firmware-mediatek-wifi"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "9e3760b2f864a42e9895da991356b9eca0e6b30f05050b549daa7c6b4a2dd27b"
+"source_identifier" = "local_source"
+"time_identifier" = "2026-12-26T11:57:34Z"
+"storage_size" = 1581037
+"network_size" = 1581037
+"depends" = []

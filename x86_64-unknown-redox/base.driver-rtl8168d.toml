@@ -1,0 +1,10 @@
+"name" = "base.driver-rtl8168d"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "5813c439304c8fbe7200f3c29d6e24ad28d8c1e215418a74b27d4985f54a7853"
+"source_identifier" = "63f882cb4d6d63fb696467ce57d06e7abc051ff3"
+"patch_identifier" = "47ff04a4a8efa6b21a53d0a7337530ba58f496f01cc373a8aedbd21f160ee288"
+"time_identifier" = "2026-12-26T11:51:12Z"
+"storage_size" = 858518
+"network_size" = 858518
+"depends" = ["base"]

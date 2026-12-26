@@ -1,0 +1,10 @@
+"name" = "base.driver-iwlwifid"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "9aa87f10c6a39d4b0ea754aea96c5efc5f4b99e95f1d2664528c5e1f886841cf"
+"source_identifier" = "63f882cb4d6d63fb696467ce57d06e7abc051ff3"
+"patch_identifier" = "47ff04a4a8efa6b21a53d0a7337530ba58f496f01cc373a8aedbd21f160ee288"
+"time_identifier" = "2026-12-26T11:51:12Z"
+"storage_size" = 1469477
+"network_size" = 1469477
+"depends" = ["firmware-intel-wifi", "base"]

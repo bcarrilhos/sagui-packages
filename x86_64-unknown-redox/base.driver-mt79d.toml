@@ -1,0 +1,10 @@
+"name" = "base.driver-mt79d"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1185ab03f5ed1ac1e4a0cfba709e192e6bc6fcfde84ac9da081faa974e07bf03"
+"source_identifier" = "63f882cb4d6d63fb696467ce57d06e7abc051ff3"
+"patch_identifier" = "47ff04a4a8efa6b21a53d0a7337530ba58f496f01cc373a8aedbd21f160ee288"
+"time_identifier" = "2026-12-26T11:51:12Z"
+"storage_size" = 1451361
+"network_size" = 1451361
+"depends" = ["firmware-mediatek-wifi", "base"]

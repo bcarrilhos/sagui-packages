@@ -1,0 +1,10 @@
+"name" = "base.driver-amdgpud"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "dd3ce393788c0cc9aa746d38128f601bc02b29592048c4ab9ba0b15a06921cfc"
+"source_identifier" = "63f882cb4d6d63fb696467ce57d06e7abc051ff3"
+"patch_identifier" = "47ff04a4a8efa6b21a53d0a7337530ba58f496f01cc373a8aedbd21f160ee288"
+"time_identifier" = "2026-12-26T11:51:12Z"
+"storage_size" = 1056886
+"network_size" = 1056886
+"depends" = ["base"]

@@ -1,0 +1,9 @@
+"name" = "firmware-intel-bluetooth"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "ad238c0ed07fac2aa038f683d0c6addcf6e246b3829f994f6feaaddb7185e4a2"
+"source_identifier" = "local_source"
+"time_identifier" = "2026-12-26T11:24:03Z"
+"storage_size" = 15435691
+"network_size" = 15435691
+"depends" = []

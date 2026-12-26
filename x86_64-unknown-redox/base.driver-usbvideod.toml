@@ -1,0 +1,10 @@
+"name" = "base.driver-usbvideod"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "2df5e3fde04901ca466460d861849957bd99e9b412d98f169c532ebdc176e20e"
+"source_identifier" = "63f882cb4d6d63fb696467ce57d06e7abc051ff3"
+"patch_identifier" = "47ff04a4a8efa6b21a53d0a7337530ba58f496f01cc373a8aedbd21f160ee288"
+"time_identifier" = "2026-12-26T11:51:12Z"
+"storage_size" = 1147445
+"network_size" = 1147445
+"depends" = ["base"]

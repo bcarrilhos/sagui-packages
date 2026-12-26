@@ -1,0 +1,10 @@
+"name" = "base.driver-e1000d"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "50b66a5063eae4bf2de90b034dad45022954d1621791a18fb4de15b058fb33d1"
+"source_identifier" = "63f882cb4d6d63fb696467ce57d06e7abc051ff3"
+"patch_identifier" = "47ff04a4a8efa6b21a53d0a7337530ba58f496f01cc373a8aedbd21f160ee288"
+"time_identifier" = "2026-12-26T11:51:12Z"
+"storage_size" = 833528
+"network_size" = 833528
+"depends" = ["base"]

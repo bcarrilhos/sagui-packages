@@ -1,0 +1,11 @@
+"name" = "dotnet10.fsharp"
+"version" = "10.0.116"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f7b18d5bfd4ab2696e39cf2775243234c7058d79b9e2fac2c08537891e0aaf4b"
+"source_identifier" = "e90aefe1c96f1632dd6892fb72fc179ef60d64a6"
+"commit_identifier" = "0f3095260b8c333e54f374409ebf5a163e4ededc"
+"patch_identifier" = "94bbd7caef90dd39cebb05c158916a9f714928755800cfce5c9cd8d5467858d7"
+"time_identifier" = "2026-12-26T11:40:03Z"
+"storage_size" = 57984130
+"network_size" = 20901416
+"depends" = ["dotnet10.sdk", "dotnet10"]
