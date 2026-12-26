@@ -1,0 +1,10 @@
+"name" = "lua54"
+"version" = "5.4.7"
+"target" = "x86_64-unknown-redox"
+"blake3" = "c85463035e5f61b36d4c521f9b9cc9ec8e92987bdaa95cb6f0a9923869e09275"
+"source_identifier" = "e51c2f347e3185479d5ff95cae8ac77511db486853269443c56bedaa0a6ae629"
+"commit_identifier" = "f26d4597cd5b6d44e5b74dfb8572ac6181e59166"
+"time_identifier" = "2026-11-19T04:59:15Z"
+"storage_size" = 1011098
+"network_size" = 333021
+"depends" = []

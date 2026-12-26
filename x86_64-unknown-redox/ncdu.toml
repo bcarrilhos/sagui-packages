@@ -1,0 +1,10 @@
+"name" = "ncdu"
+"version" = "1.22"
+"target" = "x86_64-unknown-redox"
+"blake3" = "cf093219b1eb04e7f8568e0e7bbff3a7ebe7692682c2396342bad2f9ea31ef55"
+"source_identifier" = "b7838c03ded7207a328a26c840ec3d62d3be6bbf7269a70ea3430c6cbf065960"
+"commit_identifier" = "f71658dfca2b978bee55a4c19d95ab926a948c21"
+"time_identifier" = "2026-11-17T05:04:24Z"
+"storage_size" = 103234
+"network_size" = 42608
+"depends" = ["terminfo", "ncursesw"]

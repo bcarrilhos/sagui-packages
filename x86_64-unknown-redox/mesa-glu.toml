@@ -1,0 +1,10 @@
+"name" = "mesa-glu"
+"version" = "9.0.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4977d73942c9186abd37850a513b72cf72095e8561707d98b5292b5170fa6568"
+"source_identifier" = "beed1665ed983540e7502289ec50c7e66d840820af3e9ef21c9c4a7e9686ab9f"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 815832
+"network_size" = 282497
+"depends" = ["mesa"]

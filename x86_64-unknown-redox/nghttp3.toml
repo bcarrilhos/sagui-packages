@@ -1,0 +1,10 @@
+"name" = "nghttp3"
+"version" = "1.15.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "5f60ee4ccd74542ad8efaa8019fdfdccfda0b630305e0503855b46a692df8b42"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "c2c4f032b0fcc0715c91201e9bc175a3485004b0"
+"time_identifier" = "2026-09-10T09:03:54Z"
+"storage_size" = 654004
+"network_size" = 166951
+"depends" = []

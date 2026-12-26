@@ -1,0 +1,10 @@
+"name" = "luarocks"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "00900161497b64a0ad0ce76933697f6da166584620f9ed4ea92c03ac1cc9077b"
+"source_identifier" = "85bfe36c812465b2f377877939d884a4db829a25"
+"commit_identifier" = "f26d4597cd5b6d44e5b74dfb8572ac6181e59166"
+"time_identifier" = "2026-11-19T04:59:15Z"
+"storage_size" = 721044
+"network_size" = 217796
+"depends" = []

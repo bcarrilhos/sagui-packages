@@ -1,0 +1,10 @@
+"name" = "mesa-x11"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "60d047cb14f2a03fbeb3dc0f0e9686858ffc3f370b5d29be1f9bcedc969a21f5"
+"source_identifier" = "a88108f67adb5899a2109b718a644426a0233eea"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 37552565
+"network_size" = 4516547
+"depends" = ["expat", "libdrm", "libx11", "libxcb", "libxext", "libxfixes", "libxshmfence", "libxxf86vm", "llvm21", "zlib"]

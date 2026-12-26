@@ -1,0 +1,10 @@
+"name" = "lz4"
+"version" = "1.10.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "629451146b5e350957847ffc62b15618fed8d11546aae746e225ca44ae18f3a6"
+"source_identifier" = "3e69fd475e7852e17594985528b5232afeba7d3d56cfebe2e89071768b2ab36a"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 980602
+"network_size" = 355089
+"depends" = []

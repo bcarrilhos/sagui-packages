@@ -1,0 +1,10 @@
+"name" = "netsurf-buildsystem"
+"version" = "1.10"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4348c338d4be45187d24eee4a287c57e1c1eb0a867d36ce615b6cf2a31f982be"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "445c556af6407027d69ce7e0dec9f44d858b7c9a"
+"time_identifier" = "2026-10-10T05:00:49Z"
+"storage_size" = 64437
+"network_size" = 21784
+"depends" = []

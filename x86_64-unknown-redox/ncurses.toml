@@ -1,0 +1,10 @@
+"name" = "ncurses"
+"version" = "6.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "d6e4d84fbdc096067cf229696971784153f12815a73324b11b02d9262356b6c6"
+"source_identifier" = "fbec55697a01f99b9cc3f25be55e73ae7091f4c53e5d81a1ea15734c4e5b7238"
+"commit_identifier" = "3f2e3fcb8d3ebd2a32ff6830556868b8071a0c95"
+"time_identifier" = "2026-11-18T07:40:50Z"
+"storage_size" = 1215244
+"network_size" = 393245
+"depends" = ["terminfo"]

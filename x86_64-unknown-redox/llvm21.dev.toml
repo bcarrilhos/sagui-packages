@@ -1,0 +1,10 @@
+"name" = "llvm21.dev"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "c512a20473c49da1a645ebe31d191e56936ca585592cabce8d7c022f42b12c44"
+"source_identifier" = "9c9daa44c511740a37eff408c46c2553885625ca"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 239127627
+"network_size" = 41014362
+"depends" = ["llvm21.runtime", "llvm21"]

@@ -1,0 +1,10 @@
+"name" = "luajit"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "ccd350679fbc54cc667ce8dd2e927584b6502233af1ce9a8b2b821b6d7ac750d"
+"source_identifier" = "a4f56a459a588ae768801074b46ba0adcfb49eb1"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 2349612
+"network_size" = 870775
+"depends" = []

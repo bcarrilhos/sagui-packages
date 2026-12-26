@@ -1,0 +1,10 @@
+"name" = "miniserve"
+"version" = "0.35.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "985d30ce14016cc8aeb756eca84334a18cb2085cdbb6681a4eca821fc9b37a7e"
+"source_identifier" = "2cd9c495ef25f2fcef505615f603e9de8f981915"
+"commit_identifier" = "6d9a8989860d5faba54974263fdbf5347a1226ec"
+"time_identifier" = "2026-08-11T01:55:07Z"
+"storage_size" = 6972372
+"network_size" = 2283659
+"depends" = []

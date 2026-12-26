@@ -1,0 +1,10 @@
+"name" = "mupdf"
+"version" = "1.28.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "e321fea67484787f798f7c46a938730dd603bd629254f3f621f0e929ae10a859"
+"source_identifier" = "30376f12931f638c17785d69152b9e4eda44cf7bea2c883d67f90408e4f6a138"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 55271763
+"network_size" = 27285566
+"depends" = ["freetype2", "harfbuzz", "jbig2dec", "libbrotli", "libgumbo", "libjpeg", "openjpeg", "zlib"]

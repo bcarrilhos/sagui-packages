@@ -1,0 +1,10 @@
+"name" = "mdbook"
+"version" = "0.5.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "03dd41f02e7a296fb4a103ccbe5387c30691fb699e1882f47258b91611826d38"
+"source_identifier" = "74b14bb0ebd6a3425f53da40e6d4bff97a8c80dc"
+"commit_identifier" = "14ae5b880794be8030ce511cf69de689799083be"
+"time_identifier" = "2026-09-03T03:19:16Z"
+"storage_size" = 12251276
+"network_size" = 3474270
+"depends" = []

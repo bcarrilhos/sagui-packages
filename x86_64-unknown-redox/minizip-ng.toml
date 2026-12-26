@@ -1,0 +1,10 @@
+"name" = "minizip-ng"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "e9f6aacf56c885bbe6e00254d2ba7412d763a5bb3004816565b967f32f8498c2"
+"source_identifier" = "7b2387161c542fa9f427352dcdef76097d0d692b"
+"commit_identifier" = "3908bb6de5e0df85b748189f3b43cb75f72cb9d9"
+"time_identifier" = "2026-07-12T03:45:28Z"
+"storage_size" = 281944
+"network_size" = 97971
+"depends" = []

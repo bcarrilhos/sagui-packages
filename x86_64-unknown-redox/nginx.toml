@@ -1,0 +1,12 @@
+"name" = "nginx"
+"version" = "1.30.9"
+"target" = "x86_64-unknown-redox"
+"blake3" = "eb21e3aa3606695bb71317ca13775f58e34713cac6a20f35308c672480a4772a"
+"source_identifier" = "6cbf60e4da7ef1274a5002b1f820dc8588a17a0f9d16cb41f28714f1a4c3afd7"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"patch_identifier" = "2020664da453f480a18a9e047edf9710380a75bdb2657e215828575112e9ba5e"
+"time_identifier" = "2026-12-23T05:12:16Z"
+"storage_size" = 1683406
+"network_size" = 516788
+"depends" = ["openssl3", "pcre", "zlib"]
+"triggers" = [{ "dirs" = ["var/lib/nginx", "var/lib/nginx/body", "var/lib/nginx/proxy", "var/lib/nginx/fastcgi", "var/lib/nginx/uwsgi", "var/lib/nginx/scgi", "var/log/nginx"], "action" = ["usr/bin/mkdir", "-p", "/var/lib/nginx/body", "/var/lib/nginx/proxy", "/var/lib/nginx/fastcgi", "/var/lib/nginx/uwsgi", "/var/lib/nginx/scgi", "/var/log/nginx"], "once" = true }]

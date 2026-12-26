@@ -1,0 +1,11 @@
+"name" = "neovim"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "38e5a685349d11309f0a0e48706fc80043ddd8ab2cfb49144415ac144aa248b9"
+"source_identifier" = "0cb6dde5eecc7bbae7762c5703628f95e6148621"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"patch_identifier" = "8ceb9a65b4a079ee8f09a9c4cc3e6cfd265f6bfab18c8c2345b7ba2dae56b628"
+"time_identifier" = "2026-12-23T05:12:16Z"
+"storage_size" = 28816930
+"network_size" = 8874847
+"depends" = ["gettext", "libiconv", "libuv", "lpeg", "luajit", "luv", "tree-sitter", "unibilium", "utf8proc"]

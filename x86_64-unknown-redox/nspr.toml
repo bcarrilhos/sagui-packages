@@ -1,0 +1,10 @@
+"name" = "nspr"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "b5b7c9a6e6053a16cc3a51417422cd074a10b8067341544c508abcacfe73e6c1"
+"source_identifier" = "4bd7005e86c9f19f92aef21d1b6118771065f31c"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"time_identifier" = "2026-12-23T05:12:16Z"
+"storage_size" = 869967
+"network_size" = 258437
+"depends" = []

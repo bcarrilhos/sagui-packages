@@ -1,0 +1,10 @@
+"name" = "ngtcp2"
+"version" = "1.21.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "7d6ebfe93a93a9631461cacdb5c45061c40cb2a82890ef65f7305069ccb4ad16"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "c2c4f032b0fcc0715c91201e9bc175a3485004b0"
+"time_identifier" = "2026-09-10T09:03:54Z"
+"storage_size" = 1255916
+"network_size" = 330032
+"depends" = []

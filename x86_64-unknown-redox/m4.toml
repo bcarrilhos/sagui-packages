@@ -1,0 +1,10 @@
+"name" = "m4"
+"version" = "1.4.19"
+"target" = "x86_64-unknown-redox"
+"blake3" = "10e126de5d08fa55ffb8a296148f0ccac2ffcd3b86688f7978e32590ce294587"
+"source_identifier" = "eadd696d929b0359bf7bd17390c2bcc3ad1cbf36126854eb545a50b86ca97e9e"
+"commit_identifier" = "c2c4f032b0fcc0715c91201e9bc175a3485004b0"
+"time_identifier" = "2026-09-10T09:03:54Z"
+"storage_size" = 679774
+"network_size" = 224342
+"depends" = []

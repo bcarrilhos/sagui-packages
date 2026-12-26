@@ -1,0 +1,10 @@
+"name" = "nasm"
+"version" = "3.02"
+"target" = "x86_64-unknown-redox"
+"blake3" = "a9b1440338e8b91f3a8f28540c53e9717c3e523f9726d9d56597ae8d0b5e6a75"
+"source_identifier" = "2606cdb7b0655e448a37a6ac475def713a9625e04a30e554bcd37414af667961"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 2985133
+"network_size" = 415273
+"depends" = []

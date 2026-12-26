@@ -1,0 +1,10 @@
+"name" = "lsd"
+"version" = "1.2.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "3ea702ad29809dc855e80e04095fec04293cd112fea5f47479cda73fb5c5461c"
+"source_identifier" = "84aee403b2317a18a43bf90c3899ce3091328a41"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"time_identifier" = "2026-12-23T05:12:16Z"
+"storage_size" = 4078812
+"network_size" = 1288305
+"depends" = []

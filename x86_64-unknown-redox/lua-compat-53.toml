@@ -1,0 +1,10 @@
+"name" = "lua-compat-53"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6991eca303c23a2d2f58652acefa281c2a58c460c46e00b55037ed9c7c9cbf53"
+"source_identifier" = "2d3c70b95bf076816d974664d62070abe7c6e7fc"
+"commit_identifier" = "f26d4597cd5b6d44e5b74dfb8572ac6181e59166"
+"time_identifier" = "2026-11-19T04:59:15Z"
+"storage_size" = 14631
+"network_size" = 4110
+"depends" = []

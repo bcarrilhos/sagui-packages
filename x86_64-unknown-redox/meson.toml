@@ -1,0 +1,10 @@
+"name" = "meson"
+"version" = "1.12.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "28061095151db1965411fbc207750c5eab3024a1979dea61a7b0b08da84b4379"
+"source_identifier" = "70598bb7825f0f804fb31ec2795de5e79e7692a0"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 9764181
+"network_size" = 3134659
+"depends" = ["python312"]
