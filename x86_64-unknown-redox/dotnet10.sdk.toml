@@ -1,11 +1,11 @@
 "name" = "dotnet10.sdk"
 "version" = "10.0.116"
 "target" = "x86_64-unknown-redox"
-"blake3" = "e32890ba0a36e149c8aa947b46b7d6d20914f8c5254751c12801df55f0d7f38c"
+"blake3" = "be7718d35d8f51cb3099b89b71d8ae366460c9bdc8df98af16402a525eed999f"
 "source_identifier" = "e90aefe1c96f1632dd6892fb72fc179ef60d64a6"
-"commit_identifier" = "0f3095260b8c333e54f374409ebf5a163e4ededc"
-"patch_identifier" = "94bbd7caef90dd39cebb05c158916a9f714928755800cfce5c9cd8d5467858d7"
-"time_identifier" = "2026-12-26T11:40:03Z"
+"commit_identifier" = "927684f8824e15c15ce4d13929f90ca3ea08ceed"
+"patch_identifier" = "6b2f395d27422c3c7530d82c63c1c216a28859f6188d9b3c7d84e60906ce5db9"
+"time_identifier" = "2026-12-26T14:35:50Z"
 "storage_size" = 325966184
-"network_size" = 62861951
+"network_size" = 62861948
 "depends" = ["dotnet10"]

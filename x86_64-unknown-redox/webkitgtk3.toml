@@ -1,11 +1,11 @@
 "name" = "webkitgtk3"
 "version" = "2.49.1"
 "target" = "x86_64-unknown-redox"
-"blake3" = "502482bd0e37a214c226c827a8426dbe9832118742be23b237a20152188da38a"
+"blake3" = "7c1c0c9d8dc70ecd64dca070119242c6ce23964d1eb26381e6d2bc626b67915f"
 "source_identifier" = "7f04acb2f909ad334fc623afb297ebca1d5a5005bda1682946fb37e044e45ecb"
 "commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
 "patch_identifier" = "abacf679bcfc8b3f9bc958f69885bf05f6afd7c416200e73f03a54d4daeae9c1"
 "time_identifier" = "2026-12-23T05:12:16Z"
 "storage_size" = 170575597
-"network_size" = 40135200
-"depends" = ["glib-networking", "atk", "cairo", "expat", "fontconfig", "freetype2", "gdk-pixbuf", "gettext", "glib", "gstreamer", "gtk3", "harfbuzz", "libatomic", "libavif", "libepoxy", "libgcrypt", "libgpg-error", "libhyphen", "libicu", "libjpeg", "libjxl", "liborbital", "libpng", "libsoup", "libstdcxx", "libtasn1", "libwayland", "libwebp", "libwoff2", "libx11", "libxml2", "libxslt", "pango", "sqlite3", "zlib"]
+"network_size" = 40033086
+"depends" = ["glib-networking", "atk", "cairo", "expat", "fontconfig", "freetype2", "gdk-pixbuf", "gettext", "glib", "gstreamer", "gtk3", "harfbuzz", "libatomic", "libavif", "libepoxy", "libgcrypt", "libgpg-error", "libhyphen", "libicu", "libjpeg", "libjxl", "liborbital", "libpng", "libsoup", "libstdcxx", "libtasn1", "libwayland", "libwebp", "libwoff2", "libx11", "libxml2", "libxslt", "pango", "sqlite3", "zlib", "libsagui-codigo"]

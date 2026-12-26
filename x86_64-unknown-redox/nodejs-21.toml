@@ -1,11 +1,11 @@
 "name" = "nodejs-21"
 "version" = "21.7.3"
 "target" = "x86_64-unknown-redox"
-"blake3" = "19fd904644957de979bad5bfea5a5bbcbc364578fa45b1a86cc532a6d6a0235f"
+"blake3" = "e4f72a05cb3d729e2b18ed2990a3f8ad4b95c7df59825f9906f90253a3dee2ba"
 "source_identifier" = "95a56db4f9729b2f8384ab58ccb2ec0c41da05991f7400ef97bd76748d77870b"
 "commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
 "patch_identifier" = "e0f990d113d5d1f8923715db2d43169a5e8df5e2dc5d63cfe51466f29c15f820"
 "time_identifier" = "2026-12-23T05:12:16Z"
 "storage_size" = 105150414
-"network_size" = 25956324
-"depends" = ["c-ares", "libuv", "nghttp2", "nghttp3", "ngtcp2", "openssl3", "zlib"]
+"network_size" = 25675555
+"depends" = ["c-ares", "libuv", "nghttp2", "nghttp3", "ngtcp2", "openssl3", "zlib", "libsagui-codigo"]

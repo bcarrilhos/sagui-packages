@@ -1,11 +1,11 @@
 "name" = "php86"
 "version" = "8.6.1"
 "target" = "x86_64-unknown-redox"
-"blake3" = "09a28523d876cd1d95003cb72b4fd41fce6e9d8ec67904979ef69e03468e6354"
+"blake3" = "0976f4c344d9fb32b7e79ce13729310a9079e0d0e7bd8818bb0b7a126c23a178"
 "source_identifier" = "no_tar_blake3_hash_info"
 "commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
 "patch_identifier" = "428d054b730c48e2c2f0be798458ef0830e888672f46427acc35d5b5a5729fae"
 "time_identifier" = "2026-12-23T05:12:16Z"
 "storage_size" = 119229962
-"network_size" = 21492342
-"depends" = ["curl", "gettext", "libavif", "libedit", "libffi", "libgmp", "libiconv", "libicu", "libjpeg", "libonig", "libpng", "libsodium", "libwebp", "libxml2", "libzip", "nghttp2", "openssl3", "sqlite3", "terminfo", "zlib"]
+"network_size" = 21372055
+"depends" = ["curl", "gettext", "libavif", "libedit", "libffi", "libgmp", "libiconv", "libicu", "libjpeg", "libonig", "libpng", "libsodium", "libwebp", "libxml2", "libzip", "nghttp2", "openssl3", "sqlite3", "terminfo", "zlib", "libsagui-codigo"]

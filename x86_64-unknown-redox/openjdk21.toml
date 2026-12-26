@@ -1,11 +1,11 @@
 "name" = "openjdk21"
 "version" = "21.0.13.1"
 "target" = "x86_64-unknown-redox"
-"blake3" = "e70c15780402ea956e1d755194991b411b2494d6f99edd1bc20a99fcb1a3a3dd"
+"blake3" = "ae7dc889b9735cdc0b70e334b890c5446549407820e929a21d5124741069d951"
 "source_identifier" = "7a7090bd432d6e8b4e6106593957513a84e7add4"
-"commit_identifier" = "4c867b7fc1e1173af9bf4c6de75b685f98d6681d"
-"patch_identifier" = "5937814d53e696afc0e5ffcdc8a8e36e4ef6459160b16ae7e20de2d429d7119c"
-"time_identifier" = "2026-12-26T08:22:34Z"
-"storage_size" = 182518075
-"network_size" = 41392427
+"commit_identifier" = "927684f8824e15c15ce4d13929f90ca3ea08ceed"
+"patch_identifier" = "decb8eefc292c2f9e6588456ada048db6fb57c5ecee452ddf0803e2b43cbe59b"
+"time_identifier" = "2026-12-26T14:12:24Z"
+"storage_size" = 182518115
+"network_size" = 41404765
 "depends" = ["fontconfig", "freefont", "freetype2"]

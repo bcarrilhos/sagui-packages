@@ -1,11 +1,11 @@
 "name" = "php84"
 "version" = "8.4.27"
 "target" = "x86_64-unknown-redox"
-"blake3" = "ea29fa6f5115e989a6ea554f054dbda40d41b0142a3061d7c12e8e7102903f80"
+"blake3" = "ba9424678175cec4952d76868b6eb1ee9e8aec41a0f24a2530dccc3a7fcfbf88"
 "source_identifier" = "00d8bae801541db0d95a698e108bb4b1b273fe6e"
-"commit_identifier" = "e4620ac8c0152e5115869906c8154519af707a5d"
+"commit_identifier" = "927684f8824e15c15ce4d13929f90ca3ea08ceed"
 "patch_identifier" = "5e4d01aa55f71d7f1ed1653480ea8a929bf0f44b4b5865a1bd416d58a9cd3f3c"
-"time_identifier" = "2026-12-26T05:07:12Z"
+"time_identifier" = "2026-12-26T14:38:34Z"
 "storage_size" = 95850259
-"network_size" = 18505828
+"network_size" = 18511627
 "depends" = ["bzip2", "curl", "gettext", "libavif", "libedit", "libffi", "libgmp", "libiconv", "libicu", "libjpeg", "libonig", "libpng", "libsodium", "libwebp", "libxml2", "libxslt", "libzip", "nghttp2", "openssl3", "sqlite3", "terminfo", "zlib"]
