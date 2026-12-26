@@ -1,0 +1,11 @@
+"name" = "vectorcraft"
+"version" = "0.25.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "0fda550c58515cffa64e16751c077489ae9bb9fb881d8ba3ae9c4e3095d0baef"
+"source_identifier" = "cf5ce6648ee0326e90652540340cd6a1d5cde3ca"
+"commit_identifier" = "fa4d5ff59b25c88c8c65d0172e3bfe682101238c"
+"patch_identifier" = "0a8e6809e4a5008327dc06b75fdf1dd51248e728adf2ac42b2272ae65674c9c6"
+"time_identifier" = "2026-12-26T17:22:13Z"
+"storage_size" = 350768397
+"network_size" = 97189162
+"depends" = []

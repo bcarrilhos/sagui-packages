@@ -1,0 +1,11 @@
+"name" = "gridcraft"
+"version" = "0.20.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f0ac8cedceee4c30da167e412eda7b097aa4e47468bcfd2633c5dd01aef90c15"
+"source_identifier" = "0cc3e46bb79e6d0c6d54b0cd2b71a53cff0195f1"
+"commit_identifier" = "ff455d44fd25f3b689e4b663eac615e6a8723827"
+"patch_identifier" = "3928439082dd9506b0dcf60b2c78b4f4956a29a4222ce71d5c1fd4864a746723"
+"time_identifier" = "2026-12-26T21:40:20Z"
+"storage_size" = 57278480
+"network_size" = 15659731
+"depends" = []

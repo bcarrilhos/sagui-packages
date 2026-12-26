@@ -1,0 +1,11 @@
+"name" = "texturecraft"
+"version" = "0.7.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "0f031f719c00fd16aa6bcc5bb62725993824834b3c37a9cc6a75bcfe7a56b307"
+"source_identifier" = "b7ce09a0476635466e057dc75b9cc1540ddce437"
+"commit_identifier" = "04424316a9b71b1289914c67c162aab0823241ba"
+"patch_identifier" = "f25aeefdb56bb02758dba6f7bdab723aa3f1c4da9ab5eb90355cb2adc191a8df"
+"time_identifier" = "2026-12-26T20:50:53Z"
+"storage_size" = 137955004
+"network_size" = 33478854
+"depends" = []

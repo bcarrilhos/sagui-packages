@@ -1,0 +1,11 @@
+"name" = "filmcraft"
+"version" = "0.21.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1af8a51d7ce7db60cf7322d4665e76d88167f859a2b328f760109927e5167927"
+"source_identifier" = "4ef95a732e822f78ff1aef9b28add26af7b1e263"
+"commit_identifier" = "f195c93d74cf062b2f079268716acd59e85c5d4f"
+"patch_identifier" = "05aabc8b7f03e163eff4f342285791b2a998c4a679179e04b4ca9699e4962ee0"
+"time_identifier" = "2026-12-26T19:28:19Z"
+"storage_size" = 152076997
+"network_size" = 38037065
+"depends" = []

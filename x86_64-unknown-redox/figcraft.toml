@@ -1,0 +1,10 @@
+"name" = "figcraft"
+"version" = "0.21.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4ba7d0df1f064b6b756d8dfc07a7ad559c8b461a1c9d9106a80f1a68ae0770ef"
+"source_identifier" = "c728e39d7a57c876335f94334e0bd279ce1a8ba9"
+"commit_identifier" = "e37fbae2d49909b9b3800fdae39a6f6be3750975"
+"time_identifier" = "2026-12-26T23:11:45Z"
+"storage_size" = 119020813
+"network_size" = 34146930
+"depends" = []

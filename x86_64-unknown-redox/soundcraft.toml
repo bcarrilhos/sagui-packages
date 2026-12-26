@@ -1,0 +1,11 @@
+"name" = "soundcraft"
+"version" = "0.21.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "c656dd51eb0ff74f2913d26ccdd39abc05d1f5d6641cce4630a9adeccb9e3496"
+"source_identifier" = "e5b26ca991f2d79a2cca8e6ffb45f52bb160d9e2"
+"commit_identifier" = "b0c97128fd5cb5f2f5f38106912e05b3da27e0f1"
+"patch_identifier" = "41a40b52cd5db1bab5c02db2dcfbda3b1dbe45f6cea8b580c720c4a9c2ace627"
+"time_identifier" = "2026-12-26T17:49:59Z"
+"storage_size" = 71067636
+"network_size" = 19423233
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "pdfcraft"
+"version" = "0.23.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "c99190ccdcabff461c6ffd5898e0f08d34b853dddd17342ad4db8db641256cef"
+"source_identifier" = "95d000417f2ddc589e0fa171b80a43abb5f37c2f"
+"commit_identifier" = "e37fbae2d49909b9b3800fdae39a6f6be3750975"
+"time_identifier" = "2026-12-26T22:32:36Z"
+"storage_size" = 172537320
+"network_size" = 41275669
+"depends" = []

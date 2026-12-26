@@ -1,0 +1,11 @@
+"name" = "craft-anything"
+"version" = "0.8.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "2a95f9836be3d036ac373a6d707524458abec4c6e07074fcca17ada847073622"
+"source_identifier" = "1ef349279e543643774c152f500fd3d8a205f2ba"
+"commit_identifier" = "b514b93e7cc609b16d63088b8f7c95cd64b6df93"
+"patch_identifier" = "f26d346180710694cfeb529620c35c3a3a58f2616084cb91349984d82f68545d"
+"time_identifier" = "2026-12-26T21:07:24Z"
+"storage_size" = 55979989
+"network_size" = 15590594
+"depends" = []

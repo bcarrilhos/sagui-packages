@@ -1,0 +1,11 @@
+"name" = "lightcraft"
+"version" = "0.24.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "14c4281d405c3de4534c56e076214166503a695e7a1fc3b9c2cda934e4184291"
+"source_identifier" = "47d9fef1ba0863ad34ed246e7f08b36e9cc82767"
+"commit_identifier" = "7a63511b18cf6ddfe5df4826cbe32b96469e35e3"
+"patch_identifier" = "9b78cc819f889c3a2faf7915fcb9088acba6e83512ce7908b902a27cba1af577"
+"time_identifier" = "2026-12-26T17:05:40Z"
+"storage_size" = 126922880
+"network_size" = 32408435
+"depends" = []

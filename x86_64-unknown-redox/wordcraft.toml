@@ -1,0 +1,11 @@
+"name" = "wordcraft"
+"version" = "0.22.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "ed9e8e75c9b65d9c7ce523cb4371843b9bd8a7952591b6dedd0eb063be43c4a0"
+"source_identifier" = "698d70a6034dd4791d217601b8c4fa402cc90cb7"
+"commit_identifier" = "e37fbae2d49909b9b3800fdae39a6f6be3750975"
+"patch_identifier" = "262de2b7ab05be4e8aefa936fe69dfb6a67f94d78b4658f0b7df3c4ca25c478f"
+"time_identifier" = "2026-12-26T21:50:26Z"
+"storage_size" = 163069263
+"network_size" = 39370140
+"depends" = []

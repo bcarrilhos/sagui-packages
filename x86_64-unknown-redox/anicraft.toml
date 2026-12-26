@@ -1,0 +1,11 @@
+"name" = "anicraft"
+"version" = "0.4.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4422d19fe050b7461ff67bf17108a3cf47785090c004ef7121ef32ce275fdfbb"
+"source_identifier" = "714c782cb4f79c95345f60c429d7e596ac8da160"
+"commit_identifier" = "0d699748152ba2bc60324bf7087b4535f930c35e"
+"patch_identifier" = "e74a8d48c1a221586cc46c681b309e61af43ac3b8a35a527c29171050e99a9cf"
+"time_identifier" = "2026-12-26T18:14:06Z"
+"storage_size" = 56482705
+"network_size" = 16071480
+"depends" = []

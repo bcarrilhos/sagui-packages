@@ -1,0 +1,11 @@
+"name" = "designcraft"
+"version" = "0.23.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "cd246ef049250ff89b486401bea720b152254d2ef5a5f4606f28719d40bb3982"
+"source_identifier" = "46eaf9aab22a8552765fd85d95a0581ff40efef9"
+"commit_identifier" = "e37fbae2d49909b9b3800fdae39a6f6be3750975"
+"patch_identifier" = "adc33547f5028c65d66d904e00124cd264bbb69172438ed00cd59128edb97c16"
+"time_identifier" = "2026-12-26T22:18:39Z"
+"storage_size" = 170853178
+"network_size" = 43017634
+"depends" = []

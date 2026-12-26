@@ -1,0 +1,11 @@
+"name" = "cadcraft"
+"version" = "0.22.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "94f2d972bae736c800d4e550105687503d45635962a1bc354b960f82dccd6f59"
+"source_identifier" = "e98095b209aa498509fc1bea9cd31d75ff41ad25"
+"commit_identifier" = "e37fbae2d49909b9b3800fdae39a6f6be3750975"
+"patch_identifier" = "2f46f1336f8d82e15667479770c37271697f41d25047254dbf5e13b5e217fa06"
+"time_identifier" = "2026-12-26T22:49:36Z"
+"storage_size" = 100007249
+"network_size" = 26656430
+"depends" = []

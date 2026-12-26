@@ -1,0 +1,11 @@
+"name" = "deckcraft"
+"version" = "0.20.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "370f4c5bd14f082e0a71f799e71d16aee05f3f7e0253ff7c2bd2d1883a1857fd"
+"source_identifier" = "8569e20bbd3c483d3faa44a5d7081685b943cc83"
+"commit_identifier" = "e37fbae2d49909b9b3800fdae39a6f6be3750975"
+"patch_identifier" = "fa8beafab489840a94bfcfe44074d9858f052c9a866a71ffa0df05fbc32dab3f"
+"time_identifier" = "2026-12-26T22:06:38Z"
+"storage_size" = 102609302
+"network_size" = 25229628
+"depends" = []

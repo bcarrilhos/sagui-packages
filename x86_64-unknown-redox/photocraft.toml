@@ -1,0 +1,11 @@
+"name" = "photocraft"
+"version" = "0.24.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "aece4c9e5a39fd192edff59f0bb57c0ebbb2daade93eaff76b6dfbc04b12dddd"
+"source_identifier" = "3f0f2be1e4a9a596791a318ee94b9f6b81182415"
+"commit_identifier" = "b514b93e7cc609b16d63088b8f7c95cd64b6df93"
+"patch_identifier" = "4cec5142fc1f998b129b6309fc612815df0e96191a8ba89536b33272ebd6742d"
+"time_identifier" = "2026-12-26T21:11:55Z"
+"storage_size" = 290265264
+"network_size" = 74473836
+"depends" = []

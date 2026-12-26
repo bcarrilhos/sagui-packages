@@ -1,0 +1,11 @@
+"name" = "effectcraft"
+"version" = "0.27.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "e27a9a5ee86e296d7ffbd589446e59d14dc860c4c9a120dcc957370977df7a10"
+"source_identifier" = "4d57c38aa7eb10e184dc8c2d9525de24b168fdca"
+"commit_identifier" = "e37fbae2d49909b9b3800fdae39a6f6be3750975"
+"patch_identifier" = "b655ec6011552dacc6fdd9f01ba55d66a71be9c7657eac2a3cb9a4cd61badc53"
+"time_identifier" = "2026-12-26T22:59:13Z"
+"storage_size" = 145180124
+"network_size" = 37057882
+"depends" = []

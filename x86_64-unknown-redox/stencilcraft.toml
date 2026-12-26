@@ -1,0 +1,11 @@
+"name" = "stencilcraft"
+"version" = "0.1.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "193bb02be04f6cdddaa64a30f8dde32c3647034af9a21dd063752e3a673acb5d"
+"source_identifier" = "2df1377b89f648de78b8a2c15d1be26b637e8fbb"
+"commit_identifier" = "f195c93d74cf062b2f079268716acd59e85c5d4f"
+"patch_identifier" = "afd085ef92e7c48d154650408d10980a2fe52d0c1b26e83fc5fbdeac2997f3b5"
+"time_identifier" = "2026-12-26T20:04:38Z"
+"storage_size" = 137649441
+"network_size" = 34504055
+"depends" = []
