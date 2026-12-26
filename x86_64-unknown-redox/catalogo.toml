@@ -225,7 +225,7 @@
 "libyaml" = { "versao" = "0.2.5", "descricao" = "Leitura e gravação de YAML", "secao" = "bibliotecas", "baixar" = 56319, "ocupa" = 187675, "blake3" = "567509bdfcf4358c816bb038e6476c314dfd10ee2f822a546c6b247f4ffc7f68", "conteudo" = "387b9fecaf9c630ef73b62f49acf2e17b7903bae9216b5f6f36b5cd95e53bf95", "depende" = [] }
 "libyuf" = { "versao" = "", "descricao" = "", "secao" = "bibliotecas", "baixar" = 837194, "ocupa" = 3721746, "blake3" = "b9805e50d4e14d29a26e30d022acaa7ddd7426ad2f5b837ef13bfa07cd9e63c3", "conteudo" = "b8f182332b5bbdc988667c968df6f4d1b3f65a9c24c51b769b5280bcd158e77c", "depende" = [] }
 "libzip" = { "versao" = "1.11.4", "descricao" = "Compression library, .zip format, based on zlib", "secao" = "compactacao", "baixar" = 141824, "ocupa" = 313602, "blake3" = "dea9b0af494e0a34c9e50a562f977d1d56b144484f0fb5f21ed5ea014de229b5", "conteudo" = "e49fd5e78fef7f73ed6dda10bd34814741fc16a1531f13a9b62ab83f68f41ab5", "depende" = ["zlib"] }
-"llama-cpp" = { "versao" = "1.2.0", "descricao" = "Roda modelos de linguagem (GGUF) no próprio computador", "secao" = "ia", "baixar" = 12728706, "ocupa" = 45994541, "blake3" = "ff739d34917be588a906a41ac98cc9d9ad62dad81d0c470b5b2599e4df6a09b4", "conteudo" = "bbc2905667b48a9a27ce822b4ce66a798566deccf06fc11ac9573bfc392b8cb2", "depende" = ["openssl3"] }
+"llama-cpp" = { "versao" = "1.2.0", "descricao" = "Roda modelos de linguagem (GGUF) no próprio computador", "secao" = "ia", "baixar" = 12734612, "ocupa" = 46004133, "blake3" = "1a611ec7cb821924670b8f4ce5cc4aa8493db7092fdd8fb0f2b4b6a648b05aba", "conteudo" = "524afb0d4bbe68dceb6fa74d70c68620a0ae74da958c854133d7fd49d9b7898d", "depende" = ["openssl3"] }
 "lld21" = { "versao" = "", "descricao" = "The LLVM linker", "secao" = "desenvolvimento", "baixar" = 2157549, "ocupa" = 43815316, "blake3" = "624cadb5c512cea3b24b530c6fc82f693b260669371d3c30c111217a06ec7fd8", "conteudo" = "5c72787290d02917b5ccef5b9796829d35aeae72882531df7a3054082298c7ae", "depende" = ["llvm21"] }
 "lld21.dev" = { "versao" = "", "descricao" = "The LLVM linker", "secao" = "desenvolvimento", "baixar" = 2448574, "ocupa" = 15660791, "blake3" = "8ddedf60e3f47fbbb1b386f611e5fe59e204cf4f1b2dec634124045355cb2b49", "conteudo" = "d78f618c3a713868c9abc0022b5dc4146a00ac6ac8a8590f0ee21fc84a9eaf9f", "depende" = ["lld21"] }
 "llvm-rt21" = { "versao" = "", "descricao" = "LLVM 21.x libraries and tools additional support libraries used by Clang", "secao" = "desenvolvimento", "baixar" = 3581215, "ocupa" = 15699270, "blake3" = "d16e023042fed1183f4708180b35ca2d14ec73a8ccca3d0d83a889ac46c49d73", "conteudo" = "1cccf1265556efbd0033a0dd0aa2b9f4547283130b29f3861c75e76753a758f0", "depende" = [] }
@@ -498,8 +498,8 @@
 "pandas" = ["python3-pandas"]
 "pillow" = ["python3-pillow"]
 "pydantic" = ["python3-pydantic"]
-"safetensors" = ["python3-safetensors"]
 "pydantic-core" = ["python3-pydantic-core"]
+"safetensors" = ["python3-safetensors"]
 "setuptools" = ["python3-setuptools"]
 "tokenizers" = ["python3-tokenizers"]
 "typing-extensions" = ["python3-typing-extensions"]
