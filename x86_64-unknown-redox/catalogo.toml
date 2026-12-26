@@ -22,9 +22,9 @@
 "clang21" = { "versao" = "", "descricao" = "Compilador de C e C++ do LLVM 21", "secao" = "desenvolvimento", "baixar" = 44368538, "ocupa" = 197501636, "blake3" = "fc35ffc7ebb9724aa0f777b9a8cbb58dba8d69928c5deba9a781ab6fa41e804b", "conteudo" = "050756c3673988798768a5aabc20e077a6d31f60a1bc61535176e0a1c020640c", "depende" = ["libstdcxx", "llvm21"] }
 "clang21.dev" = { "versao" = "", "descricao" = "LLVM C/C++ frontend/compiler", "secao" = "desenvolvimento", "baixar" = 28741997, "ocupa" = 235753185, "blake3" = "440c7b0e71431d8db411389614f7f51bb92c6eadd395209e2422958d6a6e014f", "conteudo" = "bcec5e9cf125f123d9650bfde50459eda1e46a390aa7ac208229033275c0a72f", "depende" = ["clang21"] }
 "clutter" = { "versao" = "1.26", "descricao" = "", "secao" = "bibliotecas", "baixar" = 1559419, "ocupa" = 5924768, "blake3" = "5b2888e368f64e9c5be1e032d65700626aae5116b0309eef2651f2bbda1809f7", "conteudo" = "31a01f9f6e432fc61800c8079997e5f437f172709030a779183a7c160ebd000a", "depende" = ["atk", "cairo", "cogl", "gettext", "glib", "json-glib", "libwayland", "libx11", "libxcomposite", "libxdamage", "libxkbcommon", "pango", "shared-mime-info"] }
-"cmake" = { "versao" = "4.3.2", "descricao" = "Prepara a compilação de programas em C e C++", "secao" = "desenvolvimento", "baixar" = 17089472, "ocupa" = 61645648, "blake3" = "a6dfac417cb36f202b7dafc44d40e2ffea41ab2b23fc56f73014b79c3d16e96e", "conteudo" = "b8d7b5e3cac8fe75b24fd35dd1421a7384e4a672714ae8b3398dee2a9c218045", "depende" = ["curl", "expat", "libarchive", "libuv", "zlib"] }
+"cmake" = { "versao" = "4.3.2", "descricao" = "Prepara a compilação de programas em C e C++", "secao" = "desenvolvimento", "baixar" = 17089472, "ocupa" = 61645648, "blake3" = "a6dfac417cb36f202b7dafc44d40e2ffea41ab2b23fc56f73014b79c3d16e96e", "conteudo" = "b8d7b5e3cac8fe75b24fd35dd1421a7384e4a672714ae8b3398dee2a9c218045", "depende" = ["curl", "expat", "libarchive", "libuv", "zlib", "gnu-make"] }
 "cogl" = { "versao" = "1.22", "descricao" = "", "secao" = "bibliotecas", "baixar" = 847882, "ocupa" = 2811007, "blake3" = "a652cd62dfe190e4b55964ea33cda7aea71c5ad5b707506d66cece3a819424d6", "conteudo" = "a9d505ae473cd6685113bade471228c0b506c6b09046adf56271d8a3248b0b61", "depende" = ["cairo", "gettext", "glib", "harfbuzz", "libwayland", "libx11", "libxcomposite", "libxdamage", "libxext", "libxfixes", "libxrandr", "mesa", "pango"] }
-"composer" = { "versao" = "", "descricao" = "Gerenciador de dependências do PHP", "secao" = "desenvolvimento", "baixar" = 635637, "ocupa" = 3847328, "blake3" = "dc67f718880e4fe495f0bca7f839492a09a8f729598b4a1dc6c29a245728c579", "conteudo" = "af4d61b0650d2598e01f493884ea913d54278b69cdd8135d0e0c5f88c962479d", "depende" = [] }
+"composer" = { "versao" = "", "descricao" = "Gerenciador de dependências do PHP", "secao" = "desenvolvimento", "baixar" = 635637, "ocupa" = 3847328, "blake3" = "dc67f718880e4fe495f0bca7f839492a09a8f729598b4a1dc6c29a245728c579", "conteudo" = "af4d61b0650d2598e01f493884ea913d54278b69cdd8135d0e0c5f88c962479d", "depende" = ["php84"] }
 "coreutils" = { "versao" = "0.1.0", "descricao" = "Core UNIX shell utilities", "secao" = "sistema", "baixar" = 758687, "ocupa" = 1888416, "blake3" = "37da4567d88a6fd50640ef4e2f08aaeb5bf287078222a48de51823077c30431d", "conteudo" = "b9bd737b452fbdaf0dbf9a4b43960988ff71c584e2ada2fedeb2a9437eef83ce", "depende" = [] }
 "curl" = { "versao" = "", "descricao" = "Baixa e envia dados por HTTP, FTP e outros protocolos", "secao" = "rede", "baixar" = 1565150, "ocupa" = 3692453, "blake3" = "4e601dc754bb086e834efa16a8991a4bae0f71049f29867fd917c94666435107", "conteudo" = "10ed11fe2f48d5de4d3c1858d28eaf5bf3250177ffaae8aa0256a34b03df79af", "depende" = ["ca-certificates", "nghttp2", "openssl3", "zlib", "zstd"] }
 "dash" = { "versao" = "0.5.13", "descricao" = "Standard POSIX shell, compatible with sh", "secao" = "sistema", "baixar" = 79020, "ocupa" = 209062, "blake3" = "b397df2c1bb7a1567f3cb5f33a2ffde292e072c3a51732fe165e4b362a5116f4", "conteudo" = "96b8b3c3f2f89869023e12276c873370da824ba62d6b0a9c1102c57c5fe9d774", "depende" = [] }
@@ -35,6 +35,8 @@
 "dev-essential" = { "versao" = "", "descricao" = "Conjunto para compilar programas: compilador, make e ferramentas", "secao" = "conjuntos", "baixar" = 0, "ocupa" = 0, "blake3" = "", "conteudo" = "", "depende" = ["autotools", "cmake", "gcc13", "gcc13.cxx", "groff", "gawk", "file", "lua54", "m4", "meson", "nasm", "perl5", "python312", "patch", "pkg-config", "ripgrep", "rust", "uutils-grep", "uutils-sed"] }
 "diffutils" = { "versao" = "3.6", "descricao" = "GNU diff and related tools", "secao" = "texto", "baixar" = 211439, "ocupa" = 580245, "blake3" = "b3715991ef01d012fc25813cd807fea3b7bd8c5a8005b6c7a25f3848f712da88", "conteudo" = "214f64d9f72fd8dc233a81f5e493035aa4a4493914a32eef0c1d70cdad6efa46", "depende" = [] }
 "duktape" = { "versao" = "2.7.0", "descricao" = "Embeddable JavaScript engine (ES5 with partial support for ES2015/ES2016)", "secao" = "bibliotecas", "baixar" = 935386, "ocupa" = 3658828, "blake3" = "4df3ea3e6e7e1e3dfbf2cde197aef15c959e7cd1dccd4deaa6066f66d89d4d49", "conteudo" = "e09874f61861c6ed4297e73382d83224a491cec3c1646e39d3aa297752aa4361", "depende" = [] }
+"elixir" = { "versao" = "1.19.7", "descricao" = "Linguagem Elixir, com mix e iex", "secao" = "desenvolvimento", "baixar" = 7641671, "ocupa" = 14693566, "blake3" = "88d4b1679a367b4a3b5b7794fe8c3312368c2efc31970b2c1191cc176dc7016c", "conteudo" = "6d09acfcc2b76f6c9eda3f3d8e4f9fa4a2a77d72b648159a76dd4f8afaa432e2", "depende" = ["erlang"] }
+"erlang" = { "versao" = "28.5.0.9", "descricao" = "Linguagem Erlang/OTP, base do Elixir", "secao" = "desenvolvimento", "baixar" = 38042913, "ocupa" = 83735343, "blake3" = "ff6b68add012643f80bdb3c02414cf6e91e6878104b36753cecd0da2908a8b12", "conteudo" = "732e8b4ca377db7118b5b7e979bfa07b7d27990bc3a33d652ee9db19f95720c1", "depende" = ["ncursesw", "openssl3", "zlib"] }
 "evdev-proto" = { "versao" = "7.3", "descricao" = "Linux input event code headers for Wayland clients", "secao" = "bibliotecas", "baixar" = 9642, "ocupa" = 32716, "blake3" = "39a7b99930db91a82fa8a9be7ebbd1ed81170b97053145cd9e1a5ed526e0ab01", "conteudo" = "716ffc1001eacbaed8ff6729d2b1d00c3dba8806a485526504769718e146bb7d", "depende" = [] }
 "exiv2" = { "versao" = "0.28.8", "descricao" = "", "secao" = "bibliotecas", "baixar" = 1189085, "ocupa" = 5066439, "blake3" = "7c51ef77946847134c8a4a92162469dbc6c6a7b85fd9177e2330fd44642fd853", "conteudo" = "e8c5058c99592647547b82db8206b9ca3da34de1f736f2add99f1379aaed9332", "depende" = ["inih", "libiconv", "zlib"] }
 "expat" = { "versao" = "2.5.0", "descricao" = "Library for XML parsing", "secao" = "bibliotecas", "baixar" = 103164, "ocupa" = 316539, "blake3" = "bb634a3f6bbf98ae101b9b8aaf8cc9c7259c9d89761343d83d9b763b733688e2", "conteudo" = "633ace8733d8296464eaebec4c6b5ae87b919e602f41bf6b311f5188ffeb261b", "depende" = [] }
@@ -211,7 +213,7 @@
 "lua-compat-53" = { "versao" = "", "descricao" = "Partial Lua 5.3 compatibility library for Lua 5.1-standard interpreter", "secao" = "bibliotecas", "baixar" = 4110, "ocupa" = 14631, "blake3" = "6991eca303c23a2d2f58652acefa281c2a58c460c46e00b55037ed9c7c9cbf53", "conteudo" = "5de11b9d0358a80d4918787b3d5263177533f3eb76fa81cc4489b9366c2a3fac", "depende" = [] }
 "lua54" = { "versao" = "5.4.7", "descricao" = "Linguagem de programação Lua 5.4", "secao" = "desenvolvimento", "baixar" = 333021, "ocupa" = 1011098, "blake3" = "c85463035e5f61b36d4c521f9b9cc9ec8e92987bdaa95cb6f0a9923869e09275", "conteudo" = "e54b0f7f5c695422a3984968bd20c89eef4c0eadf66d684707f1619245ca298a", "depende" = [] }
 "luajit" = { "versao" = "", "descricao" = "Lua com compilação durante a execução", "secao" = "desenvolvimento", "baixar" = 870775, "ocupa" = 2349612, "blake3" = "ccd350679fbc54cc667ce8dd2e927584b6502233af1ce9a8b2b821b6d7ac750d", "conteudo" = "c5ed52f237184a52f724c2bee9aab222d1404e8e74656df3dd3507289924099f", "depende" = [] }
-"luarocks" = { "versao" = "", "descricao" = "Gerenciador de pacotes do Lua", "secao" = "desenvolvimento", "baixar" = 217796, "ocupa" = 721044, "blake3" = "00900161497b64a0ad0ce76933697f6da166584620f9ed4ea92c03ac1cc9077b", "conteudo" = "9785a221f4d3ce10002c6b21619ca5f404ad9658c1b0605d252b6c3f8a349af8", "depende" = [] }
+"luarocks" = { "versao" = "3.13.0", "descricao" = "Gerenciador de pacotes do Lua", "secao" = "desenvolvimento", "baixar" = 214901, "ocupa" = 707476, "blake3" = "2e62cc46cf75a00b6a29a0e29c51feb2c69a859b466c3b449b5ea38590458dbd", "conteudo" = "b823a06453155869e77cb6860175cdd49bcac15f29bee16aac31a6136e24b9ad", "depende" = ["curl", "libarchive", "lua54"] }
 "luv" = { "versao" = "", "descricao" = "libuv (asynchronous IO/event loop library) bindings for Lua", "secao" = "bibliotecas", "baixar" = 139433, "ocupa" = 530959, "blake3" = "b06db18aa2dcb514000422560776b859808f10f11fdd85c5b4eb0c2a8c84451b", "conteudo" = "445f59cfb4334f43c68eee4303da25a5b3fe63b561fc7f1764daf493caf924d5", "depende" = ["libuv"] }
 "lz4" = { "versao" = "1.10.0", "descricao" = "Compactador muito rápido", "secao" = "compactacao", "baixar" = 355089, "ocupa" = 980602, "blake3" = "629451146b5e350957847ffc62b15618fed8d11546aae746e225ca44ae18f3a6", "conteudo" = "533b21874f1fda14cd90ab18ac3e5e75a7d71c9f7ace29dedfa201fc83dc98f8", "depende" = [] }
 "m4" = { "versao" = "1.4.19", "descricao" = "", "secao" = "bibliotecas", "baixar" = 224342, "ocupa" = 679774, "blake3" = "10e126de5d08fa55ffb8a296148f0ccac2ffcd3b86688f7978e32590ce294587", "conteudo" = "29131412c30504c991807bcb3875896fe9a53617bf0d07d86c61766dad4bc981", "depende" = [] }
@@ -255,7 +257,7 @@
 "pcre" = { "versao" = "8.42", "descricao" = "Library for Perl-compatible regular expressions (API version 1.x)", "secao" = "bibliotecas", "baixar" = 883413, "ocupa" = 2797790, "blake3" = "4f412b9cf6b1aec702f3914a2169af0e8b3a3598e9de93b5f47117dd2a5dcb88", "conteudo" = "70a7248c35b4d106f5f7b1465404de4a2ce426bd038d0569510771c174b900c5", "depende" = [] }
 "pcre2" = { "versao" = "10.45", "descricao" = "Library for Perl-compatible regular expressions (API version 2.x)", "secao" = "bibliotecas", "baixar" = 1140572, "ocupa" = 3664017, "blake3" = "c59537673bf063ccd64b398afd99c1b6f4fd0371b011d2a30426c55a1b6c8a8c", "conteudo" = "13ca09641e7391c9c23b70e5085d05210bbe6cde2010fc0308369ed807f91004", "depende" = [] }
 "perl5" = { "versao" = "5.0", "descricao" = "Linguagem de programação Perl", "secao" = "desenvolvimento", "baixar" = 13828621, "ocupa" = 73617867, "blake3" = "cebe8415bc50d69918fd4afc7180b2551a5d474b1b91b7850be488ed918897fc", "conteudo" = "ee06da8de160d2d19eb899729c13027512790daf33468fb035e01bd0eaf17b38", "depende" = [] }
-"php84" = { "versao" = "8.4.27", "descricao" = "Linguagem de programação PHP 8.4", "secao" = "desenvolvimento", "baixar" = 17170696, "ocupa" = 91592524, "blake3" = "a662f48afa27f805eb9bb64516fbbb97e91de579e8f72ff972c7c7eab22975c5", "conteudo" = "db04b984364639b369c3d0e1c38850ac8df3984852c8ff98b0e7fc62056c1bbd", "depende" = ["curl", "gettext", "libavif", "libedit", "libffi", "libgmp", "libiconv", "libicu", "libjpeg", "libonig", "libpng", "libsodium", "libwebp", "libxml2", "libzip", "nghttp2", "openssl3", "sqlite3", "terminfo", "zlib"] }
+"php84" = { "versao" = "8.4.27", "descricao" = "Linguagem PHP, com MySQL, SQLite, opcache e servidor FPM", "secao" = "desenvolvimento", "baixar" = 18505828, "ocupa" = 95850259, "blake3" = "ea29fa6f5115e989a6ea554f054dbda40d41b0142a3061d7c12e8e7102903f80", "conteudo" = "f67ce87fca94fb7788b1b8b1b58b5b7b86500d46dfe2abc9aa54b1e584be4e4f", "depende" = ["bzip2", "curl", "gettext", "libavif", "libedit", "libffi", "libgmp", "libiconv", "libicu", "libjpeg", "libonig", "libpng", "libsodium", "libwebp", "libxml2", "libxslt", "libzip", "nghttp2", "openssl3", "sqlite3", "terminfo", "zlib"] }
 "php86" = { "versao" = "8.6.1", "descricao" = "Linguagem de programação PHP 8.6", "secao" = "desenvolvimento", "baixar" = 21492342, "ocupa" = 119229962, "blake3" = "09a28523d876cd1d95003cb72b4fd41fce6e9d8ec67904979ef69e03468e6354", "conteudo" = "18f50415aec5b1b3ae2f4c5b74575b03faf21f38e469de284ec1e1eebf58914f", "depende" = ["curl", "gettext", "libavif", "libedit", "libffi", "libgmp", "libiconv", "libicu", "libjpeg", "libonig", "libpng", "libsodium", "libwebp", "libxml2", "libzip", "nghttp2", "openssl3", "sqlite3", "terminfo", "zlib"] }
 "pixman" = { "versao" = "0.46.0", "descricao" = "Library for low-level pixel manipulation, by Cairo project", "secao" = "bibliotecas", "baixar" = 406344, "ocupa" = 1217670, "blake3" = "542d49208046de031fe4dcebf27714c54650b68452e391eb47bb1b34ae2a81ae", "conteudo" = "edc5de6a4425bcc874b576b9e7f78085bf8c54c55e9b704f7cd881a317925d83", "depende" = [] }
 "pkg-config" = { "versao" = "0.29.2", "descricao" = "Informa como usar as bibliotecas instaladas", "secao" = "desenvolvimento", "baixar" = 38170, "ocupa" = 165990, "blake3" = "9a22fb7d665ab5cf293f37e449edcf335d751a490d13e508c84d4d2db1094e34", "conteudo" = "3963717e07b20fb3360de9d7dec04aa9f2da821c2bdb204632593a2cc6176a83", "depende" = ["gettext", "glib"] }
@@ -283,7 +285,8 @@
 "ripgrep" = { "versao" = "0.10.0", "descricao" = "Procura textos em pastas inteiras, muito rápido", "secao" = "ferramentas", "baixar" = 1050564, "ocupa" = 3554340, "blake3" = "91dba4b366e11f79c962a778ccd9319a19a1e37510d281ac096706bf38a8b673", "conteudo" = "d4dc0dffb732264dafa34a0b93caa9f174c889a4767f922c02d2a3c4c9cfac19", "depende" = [] }
 "rldd" = { "versao" = "0.4.0", "descricao" = "Resolve and print binary or shared library dependencies (ldd implementation in Rust)", "secao" = "ferramentas", "baixar" = 94940, "ocupa" = 240496, "blake3" = "e11495052c93223c73d2cf757df16c2b5f915a3a2fdf0edf1546ccf683e986a6", "conteudo" = "121b457730e30e642c49233a935fd845e6ba51b8d355a6e004bf8e2da0b94aae", "depende" = [] }
 "rsync" = { "versao" = "3.5.1", "descricao" = "Copia e sincroniza pastas", "secao" = "rede", "baixar" = 385465, "ocupa" = 1028507, "blake3" = "6eaa1527623344aa6cfe75cfeb9daa0ec620021c748afa326f3bbe12d44b8733", "conteudo" = "d03774b7ea66b44a9ee80cbc8045aae53cf7886095597e2bae7b2f25d928d5cf", "depende" = ["lz4", "openssl3", "xxhash", "zstd"] }
-"rust" = { "versao" = "", "descricao" = "Linguagem de programação Rust, com cargo", "secao" = "desenvolvimento", "baixar" = 89076054, "ocupa" = 457213273, "blake3" = "973bbfe654171143e45ac88c4f3b17f7112e68c13a0c67608f54e9e8b2966140", "conteudo" = "835935b7dd62aadd23afd7942d5ac67e38c86fae043663eea75ff125e6401ce0", "depende" = ["ca-certificates", "llvm21", "openssl3", "zlib"] }
+"ruby" = { "versao" = "3.4.9", "descricao" = "Linguagem Ruby, com gem e bundler", "secao" = "desenvolvimento", "baixar" = 12062458, "ocupa" = 37367773, "blake3" = "2f0039d75bc3a504a5dfffdded6a1192e3d22195765c53ea215ecd8dda9c7d6a", "conteudo" = "d8f8fe7b779d6e7c3a78f257adc094312e18337841a38baa165de55500eaef3e", "depende" = ["libffi", "libyaml", "openssl3", "terminfo", "zlib"] }
+"rust" = { "versao" = "", "descricao" = "Linguagem de programação Rust, com cargo", "secao" = "desenvolvimento", "baixar" = 89076054, "ocupa" = 457213273, "blake3" = "973bbfe654171143e45ac88c4f3b17f7112e68c13a0c67608f54e9e8b2966140", "conteudo" = "835935b7dd62aadd23afd7942d5ac67e38c86fae043663eea75ff125e6401ce0", "depende" = ["ca-certificates", "llvm21", "openssl3", "zlib", "gcc13"] }
 "rust.doc" = { "versao" = "", "descricao" = "Rust compiler and tooling", "secao" = "desenvolvimento", "baixar" = 218165, "ocupa" = 15877925, "blake3" = "14a5623801f0eb98e7558b9facc7d9476349332ec5954302429d999405b6d780", "conteudo" = "4f2375668151637071f3a6619c8d7b594912f4945e6427b04bcd02da0452d81f", "depende" = ["rust"] }
 "rustpython" = { "versao" = "0.4.0", "descricao" = "Python interpreter written in Rust", "secao" = "desenvolvimento", "baixar" = 9645135, "ocupa" = 35893942, "blake3" = "3df21f7a95b33731ed773ffc5b0c802606cbd9b246fbf33c25abf3372405ca80", "conteudo" = "9503446f7d87a69095c2ee0648b13701f129b37633149d431fee8390b8c1fd5a", "depende" = ["openssl3"] }
 "sdl-gfx" = { "versao" = "2.0.27", "descricao" = "High-level graphics function library for SDL (API version 1.2)", "secao" = "bibliotecas", "baixar" = 57782, "ocupa" = 196461, "blake3" = "1b1277409d04d0ae4cfb5db4ee4d982c0a8aae5d3f1c2dd2f4adaed4d4471137", "conteudo" = "0f6cff90e412e1b0416c9e934f219534c91ef32bc3be45ffa4888bfb9142f92a", "depende" = ["liborbital", "sdl1"] }
@@ -305,7 +308,7 @@
 "simple-http-server" = { "versao" = "0.8.1", "descricao" = "Servidor web simples, para testes", "secao" = "rede", "baixar" = 889627, "ocupa" = 3045252, "blake3" = "3abbc09a750c1385d908ee4aa4cd2e7c30c2adb7e430051049ad366485ab7cd9", "conteudo" = "ae4f366f8f14f656559219c3ba185405c04cce23a9c16bd3288ecf673f7e7fb5", "depende" = [] }
 "sqlite3" = { "versao" = "", "descricao" = "Banco de dados em um único arquivo", "secao" = "bancos-de-dados", "baixar" = 1219841, "ocupa" = 3123052, "blake3" = "8501f66a77546cdc221c5425002defeecba88e60e6bfa280898f7aa205ead433", "conteudo" = "9c342baa39a979789238af2abd479221255a0cca96b7032bbb4f7f880e02f56a", "depende" = [] }
 "strace" = { "versao" = "0.1.0", "descricao" = "Mostra o que um programa pede ao sistema", "secao" = "sistema", "baixar" = 232056, "ocupa" = 645732, "blake3" = "4d2e63cbd2f1e82cbd67984ad7f927a7d994802cde0a020aa10db65e04fe302b", "conteudo" = "c000ecd0c2ce440bee17ead0f0785438fa7c8d0d6efdebfb3bbda728941664c1", "depende" = [] }
-"tcl" = { "versao" = "8.6.13", "descricao" = "Linguagem de programação Tcl", "secao" = "desenvolvimento", "baixar" = 8126483, "ocupa" = 25623769, "blake3" = "8da0005a2d71ccb8d6d097b3c4d0b4f451b4093a34120c2ffde4b791a8de0ec0", "conteudo" = "e2f04f1c503c73d8140ae0d4de107b044a94bb92e00e786dbd607c32060a0027", "depende" = [] }
+"tcl" = { "versao" = "9.1.0", "descricao" = "Linguagem de programação Tcl", "secao" = "desenvolvimento", "baixar" = 3073534, "ocupa" = 25653936, "blake3" = "00c0e59f47c7ea7fa6e7dd528f8f465bd8bf28383dae9d30ef8d2a083415e788", "conteudo" = "3ff7ea2d76ca55de0f6bd91b2ab0c2bf419efba9a91916852ba9a52b77da6602", "depende" = [] }
 "termcap" = { "versao" = "1.3.1", "descricao" = "GNU library for rich terminal interfaces", "secao" = "bibliotecas", "baixar" = 247384, "ocupa" = 1564133, "blake3" = "d40c28ce59b76cd4e2c5fe71fb29b21374dd14f8072b39186bc91c026586a5b0", "conteudo" = "11e87e3f1515487693058aef7311fe266d4f4ff49ecbb1d559f315c61d6942d4", "depende" = [] }
 "terminfo" = { "versao" = "", "descricao" = "Tabset and terminfo databases", "secao" = "dados", "baixar" = 117046, "ocupa" = 239157, "blake3" = "fea61e0d02f3539ecc169d88a2921e493237429864ffae481afa03e965d700ca", "conteudo" = "0ad6a0ea768ad333c53901d2670a68d9e4240a4ed5c1190062ac9c676cf652fd", "depende" = [] }
 "timidity" = { "versao" = "", "descricao" = "Command line MIDI synthesizer, aka TiMidity++", "secao" = "som", "baixar" = 415403, "ocupa" = 1025855, "blake3" = "699a41fea6fc4ed7bea1a0ca80508bc58e4ef2ad1d18750f471201a3984e8801", "conteudo" = "71aeac8823e308d0b80c5b007af239839a22d78328b6f67fd29dea255d5ddb91", "depende" = ["generaluser-gs"] }
@@ -313,10 +316,10 @@
 "tokei" = { "versao" = "15.0.0", "descricao" = "Conta linhas de código por linguagem", "secao" = "ferramentas", "baixar" = 1088787, "ocupa" = 3923244, "blake3" = "1d478668db8d3ca302765a82711c973d750e3adba67fc1f0f9583fc148add689", "conteudo" = "822aafb50bbda12eed9b0a9dda80526ac479b84e8f2fbf2ac93a2a8e62b3bf16", "depende" = [] }
 "tree-sitter" = { "versao" = "0.26.9", "descricao" = "", "secao" = "bibliotecas", "baixar" = 2338970, "ocupa" = 8367786, "blake3" = "4915adc753a592bbd115d371340d8b9fdf8514cb4fd8a89b41560673b043a687", "conteudo" = "7a0c287637bacbfa4645743db1896dabc06243dfcabdc4b81ba1b346ffe402a2", "depende" = [] }
 "ttf-hack" = { "versao" = "3.003", "descricao" = "Hack Mono font", "secao" = "fontes", "baixar" = 509049, "ocupa" = 1266848, "blake3" = "dd465102757b70c52c638105d2691733ca5215343f55e2e9c168f111c4527b09", "conteudo" = "8b1961b71b0fd24208daf8500e02b0d1ba0ab377f4330a46efdadc2b406fa963", "depende" = [] }
+"typescript" = { "versao" = "6.0.3", "descricao" = "TypeScript: tsc e tsserver, sobre o Node.js", "secao" = "desenvolvimento", "baixar" = 3519669, "ocupa" = 24390780, "blake3" = "7d06fa077bec25aac221c31f08c12c49a0899a271f249582b0d850748bc694a9", "conteudo" = "8332e65d4f56870797f488874d9acb69234580320218730552339518fa83aec4", "depende" = ["nodejs-21"] }
 "unibilium" = { "versao" = "2.1.2", "descricao" = "Library for reading and writing terminfo files", "secao" = "bibliotecas", "baixar" = 113120, "ocupa" = 182228, "blake3" = "6eeff4aa22b4214fb763aff37df168418bde3549d9a144213ade551aef3a0ccf", "conteudo" = "877012b2eca405d600737c83c398b608845267c4e5d15175cd0c147393ea6992", "depende" = [] }
 "upower-glib" = { "versao" = "1.91.2", "descricao" = "", "secao" = "bibliotecas", "baixar" = 116873, "ocupa" = 441650, "blake3" = "c41efeaf964d1549106c567b3334b5c3e28cb728bf6dd6db63095c99c6c44b1e", "conteudo" = "b6e2f286a8e4e6c7a7045eb6b5b251f62c63fe03ca07a1901c05f9b56d07816c", "depende" = ["glib"] }
 "utf8proc" = { "versao" = "2.10.0", "descricao" = "C library for processing UTF-8 Unicode data", "secao" = "bibliotecas", "baixar" = 60074, "ocupa" = 387107, "blake3" = "9c65c96abb41b9f01b3a726d25342568dc1f497725ab24e3d27e3988850a1a5f", "conteudo" = "5aaadd106f0b833e4e5a0d7ff979da6a24a669de62fb7532f750e2ab6c15acb9", "depende" = [] }
-"uutils" = { "versao" = "0.13.0", "descricao" = "General, useful command-line UNIX shell utilities (GNU Coreutils reimplemented in Rust)", "secao" = "sistema", "baixar" = 3742997, "ocupa" = 12424464, "blake3" = "b6b1a6c3aa83754f2ac10fa3daf1bd30ef8e7bdf7b14d406900b014b5374ad0e", "conteudo" = "383ef6e2ff40477b4114241f538a721103eb413fe69b5ae225da62d03e94a759", "depende" = [] }
 "uutils-grep" = { "versao" = "0.2.0", "descricao" = "Print lines that match patterns (uutils implementation)", "secao" = "ferramentas", "baixar" = 510945, "ocupa" = 1680340, "blake3" = "4c3ea6db2cc2135e9b4301bb02c946dee3646d6227d8e9735e7b91b53b1bc1ed", "conteudo" = "615b22717cc07c919079580fec45d3cd40e6392ce5ec5981639b9b5e04d45e40", "depende" = [] }
 "uutils-procps" = { "versao" = "0.0.1", "descricao" = "", "secao" = "outros", "baixar" = 1134170, "ocupa" = 4394150, "blake3" = "76d3958f838c3444a0a6124693056d93c9a767c09a9c5f300b593f8a9119fc05", "conteudo" = "53dd08713548886443a8f9cf7a59f34f31d239bd7e58eb9c71fd3a9e49ed0bd9", "depende" = [] }
 "uutils-sed" = { "versao" = "0.3.0", "descricao" = "Tool for filtering and transforming text (uutils implementation)", "secao" = "ferramentas", "baixar" = 831182, "ocupa" = 2937412, "blake3" = "696690feaeeebfe7576c731969598f5ee62edb1cfa4ea203229e06324a81ef25", "conteudo" = "9c4de03745c45b166064f4e0a867a656ebc92e9885ea97896981746c6470b6ca", "depende" = [] }
@@ -368,9 +371,35 @@
 "cargo" = ["rust"]
 "php" = ["php84"]
 "php-cli" = ["php84"]
+"php-mysql" = ["php84"]
+"php-curl" = ["php84"]
+"php-gd" = ["php84"]
+"php-intl" = ["php84"]
+"php-mbstring" = ["php84"]
+"php-xml" = ["php84"]
+"php-zip" = ["php84"]
+"php-sqlite3" = ["php84"]
+"php-bcmath" = ["php84"]
+"php-soap" = ["php84"]
+"php-opcache" = ["php84"]
+"php-fpm" = ["php84"]
+"php-common" = ["php84"]
+"php-gmp" = ["php84"]
+"php-bz2" = ["php84"]
+"php-cgi" = ["php84"]
+"php8.4" = ["php84"]
+"ruby-full" = ["ruby"]
+"ruby-dev" = ["ruby"]
+"gem" = ["ruby"]
+"bundler" = ["ruby"]
+"erlang-otp" = ["erlang"]
+"mix" = ["elixir"]
+"tsc" = ["typescript"]
+"node-typescript" = ["typescript"]
 "perl" = ["perl5"]
 "lua" = ["lua54"]
 "lua5.4" = ["lua54"]
+"tclsh" = ["tcl"]
 "build-essential" = ["dev-essential"]
 "gcc" = ["gcc13"]
 "g++" = ["gcc13", "gcc13.cxx"]
@@ -420,15 +449,15 @@
 "libsdl2-dev" = ["sdl2"]
 "libgtk-3-dev" = ["gtk3"]
 "libcairo2-dev" = ["cairo"]
-"jiter" = ["python3-jiter"]
 "dateutil" = ["python3-dateutil"]
+"jiter" = ["python3-jiter"]
 "pillow" = ["python3-pillow"]
-"pydantic" = ["python3-pydantic"]
 "numpy" = ["python3-numpy"]
+"pydantic" = ["python3-pydantic"]
 "pandas" = ["python3-pandas"]
 "safetensors" = ["python3-safetensors"]
 "pydantic-core" = ["python3-pydantic-core"]
-"typing-extensions" = ["python3-typing-extensions"]
 "setuptools" = ["python3-setuptools"]
+"typing-extensions" = ["python3-typing-extensions"]
 "yaml" = ["python3-yaml"]
 "tokenizers" = ["python3-tokenizers"]
