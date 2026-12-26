@@ -7,4 +7,4 @@
 "time_identifier" = "2026-12-23T05:12:16Z"
 "storage_size" = 61645648
 "network_size" = 17089472
-"depends" = ["curl", "expat", "libarchive", "libuv", "zlib"]
+"depends" = ["curl", "expat", "libarchive", "libuv", "zlib", "gnu-make"]

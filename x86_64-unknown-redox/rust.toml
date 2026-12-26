@@ -7,4 +7,4 @@
 "time_identifier" = "2026-11-26T13:03:59Z"
 "storage_size" = 457213273
 "network_size" = 89076054
-"depends" = ["ca-certificates", "llvm21", "openssl3", "zlib"]
+"depends" = ["ca-certificates", "llvm21", "openssl3", "zlib", "gcc13"]

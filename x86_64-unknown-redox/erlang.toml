@@ -1,0 +1,11 @@
+"name" = "erlang"
+"version" = "28.5.0.9"
+"target" = "x86_64-unknown-redox"
+"blake3" = "ff6b68add012643f80bdb3c02414cf6e91e6878104b36753cecd0da2908a8b12"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "c1ab53c2426478c913232cd8a878a49271e03ac2"
+"patch_identifier" = "45bd092b2f758ce4c11f951bb715cd76d210ff7e43480a6c9a679a5b5a616864"
+"time_identifier" = "2026-12-26T06:11:44Z"
+"storage_size" = 83735343
+"network_size" = 38042913
+"depends" = ["ncursesw", "openssl3", "zlib"]

@@ -7,4 +7,4 @@
 "time_identifier" = "2026-12-23T05:12:16Z"
 "storage_size" = 3847328
 "network_size" = 635637
-"depends" = []
+"depends" = ["php84"]

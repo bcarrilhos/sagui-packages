@@ -1,0 +1,11 @@
+"name" = "elixir"
+"version" = "1.19.7"
+"target" = "x86_64-unknown-redox"
+"blake3" = "88d4b1679a367b4a3b5b7794fe8c3312368c2efc31970b2c1191cc176dc7016c"
+"source_identifier" = "f1657a626c683a9ea416c1f63f449022c486a09c"
+"commit_identifier" = "f07364eadff396d10c75d6c3424faf8411f701a2"
+"patch_identifier" = "1ae4000211c3a41b5fc63658079b6c4cd404ac345776ab9b388609ca6d8e4c5d"
+"time_identifier" = "2026-12-26T03:51:02Z"
+"storage_size" = 14693566
+"network_size" = 7641671
+"depends" = ["erlang"]

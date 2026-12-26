@@ -1,0 +1,11 @@
+"name" = "ruby"
+"version" = "3.4.9"
+"target" = "x86_64-unknown-redox"
+"blake3" = "2f0039d75bc3a504a5dfffdded6a1192e3d22195765c53ea215ecd8dda9c7d6a"
+"source_identifier" = "76cca827ab52ab1d346a728f068d5b8da3e2952b"
+"commit_identifier" = "a849ba09936831965aad34e202835ccbd69ce702"
+"patch_identifier" = "0e999d17e1969ab988c2b870e8f75c53d414ee81a45e2b08395ca0ac330606d5"
+"time_identifier" = "2026-12-26T04:53:20Z"
+"storage_size" = 37367773
+"network_size" = 12062458
+"depends" = ["libffi", "libyaml", "openssl3", "terminfo", "zlib"]
