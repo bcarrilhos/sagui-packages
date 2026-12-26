@@ -1,0 +1,10 @@
+"name" = "libyuf"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "b9805e50d4e14d29a26e30d022acaa7ddd7426ad2f5b837ef13bfa07cd9e63c3"
+"source_identifier" = "a149f27525784c9f820a2ff0a536a72cec24e73c"
+"commit_identifier" = "be3657b38b7a6b0115af405e5229d6ad55c49269"
+"time_identifier" = "2026-12-07T05:00:31Z"
+"storage_size" = 3721746
+"network_size" = 837194
+"depends" = []

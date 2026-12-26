@@ -1,0 +1,10 @@
+"name" = "libwnck3"
+"version" = "43.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "385855e87047535295c7502cd2e56f230f60a5ec60154b60fb70f9f8de1c35f4"
+"source_identifier" = "711e508f062cc90c660b56f21c5fd237db156ea51fe364fb5e9e766556c2de42"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 2307703
+"network_size" = 636511
+"depends" = ["atk", "cairo", "gdk-pixbuf", "gettext", "glib", "gtk3", "libx11", "libxrender", "pango"]

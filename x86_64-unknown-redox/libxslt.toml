@@ -1,0 +1,11 @@
+"name" = "libxslt"
+"version" = "1.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "eca4ab75ae014ab228ae45710acfdc48feaaf04b67d52f99959ab68cb9a09758"
+"source_identifier" = "6c529acc02344fe48377810debadaee8eb0511a5553a8b7bea685d5282ab00cb"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 1258804
+"network_size" = 301201
+"depends" = ["libxml2", "xz", "zlib"]

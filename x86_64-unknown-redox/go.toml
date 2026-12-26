@@ -1,0 +1,10 @@
+"name" = "go"
+"version" = "1.27"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4b626d5d6bf918e540f3a667dc6e97abf7c458911edab7823d416cfb7111cdcb"
+"source_identifier" = "cb13d39c731cc7c793c8b23047547b67980115ee"
+"commit_identifier" = "9007d0a29fbc3204292d5a423c1f2a8914c0ad97"
+"time_identifier" = "2026-10-31T22:47:00Z"
+"storage_size" = 235726572
+"network_size" = 65404158
+"depends" = []

@@ -1,0 +1,11 @@
+"name" = "libxmu"
+"version" = "1.2.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "344b5d08cb9723df26a0b0cd45a52fdfe1f3e94b24b8c27ee37cdf7a8c68fc45"
+"source_identifier" = "466f7ab160c4e9f04866e9c895dbecb6a76ed1817ae16721d404c556d88f047e"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 365575
+"network_size" = 106258
+"depends" = ["libx11", "libxext", "libxt"]

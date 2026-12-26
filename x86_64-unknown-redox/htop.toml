@@ -1,0 +1,10 @@
+"name" = "htop"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "a896c78c627a4ed01f10fe02678100e086aedda47de955e50e1e6d33ea833c58"
+"source_identifier" = "7eb4e621ae47099555ea8de14e395b19cf456b1f"
+"commit_identifier" = "f71658dfca2b978bee55a4c19d95ab926a948c21"
+"time_identifier" = "2026-11-17T05:04:24Z"
+"storage_size" = 265860
+"network_size" = 99904
+"depends" = ["terminfo", "ncursesw"]

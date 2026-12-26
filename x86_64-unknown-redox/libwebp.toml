@@ -1,0 +1,11 @@
+"name" = "libwebp"
+"version" = "1.5.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "8ef8214e2f0b2bcccaa42affdca9db21e7868600ccb56323e2287fef0bb6bd15"
+"source_identifier" = "8272270920a317b854b059e86c320dbdb5a2032937072bbfd5f3304d601a92cb"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 970782
+"network_size" = 389644
+"depends" = ["libgif", "libjpeg", "libpng", "libtiff"]

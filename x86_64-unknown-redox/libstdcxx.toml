@@ -1,0 +1,10 @@
+"name" = "libstdcxx"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "bff3a659bbaf0f18bc6078006e6596da89034f67330fda1bd5f38aa58f806b35"
+"source_identifier" = "local_source"
+"commit_identifier" = "013138df11416f9e31e75faf90ccd955447ec5c1"
+"time_identifier" = "2026-11-26T13:03:59Z"
+"storage_size" = 3989935
+"network_size" = 724542
+"depends" = []

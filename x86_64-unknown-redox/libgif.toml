@@ -1,0 +1,10 @@
+"name" = "libgif"
+"version" = "5.2.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "7bf30ab51dc90b33bf93ba3c2c52fe8a0bdbcb8d7e10e53c3e796e60d9afc7e2"
+"source_identifier" = "025cd79ba2d524c24b33a3d2750c146c6823adf96e1dbcc380ca6210bc7058a8"
+"commit_identifier" = "c2c4f032b0fcc0715c91201e9bc175a3485004b0"
+"time_identifier" = "2026-09-10T09:03:54Z"
+"storage_size" = 97625
+"network_size" = 33118
+"depends" = []

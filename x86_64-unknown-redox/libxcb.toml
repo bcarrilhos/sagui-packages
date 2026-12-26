@@ -1,0 +1,11 @@
+"name" = "libxcb"
+"version" = "1.17.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "90ad6ad8b6eac22a53cd7bb461039d20dbe703b78806caa2bc91607f09dc00ad"
+"source_identifier" = "3dce3b8adc257177dfec9b6b6cf55eeac13921520dd6c372fd8f9d867600337b"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-21T15:21:54Z"
+"storage_size" = 5625018
+"network_size" = 1840361
+"depends" = ["libxau"]

@@ -1,0 +1,11 @@
+"name" = "libfontenc"
+"version" = "1.1.8"
+"target" = "x86_64-unknown-redox"
+"blake3" = "bd5cc16e679b85a623ad586f6394b16a41af78588efd798c83327aca32262c81"
+"source_identifier" = "6ab127a335f7cb4892566e59448d91e9ec43ac522f31f97a3c94350f0a3ecaf4"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 38229
+"network_size" = 14785
+"depends" = ["zlib"]

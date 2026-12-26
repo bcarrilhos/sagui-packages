@@ -1,0 +1,11 @@
+"name" = "gstreamer"
+"version" = "1.28.9"
+"target" = "x86_64-unknown-redox"
+"blake3" = "0cc719ee94f499b70180876844cd85752fe9f4d1a70751d92d7f3a3819f8f8ea"
+"source_identifier" = "1bb4db127c0b5b87e64c3be700b4f917e2445db8a90b64b44715baa6f7dbd9bb"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "8f1abc226f6e104a1d87d6fbd41fb392714d184c3218b7f5deac9c4762e2fab3"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 35714513
+"network_size" = 11346743
+"depends" = ["bzip2", "cairo", "curl", "ffmpeg6", "gdk-pixbuf", "gettext", "glib", "libass", "libdrm", "libfdk-aac", "libjpeg", "libmodplug1", "libnettle", "libogg", "libpng", "libsndfile", "libvorbis", "libwayland", "libwebp", "libx11", "libxcb", "mesa", "openssl3", "pango", "zlib"]

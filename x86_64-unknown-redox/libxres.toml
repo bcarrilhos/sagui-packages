@@ -1,0 +1,11 @@
+"name" = "libxres"
+"version" = "1.2.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4f274495abcabbe2041db55fbe135ba8c4fba4bf8d2fa77952d45b4dd4ab51fb"
+"source_identifier" = "ed6e65e554fb812ddbec0667d749cb6c0488a964d7b12a7c4c2cadac1287088f"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 22554
+"network_size" = 10370
+"depends" = ["libx11", "libxext"]

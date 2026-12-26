@@ -1,0 +1,10 @@
+"name" = "liborbital"
+"version" = "0.4.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f26619cfeb1113363b2ed9668512b00a60dd93ba8c1526bea4b39aaf2014db7d"
+"source_identifier" = "190a0a121953a97fd924f9c79de8969839d7e20b"
+"commit_identifier" = "f71658dfca2b978bee55a4c19d95ab926a948c21"
+"time_identifier" = "2026-11-17T05:04:24Z"
+"storage_size" = 2347312
+"network_size" = 623543
+"depends" = []

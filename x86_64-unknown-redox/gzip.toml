@@ -1,0 +1,10 @@
+"name" = "gzip"
+"version" = "1.15"
+"target" = "x86_64-unknown-redox"
+"blake3" = "fba8c9d9e55fa50f66b8575d0e6ac1655554d111b0385b0aa2dcf1b3966bc00e"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "70a3f9e16ed71461b6a3f58220b61576172329b0"
+"time_identifier" = "2026-10-30T08:47:51Z"
+"storage_size" = 228807
+"network_size" = 104046
+"depends" = []

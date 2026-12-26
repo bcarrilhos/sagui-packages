@@ -1,0 +1,10 @@
+"name" = "libglm"
+"version" = "1.0.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "77c9a924ece50a4866646709adc5fece829a6bfcfb1784f5853c0430e33e6889"
+"source_identifier" = "8d1fd52e5ab5590e2c81768ace50c72bae28f2ed"
+"commit_identifier" = "e9f9b7c35861667fb13cf1d9554d34ca619dc6cf"
+"time_identifier" = "2026-12-08T05:05:59Z"
+"storage_size" = 3048097
+"network_size" = 571961
+"depends" = []

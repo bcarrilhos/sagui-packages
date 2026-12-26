@@ -1,0 +1,10 @@
+"name" = "json-c"
+"version" = "0.18"
+"target" = "x86_64-unknown-redox"
+"blake3" = "410211c3e5b1c3032e8f1db4f8e168518be5b1522380864b59a54e2110993fc3"
+"source_identifier" = "05180c1fa385eb39274cf0a17223da1b82832773"
+"commit_identifier" = "f71658dfca2b978bee55a4c19d95ab926a948c21"
+"time_identifier" = "2026-11-17T05:04:24Z"
+"storage_size" = 191712
+"network_size" = 67056
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "libffi"
+"version" = "3.4.5"
+"target" = "x86_64-unknown-redox"
+"blake3" = "5bcbb350b680ef96cab116a2c29d6b17d37d6148a9f091bd6def33a0da1e2db8"
+"source_identifier" = "f9a2cfe1d2ac8d211c18c99f9cfafe5537925101bfb92c2d44d844680dd82264"
+"commit_identifier" = "bc459e8a302ef7c50d9da17d88e9b8cd39946882"
+"time_identifier" = "2026-12-05T05:02:54Z"
+"storage_size" = 94057
+"network_size" = 32571
+"depends" = []

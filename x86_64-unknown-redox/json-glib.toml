@@ -1,0 +1,10 @@
+"name" = "json-glib"
+"version" = "1.8"
+"target" = "x86_64-unknown-redox"
+"blake3" = "dda0a229288ed86b290027a22dfa3d5b4f93916ee18bfb1c182441545c767381"
+"source_identifier" = "6e2373041a935f622f71fbe3827a4921cceac662de15791b1fd10fc6d710307c"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 656352
+"network_size" = 230366
+"depends" = ["gettext", "glib"]

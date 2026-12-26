@@ -1,0 +1,10 @@
+"name" = "helix"
+"version" = "25.7.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "d12a2fda1899b6bc7e8c83d9ebfb8d81f12e7128c2c123e7457ecb43d49a4512"
+"source_identifier" = "8fabaaecbd46d7afe611d4583ff67a08c76a09c4"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 264798655
+"network_size" = 20344974
+"depends" = []

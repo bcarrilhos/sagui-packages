@@ -1,0 +1,10 @@
+"name" = "libgpg-error"
+"version" = "1.55"
+"target" = "x86_64-unknown-redox"
+"blake3" = "ce2d441fb23eb3552aa8c579a7b1dc63310020bf60deaa4c055aade7b8dd44f3"
+"source_identifier" = "6c363dd8c6bcf2601dd5ff3b11fa2f699baa2aae40de2acd92461af0fd8178f0"
+"commit_identifier" = "a309abb16b5a8751ab0882448aa2d5ab1664c485"
+"time_identifier" = "2026-07-14T08:31:04Z"
+"storage_size" = 586718
+"network_size" = 177080
+"depends" = []

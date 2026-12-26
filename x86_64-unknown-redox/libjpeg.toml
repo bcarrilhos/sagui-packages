@@ -1,0 +1,10 @@
+"name" = "libjpeg"
+"version" = "3.1.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "cab8058eb14fad150a21761ceb4e95bce92ec2cfabeb885e58bded0db4622f0a"
+"source_identifier" = "3efc14da55c56fc0a6a50f109d9e1ee8a91f5ae7dd17a21d3aebe04a65f3ee96"
+"commit_identifier" = "1f33c62b8612b62366f21b954b1eacca18ba98dc"
+"time_identifier" = "2026-11-15T04:59:59Z"
+"storage_size" = 2881498
+"network_size" = 766547
+"depends" = []

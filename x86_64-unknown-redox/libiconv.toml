@@ -1,0 +1,10 @@
+"name" = "libiconv"
+"version" = "1.19"
+"target" = "x86_64-unknown-redox"
+"blake3" = "dc2eb5124bd569148aa134d8e946334eb4f04ebc2ecd8be96915ca969a687b84"
+"source_identifier" = "6409aefeadbc14a49e9c4983264a3bddbacb281071a5e4fb6dd969bf41d08f52"
+"commit_identifier" = "e9f9b7c35861667fb13cf1d9554d34ca619dc6cf"
+"time_identifier" = "2026-12-09T05:03:47Z"
+"storage_size" = 1117349
+"network_size" = 560203
+"depends" = []

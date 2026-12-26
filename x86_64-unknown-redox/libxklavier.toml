@@ -1,0 +1,11 @@
+"name" = "libxklavier"
+"version" = "5.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "b22f47fdddd9f7a5e4328914f3519fbd1922238daa6a59a89817785f8a7beb7e"
+"source_identifier" = "4811b8e069faef364b0cdd230dd7e42bc4afc279cb15282b68c11e89518c8930"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 169968
+"network_size" = 54264
+"depends" = ["gettext", "glib", "libx11", "libxi", "libxkbfile", "libxml2"]

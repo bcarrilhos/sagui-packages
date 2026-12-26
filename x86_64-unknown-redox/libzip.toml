@@ -1,0 +1,11 @@
+"name" = "libzip"
+"version" = "1.11.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "dea9b0af494e0a34c9e50a562f977d1d56b144484f0fb5f21ed5ea014de229b5"
+"source_identifier" = "844cf66c68f2dcf182f6626d5b72d55b75a100c0a93b3e6a45b447669ecf7088"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "bad24c4dc522e44a274c2d008fe0143afdee6238ae55cda07a23f7165c839328"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 313602
+"network_size" = 141824
+"depends" = ["zlib"]

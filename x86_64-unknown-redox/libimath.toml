@@ -1,0 +1,10 @@
+"name" = "libimath"
+"version" = "3.2.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4d781cb460a48d035bebfab28d311591af3d1a7df31a0ca50f75023b748a8c2f"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "013138df11416f9e31e75faf90ccd955447ec5c1"
+"time_identifier" = "2026-11-26T13:03:59Z"
+"storage_size" = 913447
+"network_size" = 146688
+"depends" = ["libstdcxx"]

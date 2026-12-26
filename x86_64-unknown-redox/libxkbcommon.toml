@@ -1,0 +1,11 @@
+"name" = "libxkbcommon"
+"version" = "1.7.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "cd9f1e7c24f961fefe165ccf79fba5695bc6e83371dfdf23026ab2eac2334cf0"
+"source_identifier" = "5001ca0b8562feeef2010bf16c05657e3875fda3ed5fdedbf48b9135e5cdfcbc"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "908a14675a61e81153c5d7b2fa12b7067c134b1e3b336876066ac85e99357f10"
+"time_identifier" = "2026-12-21T15:21:54Z"
+"storage_size" = 922670
+"network_size" = 260679
+"depends" = ["xkeyboard-config", "libxcb", "libxml2"]

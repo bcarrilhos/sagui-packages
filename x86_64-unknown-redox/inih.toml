@@ -1,0 +1,10 @@
+"name" = "inih"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "5a1f460e8d4744de82b18144accd19618ca6fcdedf576be08ed014b9af3a3db3"
+"source_identifier" = "26254ee9de7681f8825433415443e7116ff24b98"
+"commit_identifier" = "445c556af6407027d69ce7e0dec9f44d858b7c9a"
+"time_identifier" = "2026-10-10T05:00:49Z"
+"storage_size" = 60440
+"network_size" = 23487
+"depends" = []

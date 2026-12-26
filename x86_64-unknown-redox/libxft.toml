@@ -1,0 +1,11 @@
+"name" = "libxft"
+"version" = "2.3.9"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f1f4504bab59534b3fc2b4aa0606b6029a28b7632c39f4cd38ef43a0c4f38431"
+"source_identifier" = "db5b642f7d5f1184d0975db36ae9f9fbd0a0c538a2288930fc034376374e83dc"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 191022
+"network_size" = 82461
+"depends" = ["fontconfig", "freetype2", "libx11", "libxrender"]

@@ -1,0 +1,10 @@
+"name" = "libsodium"
+"version" = "1.0.16"
+"target" = "x86_64-unknown-redox"
+"blake3" = "d54b6205b9ca6d7e8f7a446d2420a333434f3455d7c9e68a7774016f0efc4c85"
+"source_identifier" = "2482633f872c173f9a42e6badb44c3efb042e783e664fdf8b1046babfa2405e7"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 531195
+"network_size" = 193974
+"depends" = []

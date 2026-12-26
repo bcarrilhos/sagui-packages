@@ -1,0 +1,10 @@
+"name" = "jq"
+"version" = "1.8.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "28110f568fa870c6a7c58c8963840524953ee006d28af2982d2556e58acb075f"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 2688055
+"network_size" = 689299
+"depends" = []

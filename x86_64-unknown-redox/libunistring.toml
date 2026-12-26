@@ -1,0 +1,10 @@
+"name" = "libunistring"
+"version" = "1.5"
+"target" = "x86_64-unknown-redox"
+"blake3" = "8362a6c278019a280ff69aa8ba0cb129521aa2d80668f6cb52a27489f877d5d2"
+"source_identifier" = "d9fba159d09f38da7a2e07f63fd3ee5fd517e8d33c10a84d00cb126fbb77f7df"
+"commit_identifier" = "466c22acbe17bf95f42900d73d2ecb64c5a88fb8"
+"time_identifier" = "2026-11-27T07:31:14Z"
+"storage_size" = 3426139
+"network_size" = 729003
+"depends" = []

@@ -1,0 +1,11 @@
+"name" = "libass"
+"version" = "0.17.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "e558beda154ede161d44581172e4a04527dcb6a5743f63e297a9ef09e5fa885c"
+"source_identifier" = "bfbcc2a97193eb5c2a6c54d07c508d42ff62387a8a9d8b3959d15b6115bca8b6"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 272117
+"network_size" = 110076
+"depends" = ["fontconfig", "freetype2", "fribidi", "harfbuzz", "libiconv"]

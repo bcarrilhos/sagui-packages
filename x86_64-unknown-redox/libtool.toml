@@ -1,0 +1,11 @@
+"name" = "libtool"
+"version" = "2.6.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "9ae808a4effac667d0b49be5ccf75a20abe235786db1c6d6c7a8492a3c3ed8e4"
+"source_identifier" = "0d046e6c2b7ad8253b7420db02f616de004f7eb8ea16446840e070fba9904a65"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "3f42ebdc31a84fe27908d38511cc46f39a61df93fd805552cf05cfbd0fb83b3c"
+"time_identifier" = "2026-12-21T09:51:35Z"
+"storage_size" = 2744248
+"network_size" = 634450
+"depends" = []

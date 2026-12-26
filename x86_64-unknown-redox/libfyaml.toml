@@ -1,0 +1,10 @@
+"name" = "libfyaml"
+"version" = "0.9.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "91a41a149bec6270c244edee5c902b637d51ad33e478a307aafc189c639862d0"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "445c556af6407027d69ce7e0dec9f44d858b7c9a"
+"time_identifier" = "2026-10-10T05:00:49Z"
+"storage_size" = 1420340
+"network_size" = 433016
+"depends" = []

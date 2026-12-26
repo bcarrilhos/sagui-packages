@@ -1,0 +1,10 @@
+"name" = "libsndfile"
+"version" = "1.2.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "824210b17a9874f3d41bb83f7c351d51044190efb63c195407c3783fbf05a05b"
+"source_identifier" = "7ec1be7cc47fdffc38cf0cbf02857e6a34a13df22d19f541f04215929e1d7684"
+"commit_identifier" = "332fb5e78561e6805ddd87bc8758093f02f564ba"
+"time_identifier" = "2026-10-13T05:00:31Z"
+"storage_size" = 1119332
+"network_size" = 318617
+"depends" = []

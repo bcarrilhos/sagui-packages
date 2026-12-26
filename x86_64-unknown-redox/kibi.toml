@@ -1,0 +1,10 @@
+"name" = "kibi"
+"version" = "0.3.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "e2ee0232cbb0ac4da4ea666d2916e8eee654c295b62e9ea3edbff37356704b28"
+"source_identifier" = "805819d57228cf4f2b64a7313f6d473348a4a844"
+"commit_identifier" = "284f2691855f085608b57b7c6ba4ac87ec5adbb1"
+"time_identifier" = "2026-11-09T07:53:17Z"
+"storage_size" = 273874
+"network_size" = 135877
+"depends" = []

@@ -1,0 +1,11 @@
+"name" = "libedit"
+"version" = "3.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "917fc0553dbbf62b2b7cb4964578ee844588ebd63ec43d7a3bcbe6f3a0deea02"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "be6fbc2e7b56243bd0b61d477023fd49d61d3e2b0ac06143260617bbf04dbae5"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 346934
+"network_size" = 121373
+"depends" = ["terminfo"]

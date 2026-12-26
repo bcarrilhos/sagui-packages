@@ -1,0 +1,11 @@
+"name" = "libatomic"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "b17ecd6f703332ee14ebc99a71515d64f234e604ef13d62d1936d133b9f98318"
+"source_identifier" = "f7a389f59c648bdfff59729fa8128c02f73d1d25"
+"commit_identifier" = "3c9b9cd92e35d5f8ff71b3ae5ab0c4b97cd6687b"
+"patch_identifier" = "5e2d7284a7ae4b7233c965d1909ef575114c8305d113e0cefb29126ee940f77b"
+"time_identifier" = "2026-12-25T04:51:09Z"
+"storage_size" = 32696
+"network_size" = 9051
+"depends" = []

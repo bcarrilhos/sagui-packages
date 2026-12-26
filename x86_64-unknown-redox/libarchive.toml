@@ -1,0 +1,11 @@
+"name" = "libarchive"
+"version" = "3.8.7"
+"target" = "x86_64-unknown-redox"
+"blake3" = "eef5b672d6fc3a90bf6332a5d3dd7af266d074b92d021d610ec0809a9941682c"
+"source_identifier" = "6b7f744132368a53ecf98a4586af09c255f81cebf37687edd857528a1bfd3bd3"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "9bc5dcd31135e977ef2a04ff1db0780e578532c41d7a4bbe63d48b2b53378a68"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 1608399
+"network_size" = 582388
+"depends" = ["bzip2", "openssl3", "xz", "zlib", "zstd"]

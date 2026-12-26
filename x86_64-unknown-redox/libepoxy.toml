@@ -1,0 +1,11 @@
+"name" = "libepoxy"
+"version" = "1.5"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6e039372d5520287fcd0d54cbd209515100999f268301ff9e43fe91b3bc3af85"
+"source_identifier" = "0ccee9635115fe417cfc4bc33ffd160bf1e2852bd6c03816b4af771d59462f53"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "41ada01c580be00ec3fddd82dbcb8b7d226e25dd5245b1349413a9bd13aa4aaf"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 3388970
+"network_size" = 379088
+"depends" = []

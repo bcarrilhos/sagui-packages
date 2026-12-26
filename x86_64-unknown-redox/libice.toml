@@ -1,0 +1,10 @@
+"name" = "libice"
+"version" = "1.1.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "a86702beb787e3356418b1c0e0f2e8bc0ebca4ca48c04388704e2326b0b1a181"
+"source_identifier" = "3d1d41041e0a58799a5e9965fd258a4f6875143102644fbbc71061eb4c652577"
+"commit_identifier" = "e2bf6961ec313764ef7a624e272d72d2158aa5ae"
+"time_identifier" = "2026-09-24T04:59:14Z"
+"storage_size" = 378822
+"network_size" = 88868
+"depends" = []

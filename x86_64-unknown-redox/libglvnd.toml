@@ -1,0 +1,10 @@
+"name" = "libglvnd"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "03cb902efaca137eaae697f1e0017fdfc3e3c35de2b9bb8a75953c555d3437eb"
+"source_identifier" = "606f6627cf481ee6dcb32387edc010c502cdf38b"
+"commit_identifier" = "4bcf49aa834fc18cf268d0eedf666d9d8a0a27c2"
+"time_identifier" = "2026-09-14T05:02:55Z"
+"storage_size" = 3902824
+"network_size" = 494706
+"depends" = []

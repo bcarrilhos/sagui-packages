@@ -1,0 +1,11 @@
+"name" = "libjxl"
+"version" = "0.13.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "9ac6f6674a9bfc96680695104dddcdcd70ceaba95169ef5a0a16720b34290007"
+"source_identifier" = "5a7da83447212fe4900fc29ce97430b881caa67e"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "fe247512b83d66707544c0f13146b574ce524c51ef032baaff6c9b4404d69c71"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 7672854
+"network_size" = 2166038
+"depends" = ["libbrotli", "libgif", "libhwy", "libimath", "libjpeg", "libpng", "openexr", "zlib"]

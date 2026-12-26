@@ -1,0 +1,10 @@
+"name" = "groff"
+"version" = "1.24.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "b05e240f508fe5854211316a6ecf017adde6a5cba01c68b38410c53b3029a56a"
+"source_identifier" = "dc2d3e0a91807ebb3a723d9ee01a45b1b40da10abff7127651861f54a0978466"
+"commit_identifier" = "86b5c00bb00e8ddef694e272091e47705a66dd02"
+"time_identifier" = "2026-09-10T19:07:16Z"
+"storage_size" = 28503729
+"network_size" = 5756222
+"depends" = []

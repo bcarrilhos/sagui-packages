@@ -1,0 +1,10 @@
+"name" = "libfdk-aac"
+"version" = "2.0.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "bf7d8851d3f92615609a4004bbfd43bd6c8dd5e310d7d52008d6cc4f895e196e"
+"source_identifier" = "716f4394641d53f0d79c9ddac3fa93b03a49f278"
+"commit_identifier" = "9fe0bdbbb0c287f6fca4abb4787f27f352479136"
+"time_identifier" = "2026-10-04T05:00:04Z"
+"storage_size" = 1735911
+"network_size" = 745752
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "liblcms"
+"version" = "2.15"
+"target" = "x86_64-unknown-redox"
+"blake3" = "10b2f0b2d1dbd646a0d1395259f88764a69aeeb5b0607ff0b0e627c6c8219b92"
+"source_identifier" = "baebf40aac99bfd6cad1238d4488b409bd29b4cd361d456db131d878b1532ff2"
+"commit_identifier" = "10f6f79fe1eaf5dcbeb93c30731403cb51c002eb"
+"time_identifier" = "2026-11-29T04:58:40Z"
+"storage_size" = 824271
+"network_size" = 267279
+"depends" = ["libtiff"]

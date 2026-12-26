@@ -1,0 +1,11 @@
+"name" = "libhyphen"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "06256b6292519c6d5c57d4581356ccf426186a2b3b9b23d77bed7804818b91b1"
+"source_identifier" = "fe407bbb325b27ebad75a198ca7c74c84388b582"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-23T05:12:16Z"
+"storage_size" = 153634
+"network_size" = 58864
+"depends" = []

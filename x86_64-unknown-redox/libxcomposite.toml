@@ -1,0 +1,11 @@
+"name" = "libxcomposite"
+"version" = "0.4.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f4096863097e86be8ce540a429842c8da0063362bf26e96172280dbf4a4d24cf"
+"source_identifier" = "7e02026864066869aefc1d688415b1e8c6ab0b639556f93b6f5e86063aa1bbac"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 31583
+"network_size" = 13618
+"depends" = ["libx11"]

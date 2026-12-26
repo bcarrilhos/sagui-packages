@@ -1,0 +1,10 @@
+"name" = "libgmp"
+"version" = "6.3.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "56c05cfb310ea71bc59b6b2a56a97235d92c7b7b5c6a3f80d9c1e9f93d5f102c"
+"source_identifier" = "fffe4996713928ae19331c8ef39129e46d3bf5b7182820656fd4639435cd83a4"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-21T05:04:34Z"
+"storage_size" = 1462783
+"network_size" = 351512
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "libhwy"
+"version" = "1.4.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1edf7ae7a2df3eaceb479175dff7737a5d4749b812ec3663a3974fef60c2cbdc"
+"source_identifier" = "2607d3b5b0113992fe84d3848859eae13b3b52c1"
+"commit_identifier" = "f71658dfca2b978bee55a4c19d95ab926a948c21"
+"time_identifier" = "2026-11-17T05:04:24Z"
+"storage_size" = 11377507
+"network_size" = 1481863
+"depends" = []

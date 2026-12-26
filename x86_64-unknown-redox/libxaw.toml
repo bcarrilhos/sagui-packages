@@ -1,0 +1,11 @@
+"name" = "libxaw"
+"version" = "1.0.16"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1c972ee15bb70c970e394dc271721ec5bcfe1061be54647fba5d8f1bb44a3bb7"
+"source_identifier" = "f2a3b4955508dc7a576ad473119562b724f7936d312c85c79cb32f614c60f0c5"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 1886023
+"network_size" = 604328
+"depends" = ["libx11", "libxext", "libxmu", "libxpm", "libxt"]

@@ -1,0 +1,10 @@
+"name" = "libgcrypt"
+"version" = "1.11.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "7ba5d507e2582745148d108a28b1022c06cdd12dd5152c8a43f43416268e74ae"
+"source_identifier" = "68844e12b92960d66c4ce85a4c3db1df8377b232980f1218b4c5d904e9c02511"
+"commit_identifier" = "a309abb16b5a8751ab0882448aa2d5ab1664c485"
+"time_identifier" = "2026-07-14T08:31:04Z"
+"storage_size" = 2272414
+"network_size" = 673488
+"depends" = ["libgpg-error"]

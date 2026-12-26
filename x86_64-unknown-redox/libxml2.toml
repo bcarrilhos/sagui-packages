@@ -1,0 +1,10 @@
+"name" = "libxml2"
+"version" = "2.15"
+"target" = "x86_64-unknown-redox"
+"blake3" = "41b5a5c5d9b4199fb325d791e1e9d98a47891eb82f4e3317b8f842798e3685a6"
+"source_identifier" = "0b44dd0e712ddba5840818036691fdff07e5cc0465995ecfba19551355f3ff4c"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 2049587
+"network_size" = 681858
+"depends" = []

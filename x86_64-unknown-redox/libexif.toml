@@ -1,0 +1,10 @@
+"name" = "libexif"
+"version" = "0.6.26"
+"target" = "x86_64-unknown-redox"
+"blake3" = "d00c4b6f17f85b271dc6584dbe113f779c7e3a5d40167a0ea4dcfc59a9530bc3"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "a309abb16b5a8751ab0882448aa2d5ab1664c485"
+"time_identifier" = "2026-07-14T08:31:04Z"
+"storage_size" = 589989
+"network_size" = 143897
+"depends" = []

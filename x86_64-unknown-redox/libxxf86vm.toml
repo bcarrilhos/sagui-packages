@@ -1,0 +1,11 @@
+"name" = "libxxf86vm"
+"version" = "1.1.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "e21d3a021a807c80ce6dc54cf7dca4306b236837306b636bb3ce611ac5bfbdf5"
+"source_identifier" = "cd99c05a03e81f8579a56272debd554b2a44c2ac8211f0170a39be86e03221bb"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 50397
+"network_size" = 20806
+"depends" = ["libx11", "libxext"]

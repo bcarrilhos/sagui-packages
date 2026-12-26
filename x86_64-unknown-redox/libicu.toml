@@ -1,0 +1,10 @@
+"name" = "libicu"
+"version" = "78.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "77c3ad171d218f2b4d18ac4baa2b642f0e58f13f37c6b528ad8a1afc9b2930ff"
+"source_identifier" = "5657d84c78549f198f1335ec9d2f1de2b0ac2771fe081cbf00016370872c13f3"
+"commit_identifier" = "9081612cab3f4ced2dc736535e7857b64b955741"
+"time_identifier" = "2026-11-16T05:04:24Z"
+"storage_size" = 46770543
+"network_size" = 11579155
+"depends" = []

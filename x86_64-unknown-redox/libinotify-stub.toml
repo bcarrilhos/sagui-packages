@@ -1,0 +1,10 @@
+"name" = "libinotify-stub"
+"version" = "0.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "373e6365d4e5824631faa04afe80320b58361b8c27ab1f299562638f763f9dac"
+"source_identifier" = "f76d204b0453e56688a4d8609d0b5680163eb9d2984cbd9e897f514becaf8e31"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 11376
+"network_size" = 4781
+"depends" = []

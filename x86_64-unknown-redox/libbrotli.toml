@@ -1,0 +1,10 @@
+"name" = "libbrotli"
+"version" = "1.2.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "08fe4babc7c461adb01f771b22c4abcb713fa8c5c7f329fab898db7da3334491"
+"source_identifier" = "db24a98aed38a16de78cc05ca15cdd8dc2a0d92d"
+"commit_identifier" = "2544cad8798b185af10e6aff0d01ca5630db1530"
+"time_identifier" = "2026-11-07T05:43:14Z"
+"storage_size" = 1069873
+"network_size" = 367137
+"depends" = []

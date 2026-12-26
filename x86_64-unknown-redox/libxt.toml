@@ -1,0 +1,11 @@
+"name" = "libxt"
+"version" = "1.3.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "38cd77342903e28edcdc7aa90be697859a43556bc13bfaf20feff029e7cec1ab"
+"source_identifier" = "fbf21683ce3e6d104529289254977bb08b355ecf7a36c763e8369acf85f15f24"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 2459204
+"network_size" = 708458
+"depends" = ["libice", "libsm", "libx11"]

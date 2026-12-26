@@ -1,0 +1,10 @@
+"name" = "libuuid"
+"version" = "1.0.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "afc544fe85c966fbc82206373b4855649d6d01002a7a0b80d326d985bb740f3c"
+"source_identifier" = "ac6582304401d2be6e5db4570c0d9d6d1500f12c918591a05066679bb2e41e55"
+"commit_identifier" = "c2c4f032b0fcc0715c91201e9bc175a3485004b0"
+"time_identifier" = "2026-09-10T09:03:54Z"
+"storage_size" = 19060
+"network_size" = 8186
+"depends" = []

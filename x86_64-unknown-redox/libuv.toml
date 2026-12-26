@@ -1,0 +1,11 @@
+"name" = "libuv"
+"version" = "1.53.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6bf1390b4f785355d2d35c9c6edf73d768da2e48886239b21131ae1608480f98"
+"source_identifier" = "02c3f1795bad2112b272e22f28d7c963007afdcd41f9f573ef102519f622bb91"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"patch_identifier" = "0ba7dd67c5da0f7be67ff53a9c1fe8ff169174ab23bc7f89aafdbc59691bd6a1"
+"time_identifier" = "2026-12-23T10:10:23Z"
+"storage_size" = 744975
+"network_size" = 196517
+"depends" = []

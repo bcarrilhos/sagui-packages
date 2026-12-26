@@ -1,0 +1,10 @@
+"name" = "libpthread-stubs"
+"version" = "0.5"
+"target" = "x86_64-unknown-redox"
+"blake3" = "236a8cfd67d12c1266af8128ffccd24bc6bc1062bc90714280c35bc178c5121a"
+"source_identifier" = "e282d49eda2bbbc76345e68a9413a132b734033562d9ef56c4140912fa906a12"
+"commit_identifier" = "009833b56eeb6eb1928e8ea783ea717ffced5d2d"
+"time_identifier" = "2026-09-26T05:02:42Z"
+"storage_size" = 622
+"network_size" = 605
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "libwoff2"
+"version" = "1.0.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "de5fe47e87267677d9619ae9f4e32972bae3eee08eca3d903053450b7f5a4b1d"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "013138df11416f9e31e75faf90ccd955447ec5c1"
+"time_identifier" = "2026-11-26T13:03:59Z"
+"storage_size" = 143458
+"network_size" = 58731
+"depends" = ["libbrotli", "libstdcxx"]

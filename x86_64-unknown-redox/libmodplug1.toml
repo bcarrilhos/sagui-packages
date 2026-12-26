@@ -1,0 +1,11 @@
+"name" = "libmodplug1"
+"version" = "0.8.9"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6a48711e86fd08fac68a1f74e6620b211adf25012d085e8f651ac2f0af74a614"
+"source_identifier" = "01d71f7fe4e1abeb848db02b74c70ab2fd51e824f5ea7e9e18631571a76c3592"
+"commit_identifier" = "151d2ea630d4754d632eb8557a246dd90453b6de"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-20T04:59:36Z"
+"storage_size" = 585241
+"network_size" = 156871
+"depends" = []

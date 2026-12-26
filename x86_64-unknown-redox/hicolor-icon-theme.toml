@@ -1,0 +1,10 @@
+"name" = "hicolor-icon-theme"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "5b9a27bd50829f2c59d049f270d7228250919a8ca1cc3af219be5d0248dc6455"
+"source_identifier" = "08d2acf17aefdb1b3760102ff5df8b95c1ef8884"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 56379
+"network_size" = 5175
+"depends" = []

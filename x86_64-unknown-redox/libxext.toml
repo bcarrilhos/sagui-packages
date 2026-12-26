@@ -1,0 +1,11 @@
+"name" = "libxext"
+"version" = "1.3.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "c1d46b15e63b91ce58bffd90879892165c35afa459d8b6928c7961015c1bab93"
+"source_identifier" = "4c24887ba3913728f3c0be945006f6babbc2c44c8118d4b1ca5366294e3f4406"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 392320
+"network_size" = 146028
+"depends" = ["libx11"]

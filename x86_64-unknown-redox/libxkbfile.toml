@@ -1,0 +1,11 @@
+"name" = "libxkbfile"
+"version" = "1.1.3"
+"target" = "x86_64-unknown-redox"
+"blake3" = "7f0e087952ce9f60d95e778b3cc904f1dc6964547693aae5859091eae2ddff55"
+"source_identifier" = "9566ee417df1127f21dd0e1fbcfcc14dacb366c07a1ec2de51f89af12535c06d"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 203544
+"network_size" = 79397
+"depends" = ["libx11"]

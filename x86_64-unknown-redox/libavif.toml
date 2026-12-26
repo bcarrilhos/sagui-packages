@@ -1,0 +1,10 @@
+"name" = "libavif"
+"version" = "1.4.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "2287e3e726b553b9120ef878e0270b259f0890392fbd3ae74fc2efc5b94b3956"
+"source_identifier" = "d145e1a32af2915779b27e3b0521b6db08dd6bb8"
+"commit_identifier" = "be3657b38b7a6b0115af405e5229d6ad55c49269"
+"time_identifier" = "2026-12-07T05:00:31Z"
+"storage_size" = 376127
+"network_size" = 140530
+"depends" = ["libyuf"]

@@ -1,0 +1,11 @@
+"name" = "libpng"
+"version" = "1.6.59"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f9c1d8b027707be76095053189c6af18d1e8b7b8f70aaad9f85203e7bf54d4de"
+"source_identifier" = "fad2f5d8c890ce80a332ea651d4bfbdc32500c05f0c348158e70652f2b3d1af3"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "30086e1229d424d57c807691ac16ee8f966dfd48daa60683cba661a8b5bd4336"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 990399
+"network_size" = 264631
+"depends" = ["zlib"]

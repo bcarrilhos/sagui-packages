@@ -1,0 +1,10 @@
+"name" = "liburcu"
+"version" = "0.14.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4ebad2a14fd1c696cd19f4dc02c37285899b458916ce47961c0892bc7889ba1b"
+"source_identifier" = "no_tar_blake3_hash_info"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 1012765
+"network_size" = 352953
+"depends" = []

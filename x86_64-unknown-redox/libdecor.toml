@@ -1,0 +1,11 @@
+"name" = "libdecor"
+"version" = "0.2.5"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6d0da2d5eb14a2d8fe9135707cbc72eb69990ef64426e432a3e1d32b08d6dd02"
+"source_identifier" = "83c2f4cf6b6abf654499ba6cb138eb1c044229f90b6b96207776d18de2031654"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "6b6b06f1d1f04bd7afa079642f0282a16f71f6db3df9547f284e0880c11606f3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 196873
+"network_size" = 58149
+"depends" = ["cairo", "glib", "gtk3", "libwayland", "pango"]

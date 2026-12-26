@@ -1,0 +1,10 @@
+"name" = "libopus"
+"version" = "1.6.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1990b645295fa3e7f1fc9f879d632e430cd064ec3e8ad2837e0f97be2355afb3"
+"source_identifier" = "874bd7d28e24f10d88105c7d846a2e5bf085284af91a0ee36b05674a8f78e759"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 2294575
+"network_size" = 592869
+"depends" = []

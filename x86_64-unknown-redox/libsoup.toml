@@ -1,0 +1,10 @@
+"name" = "libsoup"
+"version" = "3.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "12b975571efc0f428917b90da1789edbcd9a174b99d774f5d26236801c86080a"
+"source_identifier" = "9e5214dfb310ac1bbf8ceb85724f2c79a1d5c94382f306080a6cdea47230e960"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 1230241
+"network_size" = 412439
+"depends" = ["gettext", "glib", "libpsl", "nghttp2", "sqlite3", "zlib"]

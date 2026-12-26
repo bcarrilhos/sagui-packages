@@ -1,0 +1,10 @@
+"name" = "libsm"
+"version" = "1.2.6"
+"target" = "x86_64-unknown-redox"
+"blake3" = "2c582f3b66b59d5692cf629ddb68a73315db88cc54b84de75dd23a8f9c993212"
+"source_identifier" = "fccedc1f9781bab20b0084557464099a7b793cd704d4bb702f200def4c96dcd8"
+"commit_identifier" = "e2bf6961ec313764ef7a624e272d72d2158aa5ae"
+"time_identifier" = "2026-09-24T04:59:14Z"
+"storage_size" = 268551
+"network_size" = 52807
+"depends" = ["libice"]
