@@ -1,0 +1,10 @@
+"name" = "vulkan-headers"
+"version" = "1.4.363"
+"target" = "x86_64-unknown-redox"
+"blake3" = "363a8446f24b4792d1be7aa8ec020b42420543f3c2e9178d112b9131e26f488b"
+"source_identifier" = "6802bb4733b63ed5efd3adb308a6c885ef180ea1"
+"commit_identifier" = "e9f9b7c35861667fb13cf1d9554d34ca619dc6cf"
+"time_identifier" = "2026-12-08T05:05:59Z"
+"storage_size" = 42412664
+"network_size" = 2267387
+"depends" = []

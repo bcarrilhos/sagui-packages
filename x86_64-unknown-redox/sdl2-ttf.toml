@@ -1,0 +1,10 @@
+"name" = "sdl2-ttf"
+"version" = "2.24.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "785598f77a5e83d0dece7903624857483d1836fbf001319a65474306e2159d5e"
+"source_identifier" = "5832e4e0312e145b4648127ee58558885c4aee0d6f91e020538d0f7b53eb939e"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 198949
+"network_size" = 54217
+"depends" = ["freetype2", "sdl2"]

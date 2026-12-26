@@ -1,0 +1,10 @@
+"name" = "xz"
+"version" = "5.2.13"
+"target" = "x86_64-unknown-redox"
+"blake3" = "adbae511a851754cd4f4cf25cc2549f74f9e133db6a6d1de9560e3351edc5274"
+"source_identifier" = "edc6350542e8cb7188a878135e5b9bd592d687e5b47451ca1c89d51cc4bc6b53"
+"commit_identifier" = "1f33c62b8612b62366f21b954b1eacca18ba98dc"
+"time_identifier" = "2026-11-15T04:59:59Z"
+"storage_size" = 567736
+"network_size" = 218295
+"depends" = []

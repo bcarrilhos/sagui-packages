@@ -1,0 +1,10 @@
+"name" = "x11proto"
+"version" = "2024.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "fda854bb6e3a931fc9cef438035e0ee39b844f0d2c3d6a446debd6555b287819"
+"source_identifier" = "fad667bb04e16dca5e816969f2641bb075929cd73564114cc1aabd87d1975dd3"
+"commit_identifier" = "009833b56eeb6eb1928e8ea783ea717ffced5d2d"
+"time_identifier" = "2026-09-26T05:02:42Z"
+"storage_size" = 1525621
+"network_size" = 407218
+"depends" = []

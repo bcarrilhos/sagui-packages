@@ -1,0 +1,10 @@
+"name" = "sdl1"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4c4ac681b13f8eb3799c02baf34b712d82d75fd199299349e5e18314d3863db4"
+"source_identifier" = "90bf2be2a252de61db171c7e1399f772fde01f3f"
+"commit_identifier" = "f71658dfca2b978bee55a4c19d95ab926a948c21"
+"time_identifier" = "2026-11-17T05:04:24Z"
+"storage_size" = 1069596
+"network_size" = 367625
+"depends" = []

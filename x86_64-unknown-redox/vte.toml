@@ -1,0 +1,11 @@
+"name" = "vte"
+"version" = "0.82"
+"target" = "x86_64-unknown-redox"
+"blake3" = "468dbb17f202750a313148c0b2ce07cad1bcfd94563a502485aa9a12faac1328"
+"source_identifier" = "2d16b6808c0eaa801d59ccabcae13e76ccd6229869dad1efe0524a4c83b53a87"
+"commit_identifier" = "3c9b9cd92e35d5f8ff71b3ae5ab0c4b97cd6687b"
+"patch_identifier" = "7b4959224ff7ca1e749a3df2bc5b7628191a0bb8286b5ea6facc81f1a5316cbd"
+"time_identifier" = "2026-12-25T04:51:09Z"
+"storage_size" = 1915719
+"network_size" = 668398
+"depends" = ["atk", "cairo", "fribidi", "gdk-pixbuf", "gettext", "glib", "gnutls3", "gtk3", "libicu", "lz4", "pango", "pcre2", "simdutf"]

@@ -1,0 +1,10 @@
+"name" = "shellharden"
+"version" = "4.3.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "2364d5ab95a8e62822eef16586965682030ebd45f200be089cf93124e2e445a0"
+"source_identifier" = "bd24c99d5d1e76452b6d0749404837c1c95d923c"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 191060
+"network_size" = 75384
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "ttf-hack"
+"version" = "3.003"
+"target" = "x86_64-unknown-redox"
+"blake3" = "dd465102757b70c52c638105d2691733ca5215343f55e2e9c168f111c4527b09"
+"source_identifier" = "acd40f61f6f512b0808d4bf530ab4aeb5a8ec3aa1f65bf5a1d08964d1bc3d044"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 1266848
+"network_size" = 509049
+"depends" = []

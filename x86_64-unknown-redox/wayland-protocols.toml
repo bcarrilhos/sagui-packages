@@ -1,0 +1,10 @@
+"name" = "wayland-protocols"
+"version" = "1.50"
+"target" = "x86_64-unknown-redox"
+"blake3" = "dd1f8ea1d294ebe5bfb7b9acd4e3e92175dee4a0666c9618b61252584513b975"
+"source_identifier" = "9f6e05db70240bd54c7233e897c48d45ef1d8b4cd3aba227da2303fbd831841e"
+"commit_identifier" = "151d2ea630d4754d632eb8557a246dd90453b6de"
+"time_identifier" = "2026-12-20T04:59:36Z"
+"storage_size" = 902366
+"network_size" = 252073
+"depends" = []

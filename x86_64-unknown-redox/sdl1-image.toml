@@ -1,0 +1,11 @@
+"name" = "sdl1-image"
+"version" = "1.2.12"
+"target" = "x86_64-unknown-redox"
+"blake3" = "cf9a1e77a5f2fba95c5b0934db44bc1b78047dd2b052cdb47a13206a003d1152"
+"source_identifier" = "731a6f8cad9fff22c82394bd1c0c34ce4aa60fa8923f3755a3e3239f1e269389"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "c5e87f731c5f8d464606b38447a4ba17c02e35d8ea9f17c7d67df340c5845e29"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 91774
+"network_size" = 26923
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "tcl"
+"version" = "8.6.13"
+"target" = "x86_64-unknown-redox"
+"blake3" = "8da0005a2d71ccb8d6d097b3c4d0b4f451b4093a34120c2ffde4b791a8de0ec0"
+"source_identifier" = "a44611c5d38d7dbc1e6ce49d6a78ae7d43817b861412b54b30357bc431510978"
+"commit_identifier" = "3908bb6de5e0df85b748189f3b43cb75f72cb9d9"
+"time_identifier" = "2026-07-12T03:45:28Z"
+"storage_size" = 25623769
+"network_size" = 8126483
+"depends" = []

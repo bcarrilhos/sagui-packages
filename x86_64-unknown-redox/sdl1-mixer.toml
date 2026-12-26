@@ -1,0 +1,10 @@
+"name" = "sdl1-mixer"
+"version" = "1.2.12"
+"target" = "x86_64-unknown-redox"
+"blake3" = "94acfaff59a5ec030fd2e617f9f3f58d01df5872cf937983ef8928e02b66e75b"
+"source_identifier" = "ef23bab2d42250dfdc51ce6939ee7b393973ff11a0dd3481f32180b489d2661c"
+"commit_identifier" = "be3657b38b7a6b0115af405e5229d6ad55c49269"
+"time_identifier" = "2026-12-07T05:00:31Z"
+"storage_size" = 293372
+"network_size" = 72767
+"depends" = []

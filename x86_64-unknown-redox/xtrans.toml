@@ -1,0 +1,10 @@
+"name" = "xtrans"
+"version" = "1.6.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "0e48b1f702bdcf6cc5b95c47ae86ee4e2ab53b0e98759e3ad8e91c45561e10b1"
+"source_identifier" = "18e5a2478425ec43370d7719bc4ee4f25d01ad7f580fcc3b5d91effa267cbaaa"
+"commit_identifier" = "c2c4f032b0fcc0715c91201e9bc175a3485004b0"
+"time_identifier" = "2026-09-10T09:03:54Z"
+"storage_size" = 218519
+"network_size" = 56060
+"depends" = []

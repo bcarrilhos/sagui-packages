@@ -1,0 +1,10 @@
+"name" = "zenity"
+"version" = "3.44"
+"target" = "x86_64-unknown-redox"
+"blake3" = "a0031f15c20b10c84673c88b244cea332590e8da242867785ab2975dd79a7965"
+"source_identifier" = "de4c662bd33107e9247c23d248e4b1b51a68994b01ecefda77422e1007b11c1e"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 11172947
+"network_size" = 3841510
+"depends" = ["gdk-pixbuf", "gettext", "glib", "gtk3", "libx11", "pango"]

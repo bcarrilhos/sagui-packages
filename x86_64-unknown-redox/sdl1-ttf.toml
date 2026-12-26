@@ -1,0 +1,11 @@
+"name" = "sdl1-ttf"
+"version" = "2.0.11"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1083e5f332d640ec4d2a423fe790e174275250eceecb768c5e20db3fd75ebf0e"
+"source_identifier" = "a684e57553e43b55ab28b064d1d5d44b8749299f259da31a62d671fc1d5505ee"
+"commit_identifier" = "109d045aaf12d7e9b49d47fc715262e6f23639e1"
+"patch_identifier" = "5f9f407b493573de75b018a21946503d95591915729a145bda1f4f96c1f66d08"
+"time_identifier" = "2026-12-20T16:54:33Z"
+"storage_size" = 43543
+"network_size" = 12359
+"depends" = []

@@ -1,0 +1,10 @@
+"name" = "wget"
+"version" = "1.21.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "2a1bcf5286534cf4feed09e1fd9bcf8497621ef22b457227f5c274705327e73b"
+"source_identifier" = "1c3c31259d23ed3890535fd3b8713082c74e41d459c8f290c1650ab1afab8f35"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 965323
+"network_size" = 343244
+"depends" = ["openssl3", "zlib"]

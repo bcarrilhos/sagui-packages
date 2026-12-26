@@ -1,0 +1,10 @@
+"name" = "sqlite3"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "8501f66a77546cdc221c5425002defeecba88e60e6bfa280898f7aa205ead433"
+"source_identifier" = "96e071dc4f964311882334e927f017d8383915b1b140adcf308957dff213aa8c"
+"commit_identifier" = "ebb762fc15b16f8a7f87acaf51a22b3355ba3c93"
+"time_identifier" = "2026-09-13T04:59:26Z"
+"storage_size" = 3123052
+"network_size" = 1219841
+"depends" = []

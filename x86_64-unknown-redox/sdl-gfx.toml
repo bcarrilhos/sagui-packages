@@ -1,0 +1,10 @@
+"name" = "sdl-gfx"
+"version" = "2.0.27"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1b1277409d04d0ae4cfb5db4ee4d982c0a8aae5d3f1c2dd2f4adaed4d4471137"
+"source_identifier" = "6fe0ff88b5084d56e2c9259e50ef2eab14db4c8bc2fa7a4719a3adb4178e266f"
+"commit_identifier" = "e9f9b7c35861667fb13cf1d9554d34ca619dc6cf"
+"time_identifier" = "2026-12-09T05:03:47Z"
+"storage_size" = 196461
+"network_size" = 57782
+"depends" = ["liborbital", "sdl1"]

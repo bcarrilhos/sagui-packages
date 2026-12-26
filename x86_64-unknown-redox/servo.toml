@@ -1,0 +1,10 @@
+"name" = "servo"
+"version" = "0.7.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "fe573c41229394b9a65a53e4de00a8d400501a268629f2c357d249656c24cbe4"
+"source_identifier" = "c5aff46ed8b62a00c5522472544a1c23e19a710e"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 190120887
+"network_size" = 41329253
+"depends" = ["mesa", "fontconfig", "freetype2", "zlib"]

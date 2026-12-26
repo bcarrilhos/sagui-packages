@@ -1,0 +1,10 @@
+"name" = "termcap"
+"version" = "1.3.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "d40c28ce59b76cd4e2c5fe71fb29b21374dd14f8072b39186bc91c026586a5b0"
+"source_identifier" = "57c095e0bb6e60e7b4a0597f51f7ac15b501ca0f95d37424d8d13978d28b8da3"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 1564133
+"network_size" = 247384
+"depends" = []

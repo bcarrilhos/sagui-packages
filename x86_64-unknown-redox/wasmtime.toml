@@ -1,0 +1,10 @@
+"name" = "wasmtime"
+"version" = "51.0.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "59c03757502a8f072902c256bfb22ba53451e23fce202dbe6da38e763bce40a0"
+"source_identifier" = "7c785f924436489e08199c1ed07ae13a1daafd00"
+"commit_identifier" = "df6e4d9ce9758e2a676d14a244e3baca37e0a050"
+"time_identifier" = "2026-12-23T05:12:16Z"
+"storage_size" = 70102700
+"network_size" = 12320482
+"depends" = []

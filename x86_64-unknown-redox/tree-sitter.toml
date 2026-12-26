@@ -1,0 +1,10 @@
+"name" = "tree-sitter"
+"version" = "0.26.9"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4915adc753a592bbd115d371340d8b9fdf8514cb4fd8a89b41560673b043a687"
+"source_identifier" = "3eb1abb42f4ae9d1ca30d978f5bda9cdb7e28dacdef131742b2274af996c4dee"
+"commit_identifier" = "c2c4f032b0fcc0715c91201e9bc175a3485004b0"
+"time_identifier" = "2026-09-10T09:03:54Z"
+"storage_size" = 8367786
+"network_size" = 2338970
+"depends" = []

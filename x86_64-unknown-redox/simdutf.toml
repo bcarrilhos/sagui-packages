@@ -1,0 +1,10 @@
+"name" = "simdutf"
+"version" = "9.6.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f93f9c1bbdd71ea76c32d450369862bae58a96a7e241e30c19c76089ce1b6431"
+"source_identifier" = "63c6779587cefaf043442fb248c594b71557336c"
+"commit_identifier" = "3c9b9cd92e35d5f8ff71b3ae5ab0c4b97cd6687b"
+"time_identifier" = "2026-12-25T04:51:09Z"
+"storage_size" = 2653048
+"network_size" = 571888
+"depends" = []

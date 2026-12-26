@@ -1,0 +1,10 @@
+"name" = "sdl2-mixer"
+"version" = "2.8.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "e9b6eb263b457c6518077828fce61a884e4f7bbb00b83fafd51ab0b339b3d999"
+"source_identifier" = "5f762fe9c3f762ebcd999c657041490daed913e7ff7eca0e305856c598f5a7f1"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 548165
+"network_size" = 197796
+"depends" = ["ca-certificates", "sdl2"]

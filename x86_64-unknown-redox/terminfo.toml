@@ -1,0 +1,10 @@
+"name" = "terminfo"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "fea61e0d02f3539ecc169d88a2921e493237429864ffae481afa03e965d700ca"
+"source_identifier" = "dc5712b13b4a4058ffca1f077167994b1764828a"
+"commit_identifier" = "151d2ea630d4754d632eb8557a246dd90453b6de"
+"time_identifier" = "2026-12-20T12:03:30Z"
+"storage_size" = 239157
+"network_size" = 117046
+"depends" = []

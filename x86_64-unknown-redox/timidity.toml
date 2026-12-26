@@ -1,0 +1,10 @@
+"name" = "timidity"
+"version" = "TODO"
+"target" = "x86_64-unknown-redox"
+"blake3" = "699a41fea6fc4ed7bea1a0ca80508bc58e4ef2ad1d18750f471201a3984e8801"
+"source_identifier" = "4b8f9c96600f7613fcc2a05cf5d4723d089f9d86"
+"commit_identifier" = "7aaea1939c570e3c2d9bc8de134368025c01614a"
+"time_identifier" = "2026-11-04T08:02:41Z"
+"storage_size" = 1025855
+"network_size" = 415403
+"depends" = ["generaluser-gs"]

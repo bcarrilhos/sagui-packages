@@ -1,0 +1,11 @@
+"name" = "xkbcomp"
+"version" = "1.4.7"
+"target" = "x86_64-unknown-redox"
+"blake3" = "7c7bb1fe16feaa353cba55dae2984deef66c368ee2d9f7ced63c0df277017197"
+"source_identifier" = "e6420ef168976726f8aa8cb362bc70dfe2bd810f2b33e5f71547ec182ed301ea"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"patch_identifier" = "79d53cef500e03f52a829e88e3cca1b45363a60b842a16fdcb8832b38a4445d3"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 228396
+"network_size" = 85178
+"depends" = ["libx11", "libxau", "libxcb", "libxkbfile"]

@@ -1,0 +1,10 @@
+"name" = "xextproto"
+"version" = "7.3.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "7ded698fa83b7a2f0af8c0e11d4970107baa6c83f3d6431c7a5a0dd1c54c9a9a"
+"source_identifier" = "08cdd8b3838da9c99176778c925327aa35661d41d0e4d7458a378f14a42172c0"
+"commit_identifier" = "c2c4f032b0fcc0715c91201e9bc175a3485004b0"
+"time_identifier" = "2026-09-10T09:03:54Z"
+"storage_size" = 675741
+"network_size" = 171704
+"depends" = []

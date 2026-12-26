@@ -1,0 +1,10 @@
+"name" = "x11proto-kb"
+"version" = "1.0.7"
+"target" = "x86_64-unknown-redox"
+"blake3" = "be8e8432d6ad62e7a987118d0c3d995754c90b2a320d838830658fc9e22e1c84"
+"source_identifier" = "2fba8d4a298bd6504c237afccc2059a3b9db6363f203824aebf2c0a167197625"
+"commit_identifier" = "c2c4f032b0fcc0715c91201e9bc175a3485004b0"
+"time_identifier" = "2026-09-10T09:03:54Z"
+"storage_size" = 1054355
+"network_size" = 184077
+"depends" = []

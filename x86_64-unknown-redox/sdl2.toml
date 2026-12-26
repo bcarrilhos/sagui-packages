@@ -1,0 +1,10 @@
+"name" = "sdl2"
+"version" = "2.0.33"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f9dcde730df9d54aa537b76a10dfa317bbe0aab4f93f29fde8a14143d43f385e"
+"source_identifier" = "7e78d2d9683732a1dbc17f35f3047c55cf381a82"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-21T15:41:38Z"
+"storage_size" = 4919430
+"network_size" = 1157842
+"depends" = ["liborbital", "mesa"]

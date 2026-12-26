@@ -1,0 +1,10 @@
+"name" = "uutils-sed"
+"version" = "0.3.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "696690feaeeebfe7576c731969598f5ee62edb1cfa4ea203229e06324a81ef25"
+"source_identifier" = "1ad1dcf37832c9899d5d63296de86510f8c07805"
+"commit_identifier" = "f252245ea3d2802a20b18b450f88937a6455eb73"
+"time_identifier" = "2026-12-22T05:16:58Z"
+"storage_size" = 2937412
+"network_size" = 831182
+"depends" = []
