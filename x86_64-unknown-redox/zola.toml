@@ -1,0 +1,11 @@
+"name" = "zola"
+"version" = "0.22.1"
+"target" = "x86_64-unknown-redox"
+"blake3" = "fc307dd19ac63176fc3c0132823dbea783db412bbb17f495508eadb783fd3f8c"
+"source_identifier" = "ffb8327c438934011d70db3b2d3bb9ff2d55f7ce"
+"commit_identifier" = "3c9b9cd92e35d5f8ff71b3ae5ab0c4b97cd6687b"
+"patch_identifier" = "3527676382ead96d3270838fcfb38df5624abe6c46282720f0113ca28b2f3fef"
+"time_identifier" = "2026-12-25T04:51:09Z"
+"storage_size" = 58726716
+"network_size" = 12079819
+"depends" = []

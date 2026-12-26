@@ -1,0 +1,10 @@
+"name" = "zoxide"
+"version" = "0.11.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "2145001c98c477c711c4da9ae0fca1711681bc0c3ff41a387eb568bb9cbace13"
+"source_identifier" = "155acd3c836306a662b02983e4b77bcfe3a5e9dd"
+"commit_identifier" = "7eebf177b65cd6fec4b7b2eaba522e7664039229"
+"time_identifier" = "2026-12-04T05:00:56Z"
+"storage_size" = 961028
+"network_size" = 346767
+"depends" = []
