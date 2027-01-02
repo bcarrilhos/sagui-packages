@@ -409,7 +409,7 @@
 "wasmtime" = { "versao" = "51.0.2", "descricao" = "Executa programas em WebAssembly", "secao" = "outros", "baixar" = 12320482, "ocupa" = 70102700, "blake3" = "59c03757502a8f072902c256bfb22ba53451e23fce202dbe6da38e763bce40a0", "conteudo" = "8fb8387e41215434c7332445400b1fecef66b9190698dc28063a1c848a1f6470", "depende" = [] }
 "wavpack" = { "versao" = "5.9.0", "descricao" = "", "secao" = "outros", "baixar" = 258364, "ocupa" = 628672, "blake3" = "898dcf5a2796c5a279ff686431f5a87fd1e59e5f72b2c553d416cf66c0fcf92a", "conteudo" = "55c0b1477bad260c4e26373c4280997117e8801c7d8378abcab1b8eabb67691c", "depende" = ["libiconv"] }
 "wayland-protocols" = { "versao" = "1.50", "descricao" = "", "secao" = "bibliotecas", "baixar" = 252073, "ocupa" = 902366, "blake3" = "dd1f8ea1d294ebe5bfb7b9acd4e3e92175dee4a0666c9618b61252584513b975", "conteudo" = "198d811dfa09b0a9f6dde0a6a697f600194bbbfa02d68303855241babc92ad1c", "depende" = [] }
-"webkitgtk3" = { "versao" = "2.49.1", "descricao" = "Motor de páginas web WebKit", "secao" = "web", "baixar" = 40033086, "ocupa" = 170575597, "blake3" = "7c1c0c9d8dc70ecd64dca070119242c6ce23964d1eb26381e6d2bc626b67915f", "conteudo" = "3bb413453516b81ae250b0bcd993e6925ee91c7b43c704a90c2e95ae3de84cec", "depende" = ["glib-networking", "atk", "cairo", "expat", "fontconfig", "freetype2", "gdk-pixbuf", "gettext", "glib", "gstreamer", "gtk3", "harfbuzz", "libatomic", "libavif", "libepoxy", "libgcrypt", "libgpg-error", "libhyphen", "libicu", "libjpeg", "libjxl", "liborbital", "libpng", "libsoup", "libstdcxx", "libtasn1", "libwayland", "libwebp", "libwoff2", "libx11", "libxml2", "libxslt", "pango", "sqlite3", "zlib", "libsagui-codigo"] }
+"webkitgtk3" = { "versao" = "2.54.6", "descricao" = "Motor de páginas web WebKit", "secao" = "web", "baixar" = 44054027, "ocupa" = 177041048, "blake3" = "a090e3f460b6a9a15aaac842c30d030201ad01752b5aaae3a2b2b6ba66a019e8", "conteudo" = "2900ffcabe6f9677c92f74bb40387ea6ff58766fbfb03384a0dce8abfe15653a", "depende" = ["glib-networking", "atk", "cairo", "expat", "fontconfig", "freetype2", "gdk-pixbuf", "gettext", "glib", "gstreamer", "gtk3", "harfbuzz", "libatomic", "libavif", "libepoxy", "libgcrypt", "libgpg-error", "libhyphen", "libicu", "libjpeg", "libjxl", "liborbital", "libpng", "libsoup", "libstdcxx", "libtasn1", "libwayland", "libwebp", "libwoff2", "libx11", "libxml2", "libxslt", "pango", "sqlite3", "zlib"] }
 "wget" = { "versao" = "1.21.4", "descricao" = "Baixa arquivos da internet", "secao" = "rede", "baixar" = 343244, "ocupa" = 965323, "blake3" = "2a1bcf5286534cf4feed09e1fd9bcf8497621ef22b457227f5c274705327e73b", "conteudo" = "c8bd44b6af319dabd6a575ac97aeef4de8920bd39728d4fbd4247505f6ad26d5", "depende" = ["openssl3", "zlib"] }
 "wordcraft" = { "versao" = "0.22.0", "descricao" = "Textos e documentos, abre DOCX e ODT", "secao" = "aplicativos", "baixar" = 39370140, "ocupa" = 163069263, "blake3" = "ed9e8e75c9b65d9c7ce523cb4371843b9bd8a7952591b6dedd0eb063be43c4a0", "conteudo" = "82940ff62293cea799bbdcfd02fb51ea75dbc8888f01fde42ca2052be31f352e", "depende" = [] }
 "x11proto" = { "versao" = "2024.1", "descricao" = "", "secao" = "bibliotecas", "baixar" = 407218, "ocupa" = 1525621, "blake3" = "fda854bb6e3a931fc9cef438035e0ee39b844f0d2c3d6a446debd6555b287819", "conteudo" = "4cf6d110ede0f79e4fcd38afd5b590b6537912beaca53a5f544610000007f698", "depende" = [] }
@@ -570,9 +570,9 @@
 "pillow" = ["python3-pillow"]
 "pandas" = ["python3-pandas"]
 "pydantic" = ["python3-pydantic"]
-"pydantic-core" = ["python3-pydantic-core"]
 "safetensors" = ["python3-safetensors"]
 "setuptools" = ["python3-setuptools"]
+"pydantic-core" = ["python3-pydantic-core"]
 "typing-extensions" = ["python3-typing-extensions"]
-"tokenizers" = ["python3-tokenizers"]
 "yaml" = ["python3-yaml"]
+"tokenizers" = ["python3-tokenizers"]
