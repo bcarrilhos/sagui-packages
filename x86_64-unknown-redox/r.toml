@@ -1,0 +1,11 @@
+"name" = "r"
+"version" = "4.6.2"
+"target" = "x86_64-unknown-redox"
+"blake3" = "87713a105a044e03ef4bfd1de1501be0e840c308001fdab2083cb580a7e492e0"
+"source_identifier" = "b856eda941c9b34ae23ef09983b9772667744d5f40bed3a828fab561f6332441"
+"commit_identifier" = "bafc8b9553b51fc0bcfcaa6f95f2089ce5d1b55d"
+"patch_identifier" = "0ec25d0ed17cc8890a306ca7247bf65cdf57dc7807ada1a64bd30d3b4e73c5ed"
+"time_identifier" = "2027-01-02T08:46:31Z"
+"storage_size" = 83287729
+"network_size" = 55061642
+"depends" = ["bash", "sed", "gcc13", "gcc13.cxx", "gfortran", "gnu-make", "ca-certificates", "bzip2", "cairo", "curl", "fontconfig", "gettext", "glib", "harfbuzz", "libgfortran", "libiconv", "libicu", "libjpeg", "libpng", "libtiff", "pango", "pcre2", "readline", "xz", "zlib"]

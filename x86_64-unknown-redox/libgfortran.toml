@@ -1,0 +1,10 @@
+"name" = "libgfortran"
+"version" = "13.2.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "8211e658d3bc19e89f15d5e9bca24c281446d052f95dae14e674f3298829bf70"
+"source_identifier" = "f7a389f59c648bdfff59729fa8128c02f73d1d25"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T07:04:13Z"
+"storage_size" = 3480032
+"network_size" = 1000996
+"depends" = ["libgcc", "libgmp", "libmpfr", "mpc"]

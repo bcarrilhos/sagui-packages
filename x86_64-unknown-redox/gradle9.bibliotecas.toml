@@ -1,0 +1,10 @@
+"name" = "gradle9.bibliotecas"
+"version" = "9.9.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "6830cddafdc36e44481087ea49b2e9999d5585a9ac8ef0e645db917bbdd5343e"
+"source_identifier" = "local_source"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T08:09:40Z"
+"storage_size" = 77712624
+"network_size" = 69745188
+"depends" = ["gradle9"]

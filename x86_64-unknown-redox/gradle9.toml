@@ -1,0 +1,10 @@
+"name" = "gradle9"
+"version" = "9.9.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4202cae0f0ae41d2526fa843aff90d2f271f3456181a67c4158529c86c8e391b"
+"source_identifier" = "local_source"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T08:09:40Z"
+"storage_size" = 74621496
+"network_size" = 63705552
+"depends" = ["openjdk21", "bash", "xargs", "sed"]

@@ -1,0 +1,5 @@
+"name" = "gfortran"
+"target" = "x86_64-unknown-redox"
+"commit_identifier" = "bafc8b9553b51fc0bcfcaa6f95f2089ce5d1b55d"
+"time_identifier" = "2027-01-02T08:46:31Z"
+"depends" = ["gcc13", "libgfortran", "libgfortran.compilador"]

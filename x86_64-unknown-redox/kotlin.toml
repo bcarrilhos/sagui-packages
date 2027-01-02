@@ -1,0 +1,10 @@
+"name" = "kotlin"
+"version" = "2.5.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f8c55a6bd26a472adf6c5d830ad3339be75713557f8173e5217747a6c9fc8f8a"
+"source_identifier" = "local_source"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T06:11:54Z"
+"storage_size" = 84635868
+"network_size" = 75586243
+"depends" = ["openjdk21", "bash"]

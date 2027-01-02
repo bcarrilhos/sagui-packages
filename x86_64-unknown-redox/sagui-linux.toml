@@ -1,10 +1,10 @@
 "name" = "sagui-linux"
 "version" = "0.1.0"
 "target" = "x86_64-unknown-redox"
-"blake3" = "e7bcd5e869ad31c4949592a1177716291131716afcacd7f23ece93a779213404"
+"blake3" = "2aa98187485b539fa0738f3633230862bc4c2f8d736dda16741c3715533dec1d"
 "source_identifier" = "local_source"
-"commit_identifier" = "ccd18bfd8141d966b85c35557fbf845f4f222909"
-"time_identifier" = "2026-12-26T19:25:07Z"
-"storage_size" = 1275668
-"network_size" = 405040
+"commit_identifier" = "b3d7a9d4ad44ca1eeafaffaee2dd5afa1db5a984"
+"time_identifier" = "2027-01-02T08:53:17Z"
+"storage_size" = 1300980
+"network_size" = 415956
 "depends" = []

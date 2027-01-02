@@ -1,0 +1,10 @@
+"name" = "kotlin.js"
+"version" = "2.5.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "038f3ba6dc7d1970a098bc8586f1fccf448c35a23b9e441a884fe55cc0afe6a8"
+"source_identifier" = "local_source"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T06:11:54Z"
+"storage_size" = 11902056
+"network_size" = 11568739
+"depends" = ["kotlin"]

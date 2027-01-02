@@ -1,0 +1,10 @@
+"name" = "maven"
+"version" = "3.9.16"
+"target" = "x86_64-unknown-redox"
+"blake3" = "4af203d55045b9f2cfa469024cda96d4ea1f4ba5c260f2d8e2fc47d4c49e3245"
+"source_identifier" = "edb2f6835f26d5b83b16d5d9bff5a1c32035c583e76cf2a208897386f5774256"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T06:13:41Z"
+"storage_size" = 10560461
+"network_size" = 9145498
+"depends" = ["openjdk21", "bash"]

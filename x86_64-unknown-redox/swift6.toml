@@ -1,0 +1,10 @@
+"name" = "swift6"
+"version" = "6.4.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "3c701911b40bc7bd5a7c3ac609faee919d5bf82e977cf954a7e44d712c03e75a"
+"source_identifier" = "local_source"
+"commit_identifier" = "bafc8b9553b51fc0bcfcaa6f95f2089ce5d1b55d"
+"time_identifier" = "2027-01-02T08:27:09Z"
+"storage_size" = 148082251
+"network_size" = 33910847
+"depends" = ["sagui-linux", "glibc-linux", "dev-linux", "bibliotecas-linux", "bash", "git", "ca-certificates"]

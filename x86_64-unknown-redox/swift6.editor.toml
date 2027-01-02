@@ -1,0 +1,10 @@
+"name" = "swift6.editor"
+"version" = "6.4.4"
+"target" = "x86_64-unknown-redox"
+"blake3" = "d280e4549f5938580f081f46c3be54271b55d1582e112294e5f19cab2f2f8d0b"
+"source_identifier" = "local_source"
+"commit_identifier" = "bafc8b9553b51fc0bcfcaa6f95f2089ce5d1b55d"
+"time_identifier" = "2027-01-02T08:27:09Z"
+"storage_size" = 233254800
+"network_size" = 54137506
+"depends" = ["swift6"]

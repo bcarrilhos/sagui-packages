@@ -1,0 +1,5 @@
+"name" = "swift"
+"target" = "x86_64-unknown-redox"
+"commit_identifier" = "bafc8b9553b51fc0bcfcaa6f95f2089ce5d1b55d"
+"time_identifier" = "2027-01-02T08:33:48Z"
+"depends" = ["swift6", "swift6.biblioteca", "swift6.clang", "swift6.compilador", "swift6.varredura"]

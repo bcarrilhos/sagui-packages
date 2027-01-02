@@ -1,0 +1,10 @@
+"name" = "libgfortran.compilador"
+"version" = "13.2.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f7ee9b1b4ed2ef535b7a5477f8dad2b6a36321eeff1635c4047d36cbb9b4ba30"
+"source_identifier" = "f7a389f59c648bdfff59729fa8128c02f73d1d25"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T07:04:13Z"
+"storage_size" = 46295518
+"network_size" = 12461778
+"depends" = ["gcc13", "libgfortran"]

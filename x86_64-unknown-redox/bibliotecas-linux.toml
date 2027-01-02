@@ -1,0 +1,10 @@
+"name" = "bibliotecas-linux"
+"version" = "24.04"
+"target" = "x86_64-unknown-redox"
+"blake3" = "d8532727dbb82eee7f5bed550427e4758b0bcce748882d89467548954b143b7a"
+"source_identifier" = "local_source"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T07:31:25Z"
+"storage_size" = 59832618
+"network_size" = 17006861
+"depends" = ["glibc-linux"]

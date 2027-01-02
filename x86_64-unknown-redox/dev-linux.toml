@@ -1,0 +1,10 @@
+"name" = "dev-linux"
+"version" = "2.39"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1f0fb75b553069cd9e7ed463c5f5b60b0117ad0fd9e6e50650eb91c3ad0ac789"
+"source_identifier" = "local_source"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T07:31:14Z"
+"storage_size" = 38803296
+"network_size" = 8950435
+"depends" = ["glibc-linux"]

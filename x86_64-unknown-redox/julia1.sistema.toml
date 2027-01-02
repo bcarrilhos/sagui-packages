@@ -1,0 +1,10 @@
+"name" = "julia1.sistema"
+"version" = "1.13.5"
+"target" = "x86_64-unknown-redox"
+"blake3" = "8e4b849d9ea4f7ec0f838547d900a894a2fc786e9107247b1752914265be9762"
+"source_identifier" = "local_source"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T07:33:43Z"
+"storage_size" = 336435170
+"network_size" = 61488785
+"depends" = ["julia1"]

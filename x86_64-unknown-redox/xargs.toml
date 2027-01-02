@@ -1,0 +1,11 @@
+"name" = "xargs"
+"version" = "0.12.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "1472240946949d4e3f2250653497d96b4bf4adba9ba9bef69002ace222578cff"
+"source_identifier" = "387e0c73da6ca83d72352266279ec2699d75d4de"
+"commit_identifier" = "bafc8b9553b51fc0bcfcaa6f95f2089ce5d1b55d"
+"patch_identifier" = "73a1f22b26846003d9f408c99da78b9fabfd7c4e86c1d07ae4c38289e1c80107"
+"time_identifier" = "2027-01-02T08:22:37Z"
+"storage_size" = 669852
+"network_size" = 238177
+"depends" = []

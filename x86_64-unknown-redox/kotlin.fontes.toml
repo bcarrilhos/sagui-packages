@@ -1,0 +1,10 @@
+"name" = "kotlin.fontes"
+"version" = "2.5.0"
+"target" = "x86_64-unknown-redox"
+"blake3" = "03d900001522c66de90750cebc6fe62ce2262c9f573b65cbab098e8ae2080d18"
+"source_identifier" = "local_source"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T06:11:54Z"
+"storage_size" = 2762678
+"network_size" = 2533173
+"depends" = ["kotlin"]

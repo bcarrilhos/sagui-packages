@@ -1,0 +1,5 @@
+"name" = "gradle"
+"target" = "x86_64-unknown-redox"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T08:05:48Z"
+"depends" = ["gradle9", "gradle9.bibliotecas"]

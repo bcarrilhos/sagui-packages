@@ -1,0 +1,10 @@
+"name" = "julia1.biblioteca"
+"version" = "1.13.5"
+"target" = "x86_64-unknown-redox"
+"blake3" = "953436c39c7ea01fdd72afaa76a3d6396c9545cd94f4783f11d02e2ae01f9bd8"
+"source_identifier" = "local_source"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T07:33:43Z"
+"storage_size" = 418654148
+"network_size" = 65623308
+"depends" = ["julia1"]

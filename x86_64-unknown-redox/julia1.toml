@@ -1,0 +1,10 @@
+"name" = "julia1"
+"version" = "1.13.5"
+"target" = "x86_64-unknown-redox"
+"blake3" = "f7bfced91ac696e3176afdef486ea889558bd14d0d28a8b94833c66b4e45720d"
+"source_identifier" = "local_source"
+"commit_identifier" = "8aee2e02ff69816bbb69fcec6e52e7ecbb988369"
+"time_identifier" = "2027-01-02T07:33:43Z"
+"storage_size" = 121620444
+"network_size" = 27492721
+"depends" = ["sagui-linux", "glibc-linux", "bash", "git", "ca-certificates"]
